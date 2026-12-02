@@ -1,6 +1,6 @@
 {
   "country": "Switzerland",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "cities": [
     {
       "country": "Switzerland",
@@ -8,16 +8,16 @@
       "city": "Zurich",
       "latitude": 47.3769,
       "longitude": 8.5417,
-      "timestamp": "2026-11-30T21:50:07.406788",
+      "timestamp": "2026-12-02T06:23:34.385381",
       "current": {
-        "time": "2026-11-30T22:45",
+        "time": "2026-12-02T07:15",
         "interval": 900,
-        "temperature_2m": 5.5,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 3.4,
-        "weather_code": 3,
-        "wind_speed_10m": 4.2,
-        "wind_direction_10m": 31
+        "temperature_2m": 2.5,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": 0.1,
+        "weather_code": 2,
+        "wind_speed_10m": 2.5,
+        "wind_direction_10m": 135
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Geneva",
       "latitude": 46.2044,
       "longitude": 6.1432,
-      "timestamp": "2026-11-30T21:50:07.408839",
+      "timestamp": "2026-12-02T06:23:34.386714",
       "current": {
-        "time": "2026-11-30T22:45",
+        "time": "2026-12-02T07:15",
         "interval": 900,
-        "temperature_2m": 6.8,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 5.4,
-        "weather_code": 3,
-        "wind_speed_10m": 1.9,
-        "wind_direction_10m": 112
+        "temperature_2m": 0.0,
+        "relative_humidity_2m": 100,
+        "apparent_temperature": -2.2,
+        "weather_code": 45,
+        "wind_speed_10m": 0.8,
+        "wind_direction_10m": 153
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Bern",
       "latitude": 46.948,
       "longitude": 7.4474,
-      "timestamp": "2026-11-30T21:50:08.408657",
+      "timestamp": "2026-12-02T06:23:34.387946",
       "current": {
-        "time": "2026-11-30T22:45",
+        "time": "2026-12-02T07:15",
         "interval": 900,
-        "temperature_2m": 4.4,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 2.5,
-        "weather_code": 3,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 18
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "city": "Lucerne",
-      "latitude": 47.0502,
-      "longitude": 8.3093,
-      "timestamp": "2026-11-30T21:50:08.411565",
-      "current": {
-        "time": "2026-11-30T22:45",
-        "interval": 900,
-        "temperature_2m": 5.4,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 3.4,
-        "weather_code": 51,
-        "wind_speed_10m": 4.9,
-        "wind_direction_10m": 17
+        "temperature_2m": 0.8,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": -2.3,
+        "weather_code": 45,
+        "wind_speed_10m": 6.9,
+        "wind_direction_10m": 129
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Interlaken",
       "latitude": 46.6863,
       "longitude": 7.8632,
-      "timestamp": "2026-11-30T21:50:08.412567",
+      "timestamp": "2026-12-02T06:23:34.389164",
       "current": {
-        "time": "2026-11-30T22:45",
+        "time": "2026-12-02T07:15",
         "interval": 900,
-        "temperature_2m": 3.0,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 0.4,
-        "weather_code": 2,
-        "wind_speed_10m": 4.3,
-        "wind_direction_10m": 42
+        "temperature_2m": -0.8,
+        "relative_humidity_2m": 87,
+        "apparent_temperature": -3.5,
+        "weather_code": 1,
+        "wind_speed_10m": 1.6,
+        "wind_direction_10m": 117
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Lucerne",
+      "latitude": 47.0502,
+      "longitude": 8.3093,
+      "timestamp": "2026-12-02T06:23:34.390376",
+      "current": {
+        "time": "2026-12-02T07:15",
+        "interval": 900,
+        "temperature_2m": 0.8,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": -1.5,
+        "weather_code": 45,
+        "wind_speed_10m": 1.0,
+        "wind_direction_10m": 315
       },
       "history_24h": null
     }
