@@ -1,61 +1,23 @@
 {
   "country": "Russia",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "cities": [
     {
       "country": "Russia",
       "country_code": "RU",
-      "city": "Moscow",
-      "latitude": 55.7558,
-      "longitude": 37.6173,
-      "timestamp": "2026-12-02T06:23:34.247808",
+      "city": "Yekaterinburg",
+      "latitude": 56.8389,
+      "longitude": 60.6057,
+      "timestamp": "2026-12-03T10:51:25.653664",
       "current": {
-        "time": "2026-12-02T09:15",
+        "time": "2026-12-03T15:45",
         "interval": 900,
-        "temperature_2m": -4.6,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -7.9,
-        "weather_code": 3,
-        "wind_speed_10m": 2.7,
-        "wind_direction_10m": 247
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Russia",
-      "country_code": "RU",
-      "city": "Saint Petersburg",
-      "latitude": 59.9311,
-      "longitude": 30.3609,
-      "timestamp": "2026-12-02T06:23:34.249182",
-      "current": {
-        "time": "2026-12-02T09:15",
-        "interval": 900,
-        "temperature_2m": 1.6,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": -2.3,
-        "weather_code": 51,
-        "wind_speed_10m": 11.5,
-        "wind_direction_10m": 209
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Russia",
-      "country_code": "RU",
-      "city": "Novosibirsk",
-      "latitude": 55.0084,
-      "longitude": 82.9357,
-      "timestamp": "2026-12-02T06:23:34.250410",
-      "current": {
-        "time": "2026-12-02T13:15",
-        "interval": 900,
-        "temperature_2m": -11.2,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": -16.4,
-        "weather_code": 3,
-        "wind_speed_10m": 11.8,
-        "wind_direction_10m": 236
+        "temperature_2m": -16.4,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": -20.5,
+        "weather_code": 1,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 231
       },
       "history_24h": null
     },
@@ -65,35 +27,73 @@
       "city": "Vladivostok",
       "latitude": 43.1332,
       "longitude": 131.9113,
-      "timestamp": "2026-12-02T06:23:34.253534",
+      "timestamp": "2026-12-03T10:51:25.657202",
       "current": {
-        "time": "2026-12-02T16:15",
+        "time": "2026-12-03T20:45",
         "interval": 900,
-        "temperature_2m": -0.1,
-        "relative_humidity_2m": 42,
-        "apparent_temperature": -3.7,
-        "weather_code": 3,
-        "wind_speed_10m": 1.7,
-        "wind_direction_10m": 41
+        "temperature_2m": -2.5,
+        "relative_humidity_2m": 56,
+        "apparent_temperature": -8.9,
+        "weather_code": 0,
+        "wind_speed_10m": 20.9,
+        "wind_direction_10m": 337
       },
       "history_24h": null
     },
     {
       "country": "Russia",
       "country_code": "RU",
-      "city": "Yekaterinburg",
-      "latitude": 56.8389,
-      "longitude": 60.6057,
-      "timestamp": "2026-12-02T06:23:34.256404",
+      "city": "Moscow",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "timestamp": "2026-12-03T10:51:25.661558",
       "current": {
-        "time": "2026-12-02T11:15",
+        "time": "2026-12-03T13:45",
         "interval": 900,
-        "temperature_2m": -18.8,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": -23.1,
-        "weather_code": 0,
-        "wind_speed_10m": 3.1,
-        "wind_direction_10m": 306
+        "temperature_2m": -5.2,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": -9.4,
+        "weather_code": 3,
+        "wind_speed_10m": 7.9,
+        "wind_direction_10m": 164
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Russia",
+      "country_code": "RU",
+      "city": "Saint Petersburg",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "timestamp": "2026-12-03T10:51:25.662653",
+      "current": {
+        "time": "2026-12-03T13:45",
+        "interval": 900,
+        "temperature_2m": 2.2,
+        "relative_humidity_2m": 88,
+        "apparent_temperature": -2.4,
+        "weather_code": 61,
+        "wind_speed_10m": 17.3,
+        "wind_direction_10m": 210
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Russia",
+      "country_code": "RU",
+      "city": "Novosibirsk",
+      "latitude": 55.0084,
+      "longitude": 82.9357,
+      "timestamp": "2026-12-03T10:51:25.667143",
+      "current": {
+        "time": "2026-12-03T17:45",
+        "interval": 900,
+        "temperature_2m": -21.7,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": -26.5,
+        "weather_code": 3,
+        "wind_speed_10m": 6.0,
+        "wind_direction_10m": 226
       },
       "history_24h": null
     }

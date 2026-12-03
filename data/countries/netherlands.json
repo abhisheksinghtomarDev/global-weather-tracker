@@ -1,6 +1,6 @@
 {
   "country": "Netherlands",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "cities": [
     {
       "country": "Netherlands",
@@ -8,35 +8,16 @@
       "city": "Amsterdam",
       "latitude": 52.3676,
       "longitude": 4.9041,
-      "timestamp": "2026-12-02T06:23:34.360964",
+      "timestamp": "2026-12-03T10:51:25.791883",
       "current": {
-        "time": "2026-12-02T07:15",
+        "time": "2026-12-03T11:45",
         "interval": 900,
-        "temperature_2m": 7.3,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 3.2,
+        "temperature_2m": 8.5,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 6.1,
         "weather_code": 3,
-        "wind_speed_10m": 21.2,
-        "wind_direction_10m": 199
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "city": "Rotterdam",
-      "latitude": 51.9244,
-      "longitude": 4.4777,
-      "timestamp": "2026-12-02T06:23:34.363500",
-      "current": {
-        "time": "2026-12-02T07:15",
-        "interval": 900,
-        "temperature_2m": 7.3,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 3.0,
-        "weather_code": 3,
-        "wind_speed_10m": 21.6,
-        "wind_direction_10m": 198
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 75
       },
       "history_24h": null
     },
@@ -46,35 +27,35 @@
       "city": "The Hague",
       "latitude": 52.0705,
       "longitude": 4.3007,
-      "timestamp": "2026-12-02T06:23:34.364416",
+      "timestamp": "2026-12-03T10:51:25.803744",
       "current": {
-        "time": "2026-12-02T07:15",
+        "time": "2026-12-03T11:45",
         "interval": 900,
-        "temperature_2m": 7.2,
+        "temperature_2m": 8.2,
         "relative_humidity_2m": 93,
-        "apparent_temperature": 3.4,
-        "weather_code": 3,
-        "wind_speed_10m": 19.4,
-        "wind_direction_10m": 192
+        "apparent_temperature": 6.2,
+        "weather_code": 51,
+        "wind_speed_10m": 8.3,
+        "wind_direction_10m": 95
       },
       "history_24h": null
     },
     {
       "country": "Netherlands",
       "country_code": "NL",
-      "city": "Eindhoven",
-      "latitude": 51.4416,
-      "longitude": 5.4697,
-      "timestamp": "2026-12-02T06:23:34.366994",
+      "city": "Rotterdam",
+      "latitude": 51.9244,
+      "longitude": 4.4777,
+      "timestamp": "2026-12-03T10:51:25.806468",
       "current": {
-        "time": "2026-12-02T07:15",
+        "time": "2026-12-03T11:45",
         "interval": 900,
-        "temperature_2m": 6.0,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 2.4,
+        "temperature_2m": 8.8,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 7.1,
         "weather_code": 3,
-        "wind_speed_10m": 15.5,
-        "wind_direction_10m": 195
+        "wind_speed_10m": 7.2,
+        "wind_direction_10m": 114
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Utrecht",
       "latitude": 52.0907,
       "longitude": 5.1214,
-      "timestamp": "2026-12-02T06:23:34.368228",
+      "timestamp": "2026-12-03T10:51:25.813350",
       "current": {
-        "time": "2026-12-02T07:15",
+        "time": "2026-12-03T11:45",
         "interval": 900,
-        "temperature_2m": 6.7,
+        "temperature_2m": 8.3,
         "relative_humidity_2m": 92,
-        "apparent_temperature": 2.9,
+        "apparent_temperature": 6.6,
         "weather_code": 3,
-        "wind_speed_10m": 18.7,
-        "wind_direction_10m": 192
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 91
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Eindhoven",
+      "latitude": 51.4416,
+      "longitude": 5.4697,
+      "timestamp": "2026-12-03T10:51:25.814896",
+      "current": {
+        "time": "2026-12-03T11:45",
+        "interval": 900,
+        "temperature_2m": 8.2,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 6.5,
+        "weather_code": 51,
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": 151
       },
       "history_24h": null
     }

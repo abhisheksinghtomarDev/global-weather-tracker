@@ -1,61 +1,23 @@
 {
   "country": "Finland",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "cities": [
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "latitude": 60.1699,
-      "longitude": 24.9384,
-      "timestamp": "2026-12-02T06:23:34.497255",
-      "current": {
-        "time": "2026-12-02T08:15",
-        "interval": 900,
-        "temperature_2m": 6.8,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 1.8,
-        "weather_code": 3,
-        "wind_speed_10m": 27.7,
-        "wind_direction_10m": 234
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Tampere",
-      "latitude": 61.4978,
-      "longitude": 23.7608,
-      "timestamp": "2026-12-02T06:23:34.497629",
-      "current": {
-        "time": "2026-12-02T08:15",
-        "interval": 900,
-        "temperature_2m": 4.5,
-        "relative_humidity_2m": 100,
-        "apparent_temperature": 1.2,
-        "weather_code": 3,
-        "wind_speed_10m": 13.3,
-        "wind_direction_10m": 196
-      },
-      "history_24h": null
-    },
     {
       "country": "Finland",
       "country_code": "FI",
       "city": "Turku",
       "latitude": 60.4518,
       "longitude": 22.2666,
-      "timestamp": "2026-12-02T06:23:34.498181",
+      "timestamp": "2026-12-03T10:51:25.965424",
       "current": {
-        "time": "2026-12-02T08:15",
+        "time": "2026-12-03T12:45",
         "interval": 900,
-        "temperature_2m": 6.3,
-        "relative_humidity_2m": 95,
-        "apparent_temperature": 2.5,
-        "weather_code": 51,
-        "wind_speed_10m": 18.4,
-        "wind_direction_10m": 205
+        "temperature_2m": 4.5,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 0.3,
+        "weather_code": 0,
+        "wind_speed_10m": 17.3,
+        "wind_direction_10m": 289
       },
       "history_24h": null
     },
@@ -65,16 +27,35 @@
       "city": "Rovaniemi",
       "latitude": 66.5039,
       "longitude": 25.7294,
-      "timestamp": "2026-12-02T06:23:34.499549",
+      "timestamp": "2026-12-03T10:51:25.968528",
       "current": {
-        "time": "2026-12-02T08:15",
+        "time": "2026-12-03T12:45",
         "interval": 900,
-        "temperature_2m": 0.8,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": -3.7,
+        "temperature_2m": -2.9,
+        "relative_humidity_2m": 99,
+        "apparent_temperature": -6.1,
         "weather_code": 3,
-        "wind_speed_10m": 16.6,
-        "wind_direction_10m": 150
+        "wind_speed_10m": 4.0,
+        "wind_direction_10m": 196
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Helsinki",
+      "latitude": 60.1699,
+      "longitude": 24.9384,
+      "timestamp": "2026-12-03T10:51:25.973140",
+      "current": {
+        "time": "2026-12-03T12:45",
+        "interval": 900,
+        "temperature_2m": 4.8,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": -0.8,
+        "weather_code": 0,
+        "wind_speed_10m": 26.3,
+        "wind_direction_10m": 302
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Oulu",
       "latitude": 65.0121,
       "longitude": 25.4651,
-      "timestamp": "2026-12-02T06:23:34.505640",
+      "timestamp": "2026-12-03T10:51:25.973701",
       "current": {
-        "time": "2026-12-02T08:15",
+        "time": "2026-12-03T12:45",
         "interval": 900,
-        "temperature_2m": 1.6,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": -3.1,
+        "temperature_2m": 0.3,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": -3.7,
+        "weather_code": 0,
+        "wind_speed_10m": 11.5,
+        "wind_direction_10m": 269
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Tampere",
+      "latitude": 61.4978,
+      "longitude": 23.7608,
+      "timestamp": "2026-12-03T10:51:25.974734",
+      "current": {
+        "time": "2026-12-03T12:45",
+        "interval": 900,
+        "temperature_2m": 3.2,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": -1.3,
         "weather_code": 3,
-        "wind_speed_10m": 19.1,
-        "wind_direction_10m": 141
+        "wind_speed_10m": 18.4,
+        "wind_direction_10m": 285
       },
       "history_24h": null
     }
