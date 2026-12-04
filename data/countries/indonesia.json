@@ -1,6 +1,6 @@
 {
   "country": "Indonesia",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cities": [
     {
       "country": "Indonesia",
@@ -8,73 +8,16 @@
       "city": "Jakarta",
       "latitude": -6.2088,
       "longitude": 106.8456,
-      "timestamp": "2026-12-03T10:51:25.700143",
+      "timestamp": "2026-12-04T17:35:15.319622",
       "current": {
-        "time": "2026-12-03T17:45",
+        "time": "2026-12-05T00:30",
         "interval": 900,
-        "temperature_2m": 28.1,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 34.2,
-        "weather_code": 53,
-        "wind_speed_10m": 4.6,
-        "wind_direction_10m": 191
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Indonesia",
-      "country_code": "ID",
-      "city": "Surabaya",
-      "latitude": -7.2575,
-      "longitude": 112.7521,
-      "timestamp": "2026-12-03T10:51:25.702096",
-      "current": {
-        "time": "2026-12-03T17:45",
-        "interval": 900,
-        "temperature_2m": 33.2,
-        "relative_humidity_2m": 51,
-        "apparent_temperature": 37.0,
-        "weather_code": 2,
-        "wind_speed_10m": 5.1,
-        "wind_direction_10m": 42
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Indonesia",
-      "country_code": "ID",
-      "city": "Medan",
-      "latitude": 3.5952,
-      "longitude": 98.6722,
-      "timestamp": "2026-12-03T10:51:25.709392",
-      "current": {
-        "time": "2026-12-03T17:45",
-        "interval": 900,
-        "temperature_2m": 25.9,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 30.9,
-        "weather_code": 80,
-        "wind_speed_10m": 9.8,
-        "wind_direction_10m": 220
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Indonesia",
-      "country_code": "ID",
-      "city": "Bali",
-      "latitude": -8.4095,
-      "longitude": 115.1889,
-      "timestamp": "2026-12-03T10:51:25.712104",
-      "current": {
-        "time": "2026-12-03T18:45",
-        "interval": 900,
-        "temperature_2m": 23.0,
-        "relative_humidity_2m": 98,
-        "apparent_temperature": 27.8,
-        "weather_code": 51,
-        "wind_speed_10m": 3.7,
-        "wind_direction_10m": 191
+        "temperature_2m": 24.7,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 29.8,
+        "weather_code": 3,
+        "wind_speed_10m": 6.7,
+        "wind_direction_10m": 196
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Bandung",
       "latitude": -6.9175,
       "longitude": 107.6191,
-      "timestamp": "2026-12-03T10:51:25.715045",
+      "timestamp": "2026-12-04T17:35:15.320635",
       "current": {
-        "time": "2026-12-03T17:45",
+        "time": "2026-12-05T00:30",
         "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 29.7,
-        "weather_code": 2,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 254
+        "temperature_2m": 22.3,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 26.8,
+        "weather_code": 3,
+        "wind_speed_10m": 0.2,
+        "wind_direction_10m": 270
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "city": "Surabaya",
+      "latitude": -7.2575,
+      "longitude": 112.7521,
+      "timestamp": "2026-12-04T17:35:15.321529",
+      "current": {
+        "time": "2026-12-05T00:30",
+        "interval": 900,
+        "temperature_2m": 28.4,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": 33.6,
+        "weather_code": 51,
+        "wind_speed_10m": 5.5,
+        "wind_direction_10m": 221
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "city": "Bali",
+      "latitude": -8.4095,
+      "longitude": 115.1889,
+      "timestamp": "2026-12-04T17:35:15.323216",
+      "current": {
+        "time": "2026-12-05T01:30",
+        "interval": 900,
+        "temperature_2m": 21.8,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 25.2,
+        "weather_code": 45,
+        "wind_speed_10m": 4.0,
+        "wind_direction_10m": 5
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "city": "Medan",
+      "latitude": 3.5952,
+      "longitude": 98.6722,
+      "timestamp": "2026-12-04T17:35:15.324603",
+      "current": {
+        "time": "2026-12-05T00:30",
+        "interval": 900,
+        "temperature_2m": 24.5,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 29.8,
+        "weather_code": 3,
+        "wind_speed_10m": 4.9,
+        "wind_direction_10m": 253
       },
       "history_24h": null
     }

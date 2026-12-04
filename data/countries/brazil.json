@@ -1,6 +1,6 @@
 {
   "country": "Brazil",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cities": [
     {
       "country": "Brazil",
@@ -8,16 +8,16 @@
       "city": "Sao Paulo",
       "latitude": -23.5505,
       "longitude": -46.6333,
-      "timestamp": "2026-12-03T10:51:25.643556",
+      "timestamp": "2026-12-04T17:35:15.290822",
       "current": {
-        "time": "2026-12-03T07:45",
+        "time": "2026-12-04T14:30",
         "interval": 900,
-        "temperature_2m": 18.4,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 19.4,
+        "temperature_2m": 21.0,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 21.3,
         "weather_code": 51,
-        "wind_speed_10m": 8.8,
-        "wind_direction_10m": 157
+        "wind_speed_10m": 12.7,
+        "wind_direction_10m": 151
       },
       "history_24h": null
     },
@@ -27,35 +27,16 @@
       "city": "Rio de Janeiro",
       "latitude": -22.9068,
       "longitude": -43.1729,
-      "timestamp": "2026-12-03T10:51:25.644934",
+      "timestamp": "2026-12-04T17:35:15.291395",
       "current": {
-        "time": "2026-12-03T07:45",
+        "time": "2026-12-04T14:30",
         "interval": 900,
-        "temperature_2m": 26.0,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 29.5,
-        "weather_code": 51,
-        "wind_speed_10m": 12.6,
-        "wind_direction_10m": 232
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Brazil",
-      "country_code": "BR",
-      "city": "Brasilia",
-      "latitude": -15.7975,
-      "longitude": -47.8919,
-      "timestamp": "2026-12-03T10:51:25.647705",
-      "current": {
-        "time": "2026-12-03T07:45",
-        "interval": 900,
-        "temperature_2m": 24.5,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": 26.6,
+        "temperature_2m": 24.2,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": 24.3,
         "weather_code": 3,
-        "wind_speed_10m": 4.5,
-        "wind_direction_10m": 140
+        "wind_speed_10m": 15.1,
+        "wind_direction_10m": 122
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Salvador",
       "latitude": -12.9714,
       "longitude": -38.5014,
-      "timestamp": "2026-12-03T10:51:25.649763",
+      "timestamp": "2026-12-04T17:35:15.292842",
       "current": {
-        "time": "2026-12-03T07:45",
+        "time": "2026-12-04T14:30",
         "interval": 900,
-        "temperature_2m": 28.6,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 31.7,
-        "weather_code": 1,
-        "wind_speed_10m": 10.7,
-        "wind_direction_10m": 50
+        "temperature_2m": 29.8,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": 32.5,
+        "weather_code": 0,
+        "wind_speed_10m": 17.7,
+        "wind_direction_10m": 107
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
+      "city": "Brasilia",
+      "latitude": -15.7975,
+      "longitude": -47.8919,
+      "timestamp": "2026-12-04T17:35:15.293060",
+      "current": {
+        "time": "2026-12-04T14:30",
+        "interval": 900,
+        "temperature_2m": 28.2,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 30.2,
+        "weather_code": 51,
+        "wind_speed_10m": 6.9,
+        "wind_direction_10m": 95
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Fortaleza",
       "latitude": -3.7172,
       "longitude": -38.5433,
-      "timestamp": "2026-12-03T10:51:25.659643",
+      "timestamp": "2026-12-04T17:35:15.293397",
       "current": {
-        "time": "2026-12-03T07:45",
+        "time": "2026-12-04T14:30",
         "interval": 900,
-        "temperature_2m": 29.8,
-        "relative_humidity_2m": 61,
-        "apparent_temperature": 32.0,
-        "weather_code": 1,
-        "wind_speed_10m": 17.1,
-        "wind_direction_10m": 109
+        "temperature_2m": 31.1,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": 34.1,
+        "weather_code": 0,
+        "wind_speed_10m": 18.9,
+        "wind_direction_10m": 93
       },
       "history_24h": null
     }

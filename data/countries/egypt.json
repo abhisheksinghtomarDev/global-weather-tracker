@@ -1,42 +1,23 @@
 {
   "country": "Egypt",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cities": [
     {
       "country": "Egypt",
       "country_code": "EG",
-      "city": "Aswan",
-      "latitude": 24.0889,
-      "longitude": 32.8998,
-      "timestamp": "2026-12-03T10:51:25.787151",
+      "city": "Alexandria",
+      "latitude": 31.2001,
+      "longitude": 29.9187,
+      "timestamp": "2026-12-04T17:35:15.363631",
       "current": {
-        "time": "2026-12-03T12:45",
+        "time": "2026-12-04T19:30",
         "interval": 900,
-        "temperature_2m": 23.2,
-        "relative_humidity_2m": 34,
-        "apparent_temperature": 20.5,
+        "temperature_2m": 15.3,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 14.6,
         "weather_code": 3,
-        "wind_speed_10m": 14.9,
-        "wind_direction_10m": 359
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Egypt",
-      "country_code": "EG",
-      "city": "Luxor",
-      "latitude": 25.6872,
-      "longitude": 32.6396,
-      "timestamp": "2026-12-03T10:51:25.788625",
-      "current": {
-        "time": "2026-12-03T12:45",
-        "interval": 900,
-        "temperature_2m": 22.3,
-        "relative_humidity_2m": 35,
-        "apparent_temperature": 19.6,
-        "weather_code": 3,
-        "wind_speed_10m": 12.3,
-        "wind_direction_10m": 3
+        "wind_speed_10m": 10.2,
+        "wind_direction_10m": 288
       },
       "history_24h": null
     },
@@ -46,35 +27,16 @@
       "city": "Cairo",
       "latitude": 30.0444,
       "longitude": 31.2357,
-      "timestamp": "2026-12-03T10:51:25.794811",
+      "timestamp": "2026-12-04T17:35:15.364759",
       "current": {
-        "time": "2026-12-03T12:45",
+        "time": "2026-12-04T19:30",
         "interval": 900,
-        "temperature_2m": 20.1,
-        "relative_humidity_2m": 40,
-        "apparent_temperature": 17.7,
+        "temperature_2m": 16.5,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": 15.5,
         "weather_code": 2,
-        "wind_speed_10m": 9.4,
-        "wind_direction_10m": 277
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Egypt",
-      "country_code": "EG",
-      "city": "Alexandria",
-      "latitude": 31.2001,
-      "longitude": 29.9187,
-      "timestamp": "2026-12-03T10:51:25.797180",
-      "current": {
-        "time": "2026-12-03T12:45",
-        "interval": 900,
-        "temperature_2m": 16.4,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 14.8,
-        "weather_code": 80,
-        "wind_speed_10m": 15.6,
-        "wind_direction_10m": 263
+        "wind_speed_10m": 3.9,
+        "wind_direction_10m": 292
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Sharm El Sheikh",
       "latitude": 27.9158,
       "longitude": 34.33,
-      "timestamp": "2026-12-03T10:51:25.799585",
+      "timestamp": "2026-12-04T17:35:15.365984",
       "current": {
-        "time": "2026-12-03T12:45",
+        "time": "2026-12-04T19:30",
         "interval": 900,
-        "temperature_2m": 23.0,
-        "relative_humidity_2m": 38,
-        "apparent_temperature": 21.4,
-        "weather_code": 0,
-        "wind_speed_10m": 10.1,
-        "wind_direction_10m": 125
+        "temperature_2m": 20.3,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 20.1,
+        "weather_code": 3,
+        "wind_speed_10m": 2.8,
+        "wind_direction_10m": 320
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "city": "Luxor",
+      "latitude": 25.6872,
+      "longitude": 32.6396,
+      "timestamp": "2026-12-04T17:35:15.366735",
+      "current": {
+        "time": "2026-12-04T19:30",
+        "interval": 900,
+        "temperature_2m": 18.8,
+        "relative_humidity_2m": 40,
+        "apparent_temperature": 16.5,
+        "weather_code": 3,
+        "wind_speed_10m": 7.1,
+        "wind_direction_10m": 294
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "city": "Aswan",
+      "latitude": 24.0889,
+      "longitude": 32.8998,
+      "timestamp": "2026-12-04T17:35:15.368385",
+      "current": {
+        "time": "2026-12-04T19:30",
+        "interval": 900,
+        "temperature_2m": 20.1,
+        "relative_humidity_2m": 31,
+        "apparent_temperature": 15.8,
+        "weather_code": 3,
+        "wind_speed_10m": 17.8,
+        "wind_direction_10m": 344
       },
       "history_24h": null
     }

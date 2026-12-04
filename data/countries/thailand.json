@@ -1,6 +1,6 @@
 {
   "country": "Thailand",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cities": [
     {
       "country": "Thailand",
@@ -8,73 +8,16 @@
       "city": "Bangkok",
       "latitude": 13.7563,
       "longitude": 100.5018,
-      "timestamp": "2026-12-03T10:51:25.704746",
+      "timestamp": "2026-12-04T17:35:15.322369",
       "current": {
-        "time": "2026-12-03T17:45",
+        "time": "2026-12-05T00:30",
         "interval": 900,
-        "temperature_2m": 32.3,
-        "relative_humidity_2m": 52,
-        "apparent_temperature": 35.9,
-        "weather_code": 51,
-        "wind_speed_10m": 5.6,
-        "wind_direction_10m": 17
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Thailand",
-      "country_code": "TH",
-      "city": "Pattaya",
-      "latitude": 12.9279,
-      "longitude": 100.8844,
-      "timestamp": "2026-12-03T10:51:25.706994",
-      "current": {
-        "time": "2026-12-03T17:45",
-        "interval": 900,
-        "temperature_2m": 27.7,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 32.3,
-        "weather_code": 51,
-        "wind_speed_10m": 9.5,
-        "wind_direction_10m": 111
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Thailand",
-      "country_code": "TH",
-      "city": "Krabi",
-      "latitude": 8.0863,
-      "longitude": 98.9083,
-      "timestamp": "2026-12-03T10:51:25.710864",
-      "current": {
-        "time": "2026-12-03T17:45",
-        "interval": 900,
-        "temperature_2m": 25.6,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 30.9,
-        "weather_code": 51,
-        "wind_speed_10m": 9.5,
-        "wind_direction_10m": 58
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Thailand",
-      "country_code": "TH",
-      "city": "Phuket",
-      "latitude": 7.8804,
-      "longitude": 98.3923,
-      "timestamp": "2026-12-03T10:51:25.721430",
-      "current": {
-        "time": "2026-12-03T17:45",
-        "interval": 900,
-        "temperature_2m": 27.2,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 32.1,
+        "temperature_2m": 27.9,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 33.7,
         "weather_code": 3,
-        "wind_speed_10m": 11.0,
-        "wind_direction_10m": 60
+        "wind_speed_10m": 3.7,
+        "wind_direction_10m": 321
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Chiang Mai",
       "latitude": 18.7883,
       "longitude": 98.9853,
-      "timestamp": "2026-12-03T10:51:25.723367",
+      "timestamp": "2026-12-04T17:35:15.324411",
       "current": {
-        "time": "2026-12-03T17:45",
+        "time": "2026-12-05T00:30",
         "interval": 900,
-        "temperature_2m": 26.0,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 28.9,
+        "temperature_2m": 21.7,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 24.4,
         "weather_code": 1,
-        "wind_speed_10m": 3.0,
-        "wind_direction_10m": 346
+        "wind_speed_10m": 3.1,
+        "wind_direction_10m": 332
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "city": "Pattaya",
+      "latitude": 12.9279,
+      "longitude": 100.8844,
+      "timestamp": "2026-12-04T17:35:15.326278",
+      "current": {
+        "time": "2026-12-05T00:30",
+        "interval": 900,
+        "temperature_2m": 25.5,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 31.3,
+        "weather_code": 1,
+        "wind_speed_10m": 1.6,
+        "wind_direction_10m": 90
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "city": "Krabi",
+      "latitude": 8.0863,
+      "longitude": 98.9083,
+      "timestamp": "2026-12-04T17:35:15.327534",
+      "current": {
+        "time": "2026-12-05T00:30",
+        "interval": 900,
+        "temperature_2m": 25.2,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": 30.6,
+        "weather_code": 3,
+        "wind_speed_10m": 6.2,
+        "wind_direction_10m": 49
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "city": "Phuket",
+      "latitude": 7.8804,
+      "longitude": 98.3923,
+      "timestamp": "2026-12-04T17:35:15.330385",
+      "current": {
+        "time": "2026-12-05T00:30",
+        "interval": 900,
+        "temperature_2m": 26.3,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 32.5,
+        "weather_code": 3,
+        "wind_speed_10m": 4.3,
+        "wind_direction_10m": 45
       },
       "history_24h": null
     }
