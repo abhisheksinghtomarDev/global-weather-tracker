@@ -1,6 +1,6 @@
 {
   "country": "Kenya",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "cities": [
     {
       "country": "Kenya",
@@ -8,16 +8,16 @@
       "city": "Nairobi",
       "latitude": -1.2921,
       "longitude": 36.8219,
-      "timestamp": "2026-12-04T17:35:15.422947",
+      "timestamp": "2026-12-05T17:37:51.134741",
       "current": {
-        "time": "2026-12-04T20:30",
+        "time": "2026-12-05T20:30",
         "interval": 900,
-        "temperature_2m": 20.4,
-        "relative_humidity_2m": 71,
-        "apparent_temperature": 20.2,
+        "temperature_2m": 20.9,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 20.4,
         "weather_code": 3,
-        "wind_speed_10m": 12.9,
-        "wind_direction_10m": 40
+        "wind_speed_10m": 13.0,
+        "wind_direction_10m": 41
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Mombasa",
       "latitude": -4.0435,
       "longitude": 39.6682,
-      "timestamp": "2026-12-04T17:35:15.425046",
+      "timestamp": "2026-12-05T17:37:51.137190",
       "current": {
-        "time": "2026-12-04T20:30",
+        "time": "2026-12-05T20:30",
         "interval": 900,
-        "temperature_2m": 28.5,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 33.4,
-        "weather_code": 3,
-        "wind_speed_10m": 12.0,
-        "wind_direction_10m": 64
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Kenya",
-      "country_code": "KE",
-      "city": "Kisumu",
-      "latitude": -0.1022,
-      "longitude": 34.7617,
-      "timestamp": "2026-12-04T17:35:15.425938",
-      "current": {
-        "time": "2026-12-04T20:30",
-        "interval": 900,
-        "temperature_2m": 24.9,
-        "relative_humidity_2m": 69,
-        "apparent_temperature": 25.8,
-        "weather_code": 3,
-        "wind_speed_10m": 15.6,
-        "wind_direction_10m": 262
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Kenya",
-      "country_code": "KE",
-      "city": "Malindi",
-      "latitude": -3.2138,
-      "longitude": 40.1169,
-      "timestamp": "2026-12-04T17:35:15.426870",
-      "current": {
-        "time": "2026-12-04T20:30",
-        "interval": 900,
-        "temperature_2m": 27.5,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 32.5,
-        "weather_code": 3,
-        "wind_speed_10m": 11.6,
-        "wind_direction_10m": 85
+        "temperature_2m": 28.7,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 33.6,
+        "weather_code": 1,
+        "wind_speed_10m": 12.5,
+        "wind_direction_10m": 67
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Nakuru",
       "latitude": -0.3031,
       "longitude": 36.08,
-      "timestamp": "2026-12-04T17:35:15.427254",
+      "timestamp": "2026-12-05T17:37:51.138271",
       "current": {
-        "time": "2026-12-04T20:30",
+        "time": "2026-12-05T20:30",
         "interval": 900,
-        "temperature_2m": 20.5,
-        "relative_humidity_2m": 67,
-        "apparent_temperature": 19.8,
+        "temperature_2m": 21.1,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 19.9,
         "weather_code": 3,
-        "wind_speed_10m": 14.1,
-        "wind_direction_10m": 321
+        "wind_speed_10m": 11.1,
+        "wind_direction_10m": 333
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Kenya",
+      "country_code": "KE",
+      "city": "Kisumu",
+      "latitude": -0.1022,
+      "longitude": 34.7617,
+      "timestamp": "2026-12-05T17:37:51.143467",
+      "current": {
+        "time": "2026-12-05T20:30",
+        "interval": 900,
+        "temperature_2m": 24.5,
+        "relative_humidity_2m": 71,
+        "apparent_temperature": 26.3,
+        "weather_code": 3,
+        "wind_speed_10m": 9.6,
+        "wind_direction_10m": 282
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Kenya",
+      "country_code": "KE",
+      "city": "Malindi",
+      "latitude": -3.2138,
+      "longitude": 40.1169,
+      "timestamp": "2026-12-05T17:37:51.145721",
+      "current": {
+        "time": "2026-12-05T20:30",
+        "interval": 900,
+        "temperature_2m": 27.7,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 32.5,
+        "weather_code": 0,
+        "wind_speed_10m": 13.3,
+        "wind_direction_10m": 80
       },
       "history_24h": null
     }

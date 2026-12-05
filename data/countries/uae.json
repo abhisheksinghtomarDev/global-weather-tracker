@@ -1,6 +1,6 @@
 {
   "country": "UAE",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "cities": [
     {
       "country": "UAE",
@@ -8,54 +8,16 @@
       "city": "Dubai",
       "latitude": 25.2048,
       "longitude": 55.2708,
-      "timestamp": "2026-12-04T17:35:15.341560",
+      "timestamp": "2026-12-05T17:37:50.967083",
       "current": {
-        "time": "2026-12-04T21:30",
+        "time": "2026-12-05T21:30",
         "interval": 900,
-        "temperature_2m": 25.3,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 25.5,
-        "weather_code": 0,
-        "wind_speed_10m": 19.6,
-        "wind_direction_10m": 264
-      },
-      "history_24h": null
-    },
-    {
-      "country": "UAE",
-      "country_code": "AE",
-      "city": "Sharjah",
-      "latitude": 25.3463,
-      "longitude": 55.4209,
-      "timestamp": "2026-12-04T17:35:15.344441",
-      "current": {
-        "time": "2026-12-04T21:30",
-        "interval": 900,
-        "temperature_2m": 24.7,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 25.1,
-        "weather_code": 1,
-        "wind_speed_10m": 16.8,
-        "wind_direction_10m": 255
-      },
-      "history_24h": null
-    },
-    {
-      "country": "UAE",
-      "country_code": "AE",
-      "city": "Ras Al Khaimah",
-      "latitude": 25.7895,
-      "longitude": 55.9432,
-      "timestamp": "2026-12-04T17:35:15.345544",
-      "current": {
-        "time": "2026-12-04T21:30",
-        "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 66,
+        "temperature_2m": 25.2,
+        "relative_humidity_2m": 63,
         "apparent_temperature": 27.0,
-        "weather_code": 3,
-        "wind_speed_10m": 13.6,
-        "wind_direction_10m": 217
+        "weather_code": 0,
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 264
       },
       "history_24h": null
     },
@@ -65,16 +27,35 @@
       "city": "Abu Dhabi",
       "latitude": 24.4539,
       "longitude": 54.3773,
-      "timestamp": "2026-12-04T17:35:15.346865",
+      "timestamp": "2026-12-05T17:37:50.968078",
       "current": {
-        "time": "2026-12-04T21:30",
+        "time": "2026-12-05T21:30",
         "interval": 900,
-        "temperature_2m": 24.5,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 24.5,
-        "weather_code": 1,
-        "wind_speed_10m": 17.9,
-        "wind_direction_10m": 306
+        "temperature_2m": 23.5,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 25.9,
+        "weather_code": 2,
+        "wind_speed_10m": 6.0,
+        "wind_direction_10m": 319
+      },
+      "history_24h": null
+    },
+    {
+      "country": "UAE",
+      "country_code": "AE",
+      "city": "Sharjah",
+      "latitude": 25.3463,
+      "longitude": 55.4209,
+      "timestamp": "2026-12-05T17:37:50.969004",
+      "current": {
+        "time": "2026-12-05T21:30",
+        "interval": 900,
+        "temperature_2m": 23.3,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 25.5,
+        "weather_code": 3,
+        "wind_speed_10m": 5.6,
+        "wind_direction_10m": 243
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Al Ain",
       "latitude": 24.2075,
       "longitude": 55.7447,
-      "timestamp": "2026-12-04T17:35:15.348520",
+      "timestamp": "2026-12-05T17:37:50.973022",
       "current": {
-        "time": "2026-12-04T21:30",
+        "time": "2026-12-05T21:30",
         "interval": 900,
-        "temperature_2m": 21.2,
-        "relative_humidity_2m": 73,
-        "apparent_temperature": 22.0,
-        "weather_code": 0,
-        "wind_speed_10m": 8.4,
-        "wind_direction_10m": 313
+        "temperature_2m": 20.7,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 21.2,
+        "weather_code": 2,
+        "wind_speed_10m": 7.8,
+        "wind_direction_10m": 355
+      },
+      "history_24h": null
+    },
+    {
+      "country": "UAE",
+      "country_code": "AE",
+      "city": "Ras Al Khaimah",
+      "latitude": 25.7895,
+      "longitude": 55.9432,
+      "timestamp": "2026-12-05T17:37:50.975916",
+      "current": {
+        "time": "2026-12-05T21:30",
+        "interval": 900,
+        "temperature_2m": 23.7,
+        "relative_humidity_2m": 67,
+        "apparent_temperature": 25.1,
+        "weather_code": 1,
+        "wind_speed_10m": 7.7,
+        "wind_direction_10m": 143
       },
       "history_24h": null
     }

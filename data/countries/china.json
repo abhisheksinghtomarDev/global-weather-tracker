@@ -1,6 +1,6 @@
 {
   "country": "China",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "cities": [
     {
       "country": "China",
@@ -8,16 +8,16 @@
       "city": "Beijing",
       "latitude": 39.9042,
       "longitude": 116.4074,
-      "timestamp": "2026-12-04T17:35:15.258485",
+      "timestamp": "2026-12-05T17:37:50.793427",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 2.9,
-        "relative_humidity_2m": 59,
-        "apparent_temperature": -0.7,
+        "temperature_2m": 3.9,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": 0.9,
         "weather_code": 3,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 22
+        "wind_speed_10m": 3.6,
+        "wind_direction_10m": 160
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Shanghai",
       "latitude": 31.2304,
       "longitude": 121.4737,
-      "timestamp": "2026-12-04T17:35:15.259324",
+      "timestamp": "2026-12-05T17:37:50.798757",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 17.5,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 17.4,
-        "weather_code": 0,
-        "wind_speed_10m": 13.6,
-        "wind_direction_10m": 168
+        "temperature_2m": 18.9,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": 21.2,
+        "weather_code": 1,
+        "wind_speed_10m": 4.2,
+        "wind_direction_10m": 216
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Guangzhou",
       "latitude": 23.1291,
       "longitude": 113.2644,
-      "timestamp": "2026-12-04T17:35:15.261096",
+      "timestamp": "2026-12-05T17:37:50.801042",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 23.0,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 25.3,
+        "temperature_2m": 23.6,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 28.0,
         "weather_code": 3,
-        "wind_speed_10m": 10.0,
-        "wind_direction_10m": 144
-      },
-      "history_24h": null
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "city": "Hangzhou",
-      "latitude": 30.2741,
-      "longitude": 120.1551,
-      "timestamp": "2026-12-04T17:35:15.261925",
-      "current": {
-        "time": "2026-12-05T01:30",
-        "interval": 900,
-        "temperature_2m": 17.8,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 18.4,
-        "weather_code": 51,
-        "wind_speed_10m": 7.0,
-        "wind_direction_10m": 177
+        "wind_speed_10m": 7.6,
+        "wind_direction_10m": 166
       },
       "history_24h": null
     },
@@ -84,16 +65,16 @@
       "city": "Shenzhen",
       "latitude": 22.5431,
       "longitude": 114.0579,
-      "timestamp": "2026-12-04T17:35:15.262892",
+      "timestamp": "2026-12-05T17:37:50.801897",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 23.3,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 26.0,
+        "temperature_2m": 23.5,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 27.5,
         "weather_code": 3,
-        "wind_speed_10m": 12.1,
-        "wind_direction_10m": 117
+        "wind_speed_10m": 11.0,
+        "wind_direction_10m": 138
       },
       "history_24h": null
     },
@@ -103,35 +84,35 @@
       "city": "Chengdu",
       "latitude": 30.5728,
       "longitude": 104.0668,
-      "timestamp": "2026-12-04T17:35:15.263527",
+      "timestamp": "2026-12-05T17:37:50.803370",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 10.8,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 10.5,
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 10.7,
         "weather_code": 0,
-        "wind_speed_10m": 1.7,
-        "wind_direction_10m": 342
+        "wind_speed_10m": 3.7,
+        "wind_direction_10m": 29
       },
       "history_24h": null
     },
     {
       "country": "China",
       "country_code": "CN",
-      "city": "Xi'an",
-      "latitude": 34.3416,
-      "longitude": 108.9398,
-      "timestamp": "2026-12-04T17:35:15.266032",
+      "city": "Hangzhou",
+      "latitude": 30.2741,
+      "longitude": 120.1551,
+      "timestamp": "2026-12-05T17:37:50.805660",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 6.6,
-        "relative_humidity_2m": 87,
-        "apparent_temperature": 3.6,
-        "weather_code": 45,
-        "wind_speed_10m": 11.0,
-        "wind_direction_10m": 190
+        "temperature_2m": 18.0,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 20.3,
+        "weather_code": 0,
+        "wind_speed_10m": 3.0,
+        "wind_direction_10m": 142
       },
       "history_24h": null
     },
@@ -141,16 +122,35 @@
       "city": "Wuhan",
       "latitude": 30.5928,
       "longitude": 114.3055,
-      "timestamp": "2026-12-04T17:35:15.267513",
+      "timestamp": "2026-12-05T17:37:50.806711",
       "current": {
-        "time": "2026-12-05T01:30",
+        "time": "2026-12-06T01:30",
         "interval": 900,
-        "temperature_2m": 19.6,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 19.3,
-        "weather_code": 0,
-        "wind_speed_10m": 17.3,
-        "wind_direction_10m": 158
+        "temperature_2m": 13.7,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 13.2,
+        "weather_code": 95,
+        "wind_speed_10m": 10.5,
+        "wind_direction_10m": 19
+      },
+      "history_24h": null
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "city": "Xi'an",
+      "latitude": 34.3416,
+      "longitude": 108.9398,
+      "timestamp": "2026-12-05T17:37:50.807902",
+      "current": {
+        "time": "2026-12-06T01:30",
+        "interval": 900,
+        "temperature_2m": 9.6,
+        "relative_humidity_2m": 87,
+        "apparent_temperature": 6.5,
+        "weather_code": 2,
+        "wind_speed_10m": 16.5,
+        "wind_direction_10m": 41
       },
       "history_24h": null
     }
