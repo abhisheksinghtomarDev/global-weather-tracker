@@ -1,80 +1,42 @@
 {
   "country": "Saudi Arabia",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "cities": [
-    {
-      "country": "Saudi Arabia",
-      "country_code": "SA",
-      "city": "Riyadh",
-      "latitude": 24.7136,
-      "longitude": 46.6753,
-      "timestamp": "2026-12-05T17:37:50.953545",
-      "current": {
-        "time": "2026-12-05T20:30",
-        "interval": 900,
-        "temperature_2m": 22.1,
-        "relative_humidity_2m": 32,
-        "apparent_temperature": 19.0,
-        "weather_code": 0,
-        "wind_speed_10m": 11.9,
-        "wind_direction_10m": 151
-      },
-      "history_24h": null
-    },
     {
       "country": "Saudi Arabia",
       "country_code": "SA",
       "city": "Jeddah",
       "latitude": 21.4858,
       "longitude": 39.1925,
-      "timestamp": "2026-12-05T17:37:50.955399",
+      "timestamp": "2026-12-06T17:34:45.020030",
       "current": {
-        "time": "2026-12-05T20:30",
+        "time": "2026-12-06T20:30",
         "interval": 900,
-        "temperature_2m": 26.8,
-        "relative_humidity_2m": 61,
-        "apparent_temperature": 27.9,
-        "weather_code": 0,
-        "wind_speed_10m": 14.5,
-        "wind_direction_10m": 354
+        "temperature_2m": 26.2,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": 26.5,
+        "weather_code": 3,
+        "wind_speed_10m": 16.2,
+        "wind_direction_10m": 359
       },
       "history_24h": null
     },
     {
       "country": "Saudi Arabia",
       "country_code": "SA",
-      "city": "Mecca",
-      "latitude": 21.3891,
-      "longitude": 39.8579,
-      "timestamp": "2026-12-05T17:37:50.959252",
+      "city": "Riyadh",
+      "latitude": 24.7136,
+      "longitude": 46.6753,
+      "timestamp": "2026-12-06T17:34:45.025823",
       "current": {
-        "time": "2026-12-05T20:30",
+        "time": "2026-12-06T20:30",
         "interval": 900,
-        "temperature_2m": 24.1,
-        "relative_humidity_2m": 67,
-        "apparent_temperature": 25.1,
-        "weather_code": 1,
-        "wind_speed_10m": 11.6,
-        "wind_direction_10m": 339
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Saudi Arabia",
-      "country_code": "SA",
-      "city": "Dammam",
-      "latitude": 26.4207,
-      "longitude": 50.0888,
-      "timestamp": "2026-12-05T17:37:50.963173",
-      "current": {
-        "time": "2026-12-05T20:30",
-        "interval": 900,
-        "temperature_2m": 20.3,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": 21.5,
-        "weather_code": 1,
-        "wind_speed_10m": 4.0,
-        "wind_direction_10m": 153
+        "temperature_2m": 26.5,
+        "relative_humidity_2m": 38,
+        "apparent_temperature": 26.2,
+        "weather_code": 2,
+        "wind_speed_10m": 3.6,
+        "wind_direction_10m": 186
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Medina",
       "latitude": 24.5247,
       "longitude": 39.5692,
-      "timestamp": "2026-12-05T17:37:50.965420",
+      "timestamp": "2026-12-06T17:34:45.029180",
       "current": {
-        "time": "2026-12-05T20:30",
+        "time": "2026-12-06T20:30",
         "interval": 900,
-        "temperature_2m": 22.1,
-        "relative_humidity_2m": 69,
-        "apparent_temperature": 22.9,
+        "temperature_2m": 22.0,
+        "relative_humidity_2m": 30,
+        "apparent_temperature": 19.2,
         "weather_code": 0,
-        "wind_speed_10m": 9.5,
-        "wind_direction_10m": 255
+        "wind_speed_10m": 9.0,
+        "wind_direction_10m": 299
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "city": "Dammam",
+      "latitude": 26.4207,
+      "longitude": 50.0888,
+      "timestamp": "2026-12-06T17:34:45.031584",
+      "current": {
+        "time": "2026-12-06T20:30",
+        "interval": 900,
+        "temperature_2m": 23.5,
+        "relative_humidity_2m": 65,
+        "apparent_temperature": 24.9,
+        "weather_code": 3,
+        "wind_speed_10m": 6.4,
+        "wind_direction_10m": 128
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "city": "Mecca",
+      "latitude": 21.3891,
+      "longitude": 39.8579,
+      "timestamp": "2026-12-06T17:34:45.033573",
+      "current": {
+        "time": "2026-12-06T20:30",
+        "interval": 900,
+        "temperature_2m": 23.3,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": 23.1,
+        "weather_code": 3,
+        "wind_speed_10m": 12.7,
+        "wind_direction_10m": 344
       },
       "history_24h": null
     }
