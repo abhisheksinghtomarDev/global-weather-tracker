@@ -1,6 +1,6 @@
 {
   "country": "Norway",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "cities": [
     {
       "country": "Norway",
@@ -8,73 +8,16 @@
       "city": "Oslo",
       "latitude": 59.9139,
       "longitude": 10.7522,
-      "timestamp": "2026-12-06T17:34:45.077975",
+      "timestamp": "2026-12-07T22:20:23.448699",
       "current": {
-        "time": "2026-12-06T18:30",
+        "time": "2026-12-07T23:15",
         "interval": 900,
-        "temperature_2m": -0.8,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": -3.9,
+        "temperature_2m": -1.1,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": -4.1,
         "weather_code": 0,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 82
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "city": "Trondheim",
-      "latitude": 63.4305,
-      "longitude": 10.3951,
-      "timestamp": "2026-12-06T17:34:45.179585",
-      "current": {
-        "time": "2026-12-06T18:30",
-        "interval": 900,
-        "temperature_2m": 7.0,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 3.1,
-        "weather_code": 55,
-        "wind_speed_10m": 17.6,
-        "wind_direction_10m": 244
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "city": "Stavanger",
-      "latitude": 58.969,
-      "longitude": 5.7331,
-      "timestamp": "2026-12-06T17:34:45.181922",
-      "current": {
-        "time": "2026-12-06T18:30",
-        "interval": 900,
-        "temperature_2m": 4.9,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 3.2,
-        "weather_code": 2,
-        "wind_speed_10m": 2.2,
-        "wind_direction_10m": 135
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "city": "Tromso",
-      "latitude": 69.6492,
-      "longitude": 18.9553,
-      "timestamp": "2026-12-06T17:34:45.185997",
-      "current": {
-        "time": "2026-12-06T18:30",
-        "interval": 900,
-        "temperature_2m": 2.7,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": -3.6,
-        "weather_code": 53,
-        "wind_speed_10m": 29.9,
-        "wind_direction_10m": 205
+        "wind_speed_10m": 2.9,
+        "wind_direction_10m": 123
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Bergen",
       "latitude": 60.3913,
       "longitude": 5.3221,
-      "timestamp": "2026-12-06T17:34:46.096160",
+      "timestamp": "2026-12-07T22:20:23.455482",
       "current": {
-        "time": "2026-12-06T18:30",
+        "time": "2026-12-07T23:15",
         "interval": 900,
-        "temperature_2m": 6.6,
+        "temperature_2m": 3.4,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": -0.3,
+        "weather_code": 1,
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 353
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "latitude": 63.4305,
+      "longitude": 10.3951,
+      "timestamp": "2026-12-07T22:20:23.456502",
+      "current": {
+        "time": "2026-12-07T23:15",
+        "interval": 900,
+        "temperature_2m": 2.6,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": -3.1,
+        "weather_code": 51,
+        "wind_speed_10m": 24.5,
+        "wind_direction_10m": 297
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "city": "Stavanger",
+      "latitude": 58.969,
+      "longitude": 5.7331,
+      "timestamp": "2026-12-07T22:20:23.460720",
+      "current": {
+        "time": "2026-12-07T23:15",
+        "interval": 900,
+        "temperature_2m": 5.7,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 1.4,
+        "weather_code": 1,
+        "wind_speed_10m": 19.1,
+        "wind_direction_10m": 336
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "city": "Tromso",
+      "latitude": 69.6492,
+      "longitude": 18.9553,
+      "timestamp": "2026-12-07T22:20:23.463658",
+      "current": {
+        "time": "2026-12-07T23:15",
+        "interval": 900,
+        "temperature_2m": 2.2,
         "relative_humidity_2m": 93,
-        "apparent_temperature": 4.2,
+        "apparent_temperature": -1.4,
         "weather_code": 3,
-        "wind_speed_10m": 8.6,
-        "wind_direction_10m": 126
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 25
       },
       "history_24h": null
     }
