@@ -1,61 +1,23 @@
 {
   "country": "India",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "cities": [
     {
       "country": "India",
       "country_code": "IN",
-      "city": "Delhi",
-      "latitude": 28.7041,
-      "longitude": 77.1025,
-      "timestamp": "2026-12-07T22:20:23.274280",
+      "city": "Hyderabad",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "timestamp": "2026-12-08T21:01:30.530403",
       "current": {
-        "time": "2026-12-08T03:45",
+        "time": "2026-12-09T02:30",
         "interval": 900,
-        "temperature_2m": 12.6,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 11.5,
-        "weather_code": 1,
-        "wind_speed_10m": 6.0,
-        "wind_direction_10m": 307
-      },
-      "history_24h": null
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "city": "Mumbai",
-      "latitude": 19.076,
-      "longitude": 72.8777,
-      "timestamp": "2026-12-07T22:20:23.275343",
-      "current": {
-        "time": "2026-12-08T03:45",
-        "interval": 900,
-        "temperature_2m": 24.7,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 27.5,
+        "temperature_2m": 21.2,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 23.5,
         "weather_code": 0,
-        "wind_speed_10m": 2.2,
-        "wind_direction_10m": 351
-      },
-      "history_24h": null
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "city": "Chennai",
-      "latitude": 13.0827,
-      "longitude": 80.2707,
-      "timestamp": "2026-12-07T22:20:23.282308",
-      "current": {
-        "time": "2026-12-08T03:45",
-        "interval": 900,
-        "temperature_2m": 23.3,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 26.2,
-        "weather_code": 3,
-        "wind_speed_10m": 8.4,
-        "wind_direction_10m": 353
+        "wind_speed_10m": 3.8,
+        "wind_direction_10m": 135
       },
       "history_24h": null
     },
@@ -65,73 +27,16 @@
       "city": "Kolkata",
       "latitude": 22.5726,
       "longitude": 88.3639,
-      "timestamp": "2026-12-07T22:20:23.288472",
+      "timestamp": "2026-12-08T21:01:30.534335",
       "current": {
-        "time": "2026-12-08T03:45",
+        "time": "2026-12-09T02:30",
         "interval": 900,
-        "temperature_2m": 19.4,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 21.3,
+        "temperature_2m": 19.0,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 19.9,
         "weather_code": 0,
-        "wind_speed_10m": 4.7,
-        "wind_direction_10m": 272
-      },
-      "history_24h": null
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "city": "Hyderabad",
-      "latitude": 17.385,
-      "longitude": 78.4867,
-      "timestamp": "2026-12-07T22:20:23.290620",
-      "current": {
-        "time": "2026-12-08T03:45",
-        "interval": 900,
-        "temperature_2m": 20.4,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 22.4,
-        "weather_code": 0,
-        "wind_speed_10m": 3.2,
-        "wind_direction_10m": 267
-      },
-      "history_24h": null
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "city": "Bangalore",
-      "latitude": 12.9716,
-      "longitude": 77.5946,
-      "timestamp": "2026-12-07T22:20:23.294460",
-      "current": {
-        "time": "2026-12-08T03:45",
-        "interval": 900,
-        "temperature_2m": 17.3,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 17.4,
-        "weather_code": 3,
-        "wind_speed_10m": 8.9,
-        "wind_direction_10m": 63
-      },
-      "history_24h": null
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "city": "Ahmedabad",
-      "latitude": 23.0225,
-      "longitude": 72.5714,
-      "timestamp": "2026-12-07T22:20:23.297034",
-      "current": {
-        "time": "2026-12-08T03:45",
-        "interval": 900,
-        "temperature_2m": 22.4,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 23.4,
-        "weather_code": 1,
-        "wind_speed_10m": 6.3,
-        "wind_direction_10m": 340
+        "wind_speed_10m": 2.7,
+        "wind_direction_10m": 228
       },
       "history_24h": null
     },
@@ -141,16 +46,111 @@
       "city": "Jaipur",
       "latitude": 26.9124,
       "longitude": 75.7873,
-      "timestamp": "2026-12-07T22:20:23.302107",
+      "timestamp": "2026-12-08T21:01:30.538147",
       "current": {
-        "time": "2026-12-08T03:45",
+        "time": "2026-12-09T02:30",
         "interval": 900,
-        "temperature_2m": 15.3,
-        "relative_humidity_2m": 56,
-        "apparent_temperature": 13.7,
+        "temperature_2m": 16.9,
+        "relative_humidity_2m": 65,
+        "apparent_temperature": 15.9,
+        "weather_code": 0,
+        "wind_speed_10m": 7.3,
+        "wind_direction_10m": 46
+      },
+      "history_24h": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "city": "Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "timestamp": "2026-12-08T21:01:30.540262",
+      "current": {
+        "time": "2026-12-09T02:30",
+        "interval": 900,
+        "temperature_2m": 17.5,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 17.4,
         "weather_code": 1,
-        "wind_speed_10m": 4.7,
-        "wind_direction_10m": 32
+        "wind_speed_10m": 8.1,
+        "wind_direction_10m": 55
+      },
+      "history_24h": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "city": "Chennai",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "timestamp": "2026-12-08T21:01:30.542764",
+      "current": {
+        "time": "2026-12-09T02:30",
+        "interval": 900,
+        "temperature_2m": 24.6,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 27.3,
+        "weather_code": 3,
+        "wind_speed_10m": 10.6,
+        "wind_direction_10m": 19
+      },
+      "history_24h": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "city": "Mumbai",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "timestamp": "2026-12-08T21:01:30.553883",
+      "current": {
+        "time": "2026-12-09T02:30",
+        "interval": 900,
+        "temperature_2m": 25.0,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": 26.8,
+        "weather_code": 0,
+        "wind_speed_10m": 3.3,
+        "wind_direction_10m": 13
+      },
+      "history_24h": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "city": "Ahmedabad",
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "timestamp": "2026-12-08T21:01:31.564025",
+      "current": {
+        "time": "2026-12-09T02:30",
+        "interval": 900,
+        "temperature_2m": 22.5,
+        "relative_humidity_2m": 63,
+        "apparent_temperature": 23.1,
+        "weather_code": 0,
+        "wind_speed_10m": 7.7,
+        "wind_direction_10m": 336
+      },
+      "history_24h": null
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "city": "Delhi",
+      "latitude": 28.7041,
+      "longitude": 77.1025,
+      "timestamp": "2026-12-08T21:01:31.566207",
+      "current": {
+        "time": "2026-12-09T02:30",
+        "interval": 900,
+        "temperature_2m": 14.1,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 13.1,
+        "weather_code": 0,
+        "wind_speed_10m": 4.9,
+        "wind_direction_10m": 303
       },
       "history_24h": null
     }
