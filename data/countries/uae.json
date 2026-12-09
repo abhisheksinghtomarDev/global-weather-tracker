@@ -1,6 +1,6 @@
 {
   "country": "UAE",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "cities": [
     {
       "country": "UAE",
@@ -8,16 +8,16 @@
       "city": "Dubai",
       "latitude": 25.2048,
       "longitude": 55.2708,
-      "timestamp": "2026-12-08T21:01:30.643722",
+      "timestamp": "2026-12-09T23:47:45.906741",
       "current": {
-        "time": "2026-12-09T01:00",
+        "time": "2026-12-10T03:45",
         "interval": 900,
-        "temperature_2m": 24.9,
-        "relative_humidity_2m": 73,
-        "apparent_temperature": 28.1,
+        "temperature_2m": 23.4,
+        "relative_humidity_2m": 61,
+        "apparent_temperature": 21.8,
         "weather_code": 0,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 135
+        "wind_speed_10m": 23.7,
+        "wind_direction_10m": 284
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Abu Dhabi",
       "latitude": 24.4539,
       "longitude": 54.3773,
-      "timestamp": "2026-12-08T21:01:30.644704",
+      "timestamp": "2026-12-09T23:47:45.907971",
       "current": {
-        "time": "2026-12-09T01:00",
+        "time": "2026-12-10T03:45",
         "interval": 900,
-        "temperature_2m": 23.8,
-        "relative_humidity_2m": 72,
-        "apparent_temperature": 25.3,
+        "temperature_2m": 22.4,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 20.5,
         "weather_code": 0,
-        "wind_speed_10m": 10.6,
-        "wind_direction_10m": 130
+        "wind_speed_10m": 26.4,
+        "wind_direction_10m": 313
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Sharjah",
       "latitude": 25.3463,
       "longitude": 55.4209,
-      "timestamp": "2026-12-08T21:01:30.645892",
+      "timestamp": "2026-12-09T23:47:45.922730",
       "current": {
-        "time": "2026-12-09T01:00",
+        "time": "2026-12-10T03:45",
         "interval": 900,
-        "temperature_2m": 23.1,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 25.9,
-        "weather_code": 0,
-        "wind_speed_10m": 4.4,
-        "wind_direction_10m": 125
-      },
-      "history_24h": null
-    },
-    {
-      "country": "UAE",
-      "country_code": "AE",
-      "city": "Ras Al Khaimah",
-      "latitude": 25.7895,
-      "longitude": 55.9432,
-      "timestamp": "2026-12-08T21:01:30.646862",
-      "current": {
-        "time": "2026-12-09T01:00",
-        "interval": 900,
-        "temperature_2m": 24.6,
-        "relative_humidity_2m": 55,
-        "apparent_temperature": 25.7,
-        "weather_code": 0,
-        "wind_speed_10m": 3.8,
-        "wind_direction_10m": 163
+        "temperature_2m": 23.3,
+        "relative_humidity_2m": 58,
+        "apparent_temperature": 22.0,
+        "weather_code": 2,
+        "wind_speed_10m": 19.1,
+        "wind_direction_10m": 273
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Al Ain",
       "latitude": 24.2075,
       "longitude": 55.7447,
-      "timestamp": "2026-12-08T21:01:30.647655",
+      "timestamp": "2026-12-09T23:47:45.923992",
       "current": {
-        "time": "2026-12-09T01:00",
+        "time": "2026-12-10T03:45",
         "interval": 900,
-        "temperature_2m": 23.0,
-        "relative_humidity_2m": 40,
-        "apparent_temperature": 21.2,
-        "weather_code": 1,
-        "wind_speed_10m": 9.6,
-        "wind_direction_10m": 147
+        "temperature_2m": 19.7,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 19.4,
+        "weather_code": 0,
+        "wind_speed_10m": 11.9,
+        "wind_direction_10m": 321
+      },
+      "history_24h": null
+    },
+    {
+      "country": "UAE",
+      "country_code": "AE",
+      "city": "Ras Al Khaimah",
+      "latitude": 25.7895,
+      "longitude": 55.9432,
+      "timestamp": "2026-12-09T23:47:45.925370",
+      "current": {
+        "time": "2026-12-10T03:45",
+        "interval": 900,
+        "temperature_2m": 24.5,
+        "relative_humidity_2m": 56,
+        "apparent_temperature": 23.6,
+        "weather_code": 3,
+        "wind_speed_10m": 18.2,
+        "wind_direction_10m": 256
       },
       "history_24h": null
     }
