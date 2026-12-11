@@ -1,6 +1,6 @@
 {
   "country": "Finland",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "cities": [
     {
       "country": "Finland",
@@ -8,16 +8,16 @@
       "city": "Helsinki",
       "latitude": 60.1699,
       "longitude": 24.9384,
-      "timestamp": "2026-12-09T23:47:47.019840",
+      "timestamp": "2026-12-11T02:12:31.775978",
       "current": {
-        "time": "2026-12-10T01:45",
+        "time": "2026-12-11T04:00",
         "interval": 900,
-        "temperature_2m": -1.7,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": -6.2,
-        "weather_code": 3,
-        "wind_speed_10m": 11.9,
-        "wind_direction_10m": 143
+        "temperature_2m": -0.5,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": -8.7,
+        "weather_code": 73,
+        "wind_speed_10m": 38.5,
+        "wind_direction_10m": 114
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Tampere",
       "latitude": 61.4978,
       "longitude": 23.7608,
-      "timestamp": "2026-12-09T23:47:47.021911",
+      "timestamp": "2026-12-11T02:12:31.776816",
       "current": {
-        "time": "2026-12-10T01:45",
+        "time": "2026-12-11T04:00",
         "interval": 900,
-        "temperature_2m": -4.1,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": -9.0,
-        "weather_code": 3,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 154
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Turku",
-      "latitude": 60.4518,
-      "longitude": 22.2666,
-      "timestamp": "2026-12-09T23:47:47.023193",
-      "current": {
-        "time": "2026-12-10T01:45",
-        "interval": 900,
-        "temperature_2m": -1.8,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": -6.3,
-        "weather_code": 71,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 142
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Rovaniemi",
-      "latitude": 66.5039,
-      "longitude": 25.7294,
-      "timestamp": "2026-12-09T23:47:47.036006",
-      "current": {
-        "time": "2026-12-10T01:45",
-        "interval": 900,
-        "temperature_2m": -5.8,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": -11.1,
-        "weather_code": 71,
-        "wind_speed_10m": 15.5,
-        "wind_direction_10m": 146
+        "temperature_2m": -2.3,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": -8.7,
+        "weather_code": 73,
+        "wind_speed_10m": 24.5,
+        "wind_direction_10m": 82
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Oulu",
       "latitude": 65.0121,
       "longitude": 25.4651,
-      "timestamp": "2026-12-09T23:47:47.038206",
+      "timestamp": "2026-12-11T02:12:31.778165",
       "current": {
-        "time": "2026-12-10T01:45",
+        "time": "2026-12-11T04:00",
         "interval": 900,
-        "temperature_2m": -4.3,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": -10.9,
+        "temperature_2m": -5.3,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": -10.3,
+        "weather_code": 1,
+        "wind_speed_10m": 14.4,
+        "wind_direction_10m": 81
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Rovaniemi",
+      "latitude": 66.5039,
+      "longitude": 25.7294,
+      "timestamp": "2026-12-11T02:12:31.778604",
+      "current": {
+        "time": "2026-12-11T04:00",
+        "interval": 900,
+        "temperature_2m": -7.6,
+        "relative_humidity_2m": 87,
+        "apparent_temperature": -12.1,
         "weather_code": 3,
-        "wind_speed_10m": 25.2,
-        "wind_direction_10m": 153
+        "wind_speed_10m": 9.0,
+        "wind_direction_10m": 64
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Turku",
+      "latitude": 60.4518,
+      "longitude": 22.2666,
+      "timestamp": "2026-12-11T02:12:31.779442",
+      "current": {
+        "time": "2026-12-11T04:00",
+        "interval": 900,
+        "temperature_2m": -1.7,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": -8.0,
+        "weather_code": 71,
+        "wind_speed_10m": 24.8,
+        "wind_direction_10m": 68
       },
       "history_24h": null
     }

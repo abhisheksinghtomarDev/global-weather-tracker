@@ -1,6 +1,6 @@
 {
   "country": "Indonesia",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "cities": [
     {
       "country": "Indonesia",
@@ -8,16 +8,16 @@
       "city": "Jakarta",
       "latitude": -6.2088,
       "longitude": 106.8456,
-      "timestamp": "2026-12-09T23:47:45.833283",
+      "timestamp": "2026-12-11T02:12:31.525472",
       "current": {
-        "time": "2026-12-10T06:45",
+        "time": "2026-12-11T09:00",
         "interval": 900,
-        "temperature_2m": 26.6,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 32.8,
-        "weather_code": 3,
-        "wind_speed_10m": 1.6,
-        "wind_direction_10m": 117
+        "temperature_2m": 30.7,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 37.1,
+        "weather_code": 1,
+        "wind_speed_10m": 1.5,
+        "wind_direction_10m": 187
       },
       "history_24h": null
     },
@@ -27,35 +27,16 @@
       "city": "Surabaya",
       "latitude": -7.2575,
       "longitude": 112.7521,
-      "timestamp": "2026-12-09T23:47:45.834613",
+      "timestamp": "2026-12-11T02:12:31.526189",
       "current": {
-        "time": "2026-12-10T06:45",
+        "time": "2026-12-11T09:00",
         "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 34.0,
-        "weather_code": 2,
-        "wind_speed_10m": 4.2,
-        "wind_direction_10m": 216
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Indonesia",
-      "country_code": "ID",
-      "city": "Bali",
-      "latitude": -8.4095,
-      "longitude": 115.1889,
-      "timestamp": "2026-12-09T23:47:45.839367",
-      "current": {
-        "time": "2026-12-10T07:45",
-        "interval": 900,
-        "temperature_2m": 24.8,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 29.6,
-        "weather_code": 0,
-        "wind_speed_10m": 3.1,
-        "wind_direction_10m": 87
+        "temperature_2m": 32.2,
+        "relative_humidity_2m": 61,
+        "apparent_temperature": 37.6,
+        "weather_code": 51,
+        "wind_speed_10m": 9.5,
+        "wind_direction_10m": 99
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Bandung",
       "latitude": -6.9175,
       "longitude": 107.6191,
-      "timestamp": "2026-12-09T23:47:45.841384",
+      "timestamp": "2026-12-11T02:12:31.526887",
       "current": {
-        "time": "2026-12-10T06:45",
+        "time": "2026-12-11T09:00",
         "interval": 900,
-        "temperature_2m": 22.4,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 26.2,
+        "temperature_2m": 27.0,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 31.7,
+        "weather_code": 2,
+        "wind_speed_10m": 4.2,
+        "wind_direction_10m": 149
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Indonesia",
+      "country_code": "ID",
+      "city": "Bali",
+      "latitude": -8.4095,
+      "longitude": 115.1889,
+      "timestamp": "2026-12-11T02:12:31.527591",
+      "current": {
+        "time": "2026-12-11T10:00",
+        "interval": 900,
+        "temperature_2m": 26.9,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 32.1,
         "weather_code": 1,
-        "wind_speed_10m": 2.1,
-        "wind_direction_10m": 70
+        "wind_speed_10m": 4.8,
+        "wind_direction_10m": 146
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Medan",
       "latitude": 3.5952,
       "longitude": 98.6722,
-      "timestamp": "2026-12-09T23:47:45.842629",
+      "timestamp": "2026-12-11T02:12:31.528309",
       "current": {
-        "time": "2026-12-10T06:45",
+        "time": "2026-12-11T09:00",
         "interval": 900,
-        "temperature_2m": 24.2,
-        "relative_humidity_2m": 99,
-        "apparent_temperature": 29.5,
-        "weather_code": 1,
-        "wind_speed_10m": 5.2,
-        "wind_direction_10m": 243
+        "temperature_2m": 27.9,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 33.6,
+        "weather_code": 3,
+        "wind_speed_10m": 3.0,
+        "wind_direction_10m": 76
       },
       "history_24h": null
     }

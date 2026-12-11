@@ -1,6 +1,6 @@
 {
   "country": "Sweden",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "cities": [
     {
       "country": "Sweden",
@@ -8,35 +8,16 @@
       "city": "Stockholm",
       "latitude": 59.3293,
       "longitude": 18.0686,
-      "timestamp": "2026-12-09T23:47:46.107416",
+      "timestamp": "2026-12-11T02:12:31.620486",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 1.3,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": -3.2,
-        "weather_code": 3,
-        "wind_speed_10m": 15.1,
-        "wind_direction_10m": 185
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "latitude": 57.7089,
-      "longitude": 11.9746,
-      "timestamp": "2026-12-09T23:47:46.115252",
-      "current": {
-        "time": "2026-12-10T00:45",
-        "interval": 900,
-        "temperature_2m": 3.4,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 0.3,
-        "weather_code": 3,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 169
+        "temperature_2m": 0.3,
+        "relative_humidity_2m": 88,
+        "apparent_temperature": -4.5,
+        "weather_code": 51,
+        "wind_speed_10m": 17.3,
+        "wind_direction_10m": 351
       },
       "history_24h": null
     },
@@ -46,16 +27,35 @@
       "city": "Malmo",
       "latitude": 55.6045,
       "longitude": 13.0038,
-      "timestamp": "2026-12-09T23:47:46.116622",
+      "timestamp": "2026-12-11T02:12:31.621712",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 5.3,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 0.8,
-        "weather_code": 3,
-        "wind_speed_10m": 21.6,
-        "wind_direction_10m": 287
+        "temperature_2m": 1.9,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": -2.6,
+        "weather_code": 1,
+        "wind_speed_10m": 13.3,
+        "wind_direction_10m": 293
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "latitude": 57.7089,
+      "longitude": 11.9746,
+      "timestamp": "2026-12-11T02:12:31.622521",
+      "current": {
+        "time": "2026-12-11T03:00",
+        "interval": 900,
+        "temperature_2m": -3.7,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": -7.2,
+        "weather_code": 0,
+        "wind_speed_10m": 4.3,
+        "wind_direction_10m": 150
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Uppsala",
       "latitude": 59.8588,
       "longitude": 17.6389,
-      "timestamp": "2026-12-09T23:47:46.117903",
+      "timestamp": "2026-12-11T02:12:31.623194",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": -0.0,
+        "temperature_2m": -0.2,
         "relative_humidity_2m": 88,
-        "apparent_temperature": -4.6,
-        "weather_code": 3,
-        "wind_speed_10m": 14.8,
-        "wind_direction_10m": 185
+        "apparent_temperature": -5.2,
+        "weather_code": 71,
+        "wind_speed_10m": 18.0,
+        "wind_direction_10m": 7
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Kiruna",
       "latitude": 67.8557,
       "longitude": 20.2253,
-      "timestamp": "2026-12-09T23:47:46.125500",
+      "timestamp": "2026-12-11T02:12:31.636952",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": -6.0,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": -10.4,
-        "weather_code": 73,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 141
+        "temperature_2m": -9.5,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": -13.6,
+        "weather_code": 71,
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 95
       },
       "history_24h": null
     }

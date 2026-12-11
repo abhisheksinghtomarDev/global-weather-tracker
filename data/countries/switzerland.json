@@ -1,42 +1,42 @@
 {
   "country": "Switzerland",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "cities": [
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "city": "Geneva",
-      "latitude": 46.2044,
-      "longitude": 6.1432,
-      "timestamp": "2026-12-09T23:47:46.159670",
+      "city": "Interlaken",
+      "latitude": 46.6863,
+      "longitude": 7.8632,
+      "timestamp": "2026-12-11T02:12:31.643780",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 3.6,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 1.7,
+        "temperature_2m": 6.4,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 4.5,
         "weather_code": 61,
-        "wind_speed_10m": 2.1,
-        "wind_direction_10m": 211
+        "wind_speed_10m": 2.7,
+        "wind_direction_10m": 203
       },
       "history_24h": null
     },
     {
       "country": "Switzerland",
       "country_code": "CH",
-      "city": "Zurich",
-      "latitude": 47.3769,
-      "longitude": 8.5417,
-      "timestamp": "2026-12-09T23:47:46.162166",
+      "city": "Geneva",
+      "latitude": 46.2044,
+      "longitude": 6.1432,
+      "timestamp": "2026-12-11T02:12:31.644468",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 4.8,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 2.2,
-        "weather_code": 61,
-        "wind_speed_10m": 6.8,
-        "wind_direction_10m": 238
+        "temperature_2m": 8.0,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 6.0,
+        "weather_code": 80,
+        "wind_speed_10m": 5.2,
+        "wind_direction_10m": 155
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Bern",
       "latitude": 46.948,
       "longitude": 7.4474,
-      "timestamp": "2026-12-09T23:47:46.179169",
+      "timestamp": "2026-12-11T02:12:31.645828",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 2.6,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 0.5,
+        "temperature_2m": 6.6,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 3.3,
         "weather_code": 61,
-        "wind_speed_10m": 1.9,
-        "wind_direction_10m": 68
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "city": "Interlaken",
-      "latitude": 46.6863,
-      "longitude": 7.8632,
-      "timestamp": "2026-12-09T23:47:46.180557",
-      "current": {
-        "time": "2026-12-10T00:45",
-        "interval": 900,
-        "temperature_2m": 4.0,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 2.0,
-        "weather_code": 61,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 72
+        "wind_speed_10m": 13.1,
+        "wind_direction_10m": 238
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Lucerne",
       "latitude": 47.0502,
       "longitude": 8.3093,
-      "timestamp": "2026-12-09T23:47:46.182314",
+      "timestamp": "2026-12-11T02:12:31.648532",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 4.4,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 1.9,
+        "temperature_2m": 8.3,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 3.9,
         "weather_code": 61,
-        "wind_speed_10m": 6.1,
-        "wind_direction_10m": 45
+        "wind_speed_10m": 18.1,
+        "wind_direction_10m": 249
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Zurich",
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "timestamp": "2026-12-11T02:12:31.656391",
+      "current": {
+        "time": "2026-12-11T03:00",
+        "interval": 900,
+        "temperature_2m": 7.2,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 3.7,
+        "weather_code": 61,
+        "wind_speed_10m": 15.0,
+        "wind_direction_10m": 240
       },
       "history_24h": null
     }

@@ -1,6 +1,6 @@
 {
   "country": "Austria",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "cities": [
     {
       "country": "Austria",
@@ -8,16 +8,16 @@
       "city": "Vienna",
       "latitude": 48.2082,
       "longitude": 16.3738,
-      "timestamp": "2026-12-09T23:47:46.881983",
+      "timestamp": "2026-12-11T02:12:31.746886",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 3.6,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": -1.1,
-        "weather_code": 61,
-        "wind_speed_10m": 18.7,
-        "wind_direction_10m": 271
+        "temperature_2m": 9.2,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 4.2,
+        "weather_code": 3,
+        "wind_speed_10m": 24.5,
+        "wind_direction_10m": 270
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Salzburg",
       "latitude": 47.8095,
       "longitude": 13.055,
-      "timestamp": "2026-12-09T23:47:46.975573",
+      "timestamp": "2026-12-11T02:12:31.747596",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 4.2,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 1.1,
+        "temperature_2m": 7.3,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 4.0,
         "weather_code": 61,
-        "wind_speed_10m": 8.7,
-        "wind_direction_10m": 315
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Austria",
-      "country_code": "AT",
-      "city": "Innsbruck",
-      "latitude": 47.2692,
-      "longitude": 11.4041,
-      "timestamp": "2026-12-09T23:47:46.976864",
-      "current": {
-        "time": "2026-12-10T00:45",
-        "interval": 900,
-        "temperature_2m": 4.4,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 1.7,
-        "weather_code": 61,
-        "wind_speed_10m": 5.5,
-        "wind_direction_10m": 191
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Austria",
-      "country_code": "AT",
-      "city": "Graz",
-      "latitude": 47.0707,
-      "longitude": 15.4395,
-      "timestamp": "2026-12-09T23:47:46.977733",
-      "current": {
-        "time": "2026-12-10T00:45",
-        "interval": 900,
-        "temperature_2m": -0.0,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": -2.6,
-        "weather_code": 45,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 162
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 276
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Hallstatt",
       "latitude": 47.5622,
       "longitude": 13.6493,
-      "timestamp": "2026-12-09T23:47:49.949459",
+      "timestamp": "2026-12-11T02:12:31.754029",
       "current": {
-        "time": "2026-12-10T00:45",
+        "time": "2026-12-11T03:00",
         "interval": 900,
-        "temperature_2m": 2.7,
-        "relative_humidity_2m": 99,
-        "apparent_temperature": -0.2,
+        "temperature_2m": 6.1,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": 3.6,
         "weather_code": 61,
-        "wind_speed_10m": 8.1,
-        "wind_direction_10m": 45
+        "wind_speed_10m": 7.5,
+        "wind_direction_10m": 17
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Austria",
+      "country_code": "AT",
+      "city": "Graz",
+      "latitude": 47.0707,
+      "longitude": 15.4395,
+      "timestamp": "2026-12-11T02:12:31.760712",
+      "current": {
+        "time": "2026-12-11T03:00",
+        "interval": 900,
+        "temperature_2m": 2.3,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 0.2,
+        "weather_code": 3,
+        "wind_speed_10m": 0.4,
+        "wind_direction_10m": 90
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Austria",
+      "country_code": "AT",
+      "city": "Innsbruck",
+      "latitude": 47.2692,
+      "longitude": 11.4041,
+      "timestamp": "2026-12-11T02:12:31.761472",
+      "current": {
+        "time": "2026-12-11T03:00",
+        "interval": 900,
+        "temperature_2m": 5.3,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 2.3,
+        "weather_code": 80,
+        "wind_speed_10m": 9.0,
+        "wind_direction_10m": 175
       },
       "history_24h": null
     }
