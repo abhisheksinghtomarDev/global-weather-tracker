@@ -1,23 +1,42 @@
 {
   "country": "New Zealand",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "cities": [
+    {
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "city": "Auckland",
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "timestamp": "2026-12-12T02:00:08.769759",
+      "current": {
+        "time": "2026-12-12T15:00",
+        "interval": 900,
+        "temperature_2m": 22.2,
+        "relative_humidity_2m": 57,
+        "apparent_temperature": 20.9,
+        "weather_code": 3,
+        "wind_speed_10m": 24.4,
+        "wind_direction_10m": 256
+      },
+      "history_24h": null
+    },
     {
       "country": "New Zealand",
       "country_code": "NZ",
       "city": "Wellington",
       "latitude": -41.2865,
       "longitude": 174.7762,
-      "timestamp": "2026-12-11T02:12:31.712045",
+      "timestamp": "2026-12-12T02:00:08.771425",
       "current": {
-        "time": "2026-12-11T15:00",
+        "time": "2026-12-12T15:00",
         "interval": 900,
-        "temperature_2m": 18.5,
-        "relative_humidity_2m": 63,
-        "apparent_temperature": 12.3,
-        "weather_code": 3,
-        "wind_speed_10m": 49.7,
-        "wind_direction_10m": 331
+        "temperature_2m": 20.4,
+        "relative_humidity_2m": 44,
+        "apparent_temperature": 15.3,
+        "weather_code": 0,
+        "wind_speed_10m": 40.8,
+        "wind_direction_10m": 305
       },
       "history_24h": null
     },
@@ -27,35 +46,16 @@
       "city": "Christchurch",
       "latitude": -43.5321,
       "longitude": 172.6362,
-      "timestamp": "2026-12-11T02:12:31.713537",
+      "timestamp": "2026-12-12T02:00:08.773650",
       "current": {
-        "time": "2026-12-11T15:00",
+        "time": "2026-12-12T15:00",
         "interval": 900,
-        "temperature_2m": 22.3,
-        "relative_humidity_2m": 35,
-        "apparent_temperature": 18.4,
-        "weather_code": 2,
-        "wind_speed_10m": 28.1,
-        "wind_direction_10m": 313
-      },
-      "history_24h": null
-    },
-    {
-      "country": "New Zealand",
-      "country_code": "NZ",
-      "city": "Rotorua",
-      "latitude": -38.1378,
-      "longitude": 176.2514,
-      "timestamp": "2026-12-11T02:12:31.714527",
-      "current": {
-        "time": "2026-12-11T15:00",
-        "interval": 900,
-        "temperature_2m": 18.9,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 19.1,
-        "weather_code": 53,
-        "wind_speed_10m": 12.0,
-        "wind_direction_10m": 324
+        "temperature_2m": 14.9,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": 11.4,
+        "weather_code": 95,
+        "wind_speed_10m": 24.2,
+        "wind_direction_10m": 206
       },
       "history_24h": null
     },
@@ -65,35 +65,35 @@
       "city": "Queenstown",
       "latitude": -45.0312,
       "longitude": 168.6626,
-      "timestamp": "2026-12-11T02:12:31.717748",
+      "timestamp": "2026-12-12T02:00:08.775589",
       "current": {
-        "time": "2026-12-11T15:00",
+        "time": "2026-12-12T15:00",
         "interval": 900,
-        "temperature_2m": 12.7,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 11.5,
-        "weather_code": 95,
-        "wind_speed_10m": 7.4,
-        "wind_direction_10m": 277
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 52,
+        "apparent_temperature": 8.8,
+        "weather_code": 51,
+        "wind_speed_10m": 18.1,
+        "wind_direction_10m": 238
       },
       "history_24h": null
     },
     {
       "country": "New Zealand",
       "country_code": "NZ",
-      "city": "Auckland",
-      "latitude": -36.8509,
-      "longitude": 174.7645,
-      "timestamp": "2026-12-11T02:12:31.723399",
+      "city": "Rotorua",
+      "latitude": -38.1378,
+      "longitude": 176.2514,
+      "timestamp": "2026-12-12T02:00:08.777484",
       "current": {
-        "time": "2026-12-11T15:00",
+        "time": "2026-12-12T15:00",
         "interval": 900,
-        "temperature_2m": 24.3,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 23.5,
-        "weather_code": 51,
-        "wind_speed_10m": 29.1,
-        "wind_direction_10m": 299
+        "temperature_2m": 20.3,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": 18.1,
+        "weather_code": 2,
+        "wind_speed_10m": 29.3,
+        "wind_direction_10m": 269
       },
       "history_24h": null
     }

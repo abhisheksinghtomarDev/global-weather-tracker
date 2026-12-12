@@ -1,42 +1,23 @@
 {
   "country": "Argentina",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "cities": [
-    {
-      "country": "Argentina",
-      "country_code": "AR",
-      "city": "Mendoza",
-      "latitude": -32.8895,
-      "longitude": -68.8458,
-      "timestamp": "2026-12-11T02:12:31.677251",
-      "current": {
-        "time": "2026-12-10T23:00",
-        "interval": 900,
-        "temperature_2m": 17.4,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 16.6,
-        "weather_code": 2,
-        "wind_speed_10m": 12.6,
-        "wind_direction_10m": 184
-      },
-      "history_24h": null
-    },
     {
       "country": "Argentina",
       "country_code": "AR",
       "city": "Buenos Aires",
       "latitude": -34.6037,
       "longitude": -58.3816,
-      "timestamp": "2026-12-11T02:12:31.677907",
+      "timestamp": "2026-12-12T02:00:08.724099",
       "current": {
-        "time": "2026-12-10T23:00",
+        "time": "2026-12-11T23:00",
         "interval": 900,
-        "temperature_2m": 22.3,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": 23.0,
+        "temperature_2m": 22.6,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 23.9,
         "weather_code": 3,
-        "wind_speed_10m": 8.0,
-        "wind_direction_10m": 144
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 94
       },
       "history_24h": null
     },
@@ -46,35 +27,35 @@
       "city": "Cordoba",
       "latitude": -31.4201,
       "longitude": -64.1888,
-      "timestamp": "2026-12-11T02:12:31.678975",
+      "timestamp": "2026-12-12T02:00:08.726268",
       "current": {
-        "time": "2026-12-10T23:00",
+        "time": "2026-12-11T23:00",
         "interval": 900,
-        "temperature_2m": 20.5,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 21.0,
+        "temperature_2m": 18.6,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 18.9,
         "weather_code": 2,
-        "wind_speed_10m": 4.5,
-        "wind_direction_10m": 358
+        "wind_speed_10m": 8.0,
+        "wind_direction_10m": 10
       },
       "history_24h": null
     },
     {
       "country": "Argentina",
       "country_code": "AR",
-      "city": "Bariloche",
-      "latitude": -41.1335,
-      "longitude": -71.3103,
-      "timestamp": "2026-12-11T02:12:31.681073",
+      "city": "Mendoza",
+      "latitude": -32.8895,
+      "longitude": -68.8458,
+      "timestamp": "2026-12-12T02:00:08.729944",
       "current": {
-        "time": "2026-12-10T23:00",
+        "time": "2026-12-11T23:00",
         "interval": 900,
-        "temperature_2m": 11.9,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 10.1,
-        "weather_code": 3,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 294
+        "temperature_2m": 17.9,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 19.0,
+        "weather_code": 2,
+        "wind_speed_10m": 1.5,
+        "wind_direction_10m": 83
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Rosario",
       "latitude": -32.9442,
       "longitude": -60.6505,
-      "timestamp": "2026-12-11T02:12:31.682440",
+      "timestamp": "2026-12-12T02:00:08.731482",
       "current": {
-        "time": "2026-12-10T23:00",
+        "time": "2026-12-11T23:00",
         "interval": 900,
-        "temperature_2m": 23.8,
-        "relative_humidity_2m": 70,
-        "apparent_temperature": 25.8,
-        "weather_code": 3,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 164
+        "temperature_2m": 20.3,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 22.1,
+        "weather_code": 0,
+        "wind_speed_10m": 10.4,
+        "wind_direction_10m": 116
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Argentina",
+      "country_code": "AR",
+      "city": "Bariloche",
+      "latitude": -41.1335,
+      "longitude": -71.3103,
+      "timestamp": "2026-12-12T02:00:08.733488",
+      "current": {
+        "time": "2026-12-11T23:00",
+        "interval": 900,
+        "temperature_2m": 11.8,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 11.1,
+        "weather_code": 2,
+        "wind_speed_10m": 2.7,
+        "wind_direction_10m": 242
       },
       "history_24h": null
     }

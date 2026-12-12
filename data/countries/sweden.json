@@ -1,6 +1,6 @@
 {
   "country": "Sweden",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "cities": [
     {
       "country": "Sweden",
@@ -8,35 +8,16 @@
       "city": "Stockholm",
       "latitude": 59.3293,
       "longitude": 18.0686,
-      "timestamp": "2026-12-11T02:12:31.620486",
+      "timestamp": "2026-12-12T02:00:08.656408",
       "current": {
-        "time": "2026-12-11T03:00",
+        "time": "2026-12-12T03:00",
         "interval": 900,
-        "temperature_2m": 0.3,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": -4.5,
-        "weather_code": 51,
-        "wind_speed_10m": 17.3,
-        "wind_direction_10m": 351
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "city": "Malmo",
-      "latitude": 55.6045,
-      "longitude": 13.0038,
-      "timestamp": "2026-12-11T02:12:31.621712",
-      "current": {
-        "time": "2026-12-11T03:00",
-        "interval": 900,
-        "temperature_2m": 1.9,
-        "relative_humidity_2m": 72,
-        "apparent_temperature": -2.6,
-        "weather_code": 1,
-        "wind_speed_10m": 13.3,
-        "wind_direction_10m": 293
+        "temperature_2m": -0.4,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": -5.7,
+        "weather_code": 2,
+        "wind_speed_10m": 18.4,
+        "wind_direction_10m": 355
       },
       "history_24h": null
     },
@@ -46,16 +27,35 @@
       "city": "Gothenburg",
       "latitude": 57.7089,
       "longitude": 11.9746,
-      "timestamp": "2026-12-11T02:12:31.622521",
+      "timestamp": "2026-12-12T02:00:08.659660",
       "current": {
-        "time": "2026-12-11T03:00",
+        "time": "2026-12-12T03:00",
         "interval": 900,
-        "temperature_2m": -3.7,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": -7.2,
+        "temperature_2m": -4.1,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": -8.1,
         "weather_code": 0,
-        "wind_speed_10m": 4.3,
-        "wind_direction_10m": 150
+        "wind_speed_10m": 7.6,
+        "wind_direction_10m": 357
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "city": "Malmo",
+      "latitude": 55.6045,
+      "longitude": 13.0038,
+      "timestamp": "2026-12-12T02:00:08.664134",
+      "current": {
+        "time": "2026-12-12T03:00",
+        "interval": 900,
+        "temperature_2m": 0.3,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": -5.9,
+        "weather_code": 3,
+        "wind_speed_10m": 24.1,
+        "wind_direction_10m": 348
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Uppsala",
       "latitude": 59.8588,
       "longitude": 17.6389,
-      "timestamp": "2026-12-11T02:12:31.623194",
+      "timestamp": "2026-12-12T02:00:08.665395",
       "current": {
-        "time": "2026-12-11T03:00",
+        "time": "2026-12-12T03:00",
         "interval": 900,
-        "temperature_2m": -0.2,
+        "temperature_2m": -1.4,
         "relative_humidity_2m": 88,
-        "apparent_temperature": -5.2,
-        "weather_code": 71,
-        "wind_speed_10m": 18.0,
-        "wind_direction_10m": 7
+        "apparent_temperature": -5.8,
+        "weather_code": 3,
+        "wind_speed_10m": 12.2,
+        "wind_direction_10m": 340
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Kiruna",
       "latitude": 67.8557,
       "longitude": 20.2253,
-      "timestamp": "2026-12-11T02:12:31.636952",
+      "timestamp": "2026-12-12T02:00:08.666872",
       "current": {
-        "time": "2026-12-11T03:00",
+        "time": "2026-12-12T03:00",
         "interval": 900,
-        "temperature_2m": -9.5,
+        "temperature_2m": -13.4,
         "relative_humidity_2m": 90,
-        "apparent_temperature": -13.6,
+        "apparent_temperature": -17.6,
         "weather_code": 71,
-        "wind_speed_10m": 5.4,
-        "wind_direction_10m": 95
+        "wind_speed_10m": 4.7,
+        "wind_direction_10m": 326
       },
       "history_24h": null
     }
