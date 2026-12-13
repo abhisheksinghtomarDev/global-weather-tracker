@@ -1,42 +1,42 @@
 {
   "country": "Ireland",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "cities": [
-    {
-      "country": "Ireland",
-      "country_code": "IE",
-      "city": "Dublin",
-      "latitude": 53.3498,
-      "longitude": -6.2603,
-      "timestamp": "2026-12-12T02:00:08.826498",
-      "current": {
-        "time": "2026-12-12T02:00",
-        "interval": 900,
-        "temperature_2m": 7.6,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 6.1,
-        "weather_code": 3,
-        "wind_speed_10m": 2.2,
-        "wind_direction_10m": 260
-      },
-      "history_24h": null
-    },
     {
       "country": "Ireland",
       "country_code": "IE",
       "city": "Cork",
       "latitude": 51.8969,
       "longitude": -8.4863,
-      "timestamp": "2026-12-12T02:00:08.828849",
+      "timestamp": "2026-12-13T00:46:37.633659",
       "current": {
-        "time": "2026-12-12T02:00",
+        "time": "2026-12-13T00:45",
         "interval": 900,
-        "temperature_2m": 10.1,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 9.6,
+        "temperature_2m": 8.9,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 6.8,
         "weather_code": 3,
-        "wind_speed_10m": 2.9,
-        "wind_direction_10m": 222
+        "wind_speed_10m": 8.6,
+        "wind_direction_10m": 279
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Ireland",
+      "country_code": "IE",
+      "city": "Dublin",
+      "latitude": 53.3498,
+      "longitude": -6.2603,
+      "timestamp": "2026-12-13T00:46:37.634644",
+      "current": {
+        "time": "2026-12-13T00:45",
+        "interval": 900,
+        "temperature_2m": 8.2,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 4.8,
+        "weather_code": 3,
+        "wind_speed_10m": 15.5,
+        "wind_direction_10m": 265
       },
       "history_24h": null
     },
@@ -46,16 +46,16 @@
       "city": "Galway",
       "latitude": 53.2707,
       "longitude": -9.0568,
-      "timestamp": "2026-12-12T02:00:08.831229",
+      "timestamp": "2026-12-13T00:46:37.643986",
       "current": {
-        "time": "2026-12-12T02:00",
+        "time": "2026-12-13T00:45",
         "interval": 900,
-        "temperature_2m": 10.7,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 8.9,
+        "temperature_2m": 9.1,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 6.7,
         "weather_code": 3,
-        "wind_speed_10m": 11.2,
-        "wind_direction_10m": 176
+        "wind_speed_10m": 10.4,
+        "wind_direction_10m": 262
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Limerick",
       "latitude": 52.668,
       "longitude": -8.6305,
-      "timestamp": "2026-12-12T02:00:08.834033",
+      "timestamp": "2026-12-13T00:46:37.656807",
       "current": {
-        "time": "2026-12-12T02:00",
+        "time": "2026-12-13T00:45",
         "interval": 900,
-        "temperature_2m": 9.9,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 8.5,
-        "weather_code": 3,
-        "wind_speed_10m": 7.6,
-        "wind_direction_10m": 200
+        "temperature_2m": 9.1,
+        "relative_humidity_2m": 88,
+        "apparent_temperature": 7.3,
+        "weather_code": 51,
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": 258
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Belfast",
       "latitude": 54.5973,
       "longitude": -5.9301,
-      "timestamp": "2026-12-12T02:00:08.835881",
+      "timestamp": "2026-12-13T00:46:37.672767",
       "current": {
-        "time": "2026-12-12T02:00",
+        "time": "2026-12-13T00:45",
         "interval": 900,
-        "temperature_2m": 5.4,
+        "temperature_2m": 8.7,
         "relative_humidity_2m": 81,
-        "apparent_temperature": 3.3,
+        "apparent_temperature": 4.9,
         "weather_code": 3,
-        "wind_speed_10m": 2.9,
-        "wind_direction_10m": 166
+        "wind_speed_10m": 18.7,
+        "wind_direction_10m": 275
       },
       "history_24h": null
     }
