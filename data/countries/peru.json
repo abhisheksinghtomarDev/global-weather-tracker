@@ -1,6 +1,6 @@
 {
   "country": "Peru",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "cities": [
     {
       "country": "Peru",
@@ -8,35 +8,16 @@
       "city": "Lima",
       "latitude": -12.0464,
       "longitude": -77.0428,
-      "timestamp": "2026-12-13T00:46:37.512766",
+      "timestamp": "2026-12-14T00:21:37.545973",
       "current": {
-        "time": "2026-12-12T19:45",
+        "time": "2026-12-13T19:15",
         "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": 28.4,
-        "weather_code": 3,
-        "wind_speed_10m": 13.0,
-        "wind_direction_10m": 160
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Peru",
-      "country_code": "PE",
-      "city": "Machu Picchu",
-      "latitude": -13.1631,
-      "longitude": -72.545,
-      "timestamp": "2026-12-13T00:46:37.520371",
-      "current": {
-        "time": "2026-12-12T19:45",
-        "interval": 900,
-        "temperature_2m": 15.3,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 16.2,
-        "weather_code": 2,
-        "wind_speed_10m": 1.2,
-        "wind_direction_10m": 51
+        "temperature_2m": 25.8,
+        "relative_humidity_2m": 74,
+        "apparent_temperature": 28.1,
+        "weather_code": 0,
+        "wind_speed_10m": 14.0,
+        "wind_direction_10m": 154
       },
       "history_24h": null
     },
@@ -46,16 +27,16 @@
       "city": "Cusco",
       "latitude": -13.5319,
       "longitude": -71.9675,
-      "timestamp": "2026-12-13T00:46:37.521312",
+      "timestamp": "2026-12-14T00:21:37.548279",
       "current": {
-        "time": "2026-12-12T19:45",
+        "time": "2026-12-13T19:15",
         "interval": 900,
-        "temperature_2m": 13.8,
-        "relative_humidity_2m": 70,
-        "apparent_temperature": 13.0,
-        "weather_code": 1,
-        "wind_speed_10m": 2.7,
-        "wind_direction_10m": 274
+        "temperature_2m": 12.2,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 11.9,
+        "weather_code": 81,
+        "wind_speed_10m": 4.4,
+        "wind_direction_10m": 120
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Arequipa",
       "latitude": -16.409,
       "longitude": -71.5375,
-      "timestamp": "2026-12-13T00:46:37.522300",
+      "timestamp": "2026-12-14T00:21:37.550242",
       "current": {
-        "time": "2026-12-12T19:45",
+        "time": "2026-12-13T19:15",
         "interval": 900,
-        "temperature_2m": 17.4,
-        "relative_humidity_2m": 54,
-        "apparent_temperature": 16.4,
-        "weather_code": 0,
-        "wind_speed_10m": 3.5,
-        "wind_direction_10m": 255
+        "temperature_2m": 17.0,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 17.1,
+        "weather_code": 1,
+        "wind_speed_10m": 1.7,
+        "wind_direction_10m": 257
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Peru",
+      "country_code": "PE",
+      "city": "Machu Picchu",
+      "latitude": -13.1631,
+      "longitude": -72.545,
+      "timestamp": "2026-12-14T00:21:37.552551",
+      "current": {
+        "time": "2026-12-13T19:15",
+        "interval": 900,
+        "temperature_2m": 15.2,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 16.5,
+        "weather_code": 53,
+        "wind_speed_10m": 1.9,
+        "wind_direction_10m": 331
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Trujillo",
       "latitude": -8.1116,
       "longitude": -79.0288,
-      "timestamp": "2026-12-13T00:46:37.524231",
+      "timestamp": "2026-12-14T00:21:37.555328",
       "current": {
-        "time": "2026-12-12T19:45",
+        "time": "2026-12-13T19:15",
         "interval": 900,
-        "temperature_2m": 26.9,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 30.6,
-        "weather_code": 3,
-        "wind_speed_10m": 13.8,
-        "wind_direction_10m": 165
+        "temperature_2m": 27.1,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 30.4,
+        "weather_code": 1,
+        "wind_speed_10m": 15.8,
+        "wind_direction_10m": 159
       },
       "history_24h": null
     }

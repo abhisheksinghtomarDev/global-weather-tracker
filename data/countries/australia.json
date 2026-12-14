@@ -1,61 +1,42 @@
 {
   "country": "Australia",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "cities": [
-    {
-      "country": "Australia",
-      "country_code": "AU",
-      "city": "Melbourne",
-      "latitude": -37.8136,
-      "longitude": 144.9631,
-      "timestamp": "2026-12-13T00:46:37.009383",
-      "current": {
-        "time": "2026-12-13T11:45",
-        "interval": 900,
-        "temperature_2m": 26.5,
-        "relative_humidity_2m": 34,
-        "apparent_temperature": 26.5,
-        "weather_code": 51,
-        "wind_speed_10m": 6.2,
-        "wind_direction_10m": 158
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Australia",
-      "country_code": "AU",
-      "city": "Adelaide",
-      "latitude": -34.9285,
-      "longitude": 138.6007,
-      "timestamp": "2026-12-13T00:46:37.011080",
-      "current": {
-        "time": "2026-12-13T11:15",
-        "interval": 900,
-        "temperature_2m": 30.5,
-        "relative_humidity_2m": 34,
-        "apparent_temperature": 31.4,
-        "weather_code": 2,
-        "wind_speed_10m": 11.8,
-        "wind_direction_10m": 241
-      },
-      "history_24h": null
-    },
     {
       "country": "Australia",
       "country_code": "AU",
       "city": "Sydney",
       "latitude": -33.8688,
       "longitude": 151.2093,
-      "timestamp": "2026-12-13T00:46:37.016181",
+      "timestamp": "2026-12-14T00:21:37.274283",
       "current": {
-        "time": "2026-12-13T11:45",
+        "time": "2026-12-14T11:15",
         "interval": 900,
-        "temperature_2m": 32.0,
-        "relative_humidity_2m": 51,
-        "apparent_temperature": 37.8,
-        "weather_code": 0,
-        "wind_speed_10m": 7.4,
-        "wind_direction_10m": 67
+        "temperature_2m": 27.0,
+        "relative_humidity_2m": 55,
+        "apparent_temperature": 29.0,
+        "weather_code": 1,
+        "wind_speed_10m": 17.3,
+        "wind_direction_10m": 145
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Australia",
+      "country_code": "AU",
+      "city": "Melbourne",
+      "latitude": -37.8136,
+      "longitude": 144.9631,
+      "timestamp": "2026-12-14T00:21:37.276214",
+      "current": {
+        "time": "2026-12-14T11:15",
+        "interval": 900,
+        "temperature_2m": 20.8,
+        "relative_humidity_2m": 53,
+        "apparent_temperature": 21.6,
+        "weather_code": 1,
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 183
       },
       "history_24h": null
     },
@@ -65,16 +46,16 @@
       "city": "Brisbane",
       "latitude": -27.4698,
       "longitude": 153.0251,
-      "timestamp": "2026-12-13T00:46:38.037736",
+      "timestamp": "2026-12-14T00:21:37.277312",
       "current": {
-        "time": "2026-12-13T10:45",
+        "time": "2026-12-14T10:15",
         "interval": 900,
-        "temperature_2m": 32.1,
-        "relative_humidity_2m": 57,
-        "apparent_temperature": 39.2,
-        "weather_code": 2,
-        "wind_speed_10m": 5.7,
-        "wind_direction_10m": 58
+        "temperature_2m": 30.4,
+        "relative_humidity_2m": 51,
+        "apparent_temperature": 35.2,
+        "weather_code": 3,
+        "wind_speed_10m": 7.4,
+        "wind_direction_10m": 7
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Perth",
       "latitude": -31.9505,
       "longitude": 115.8605,
-      "timestamp": "2026-12-13T00:46:38.038076",
+      "timestamp": "2026-12-14T00:21:37.281897",
       "current": {
-        "time": "2026-12-13T08:45",
+        "time": "2026-12-14T08:15",
         "interval": 900,
-        "temperature_2m": 20.4,
-        "relative_humidity_2m": 53,
-        "apparent_temperature": 20.3,
+        "temperature_2m": 20.5,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 19.9,
         "weather_code": 0,
-        "wind_speed_10m": 7.7,
-        "wind_direction_10m": 198
+        "wind_speed_10m": 7.9,
+        "wind_direction_10m": 160
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Australia",
+      "country_code": "AU",
+      "city": "Adelaide",
+      "latitude": -34.9285,
+      "longitude": 138.6007,
+      "timestamp": "2026-12-14T00:21:37.283817",
+      "current": {
+        "time": "2026-12-14T10:45",
+        "interval": 900,
+        "temperature_2m": 25.6,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": 26.8,
+        "weather_code": 0,
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 238
       },
       "history_24h": null
     }

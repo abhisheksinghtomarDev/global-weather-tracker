@@ -1,80 +1,23 @@
 {
   "country": "Turkey",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "cities": [
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Antalya",
-      "latitude": 36.8969,
-      "longitude": 30.7133,
-      "timestamp": "2026-12-13T00:46:37.156867",
-      "current": {
-        "time": "2026-12-13T03:45",
-        "interval": 900,
-        "temperature_2m": 15.5,
-        "relative_humidity_2m": 69,
-        "apparent_temperature": 13.2,
-        "weather_code": 3,
-        "wind_speed_10m": 15.9,
-        "wind_direction_10m": 183
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Cappadocia",
-      "latitude": 38.6431,
-      "longitude": 34.8289,
-      "timestamp": "2026-12-13T00:46:37.158775",
-      "current": {
-        "time": "2026-12-13T03:45",
-        "interval": 900,
-        "temperature_2m": 5.7,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 1.0,
-        "weather_code": 3,
-        "wind_speed_10m": 18.1,
-        "wind_direction_10m": 159
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Izmir",
-      "latitude": 38.4237,
-      "longitude": 27.1428,
-      "timestamp": "2026-12-13T00:46:38.176503",
-      "current": {
-        "time": "2026-12-13T03:45",
-        "interval": 900,
-        "temperature_2m": 10.3,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 8.6,
-        "weather_code": 61,
-        "wind_speed_10m": 6.9,
-        "wind_direction_10m": 47
-      },
-      "history_24h": null
-    },
     {
       "country": "Turkey",
       "country_code": "TR",
       "city": "Istanbul",
       "latitude": 41.0082,
       "longitude": 28.9784,
-      "timestamp": "2026-12-13T00:46:38.180662",
+      "timestamp": "2026-12-14T00:21:37.375405",
       "current": {
-        "time": "2026-12-13T03:45",
+        "time": "2026-12-14T03:15",
         "interval": 900,
-        "temperature_2m": 5.3,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 1.5,
-        "weather_code": 61,
-        "wind_speed_10m": 15.1,
-        "wind_direction_10m": 360
+        "temperature_2m": 2.6,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": -0.0,
+        "weather_code": 2,
+        "wind_speed_10m": 3.1,
+        "wind_direction_10m": 135
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Ankara",
       "latitude": 39.9334,
       "longitude": 32.8597,
-      "timestamp": "2026-12-13T00:46:38.182875",
+      "timestamp": "2026-12-14T00:21:37.376616",
       "current": {
-        "time": "2026-12-13T03:45",
+        "time": "2026-12-14T03:15",
         "interval": 900,
-        "temperature_2m": 7.0,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 4.9,
-        "weather_code": 80,
-        "wind_speed_10m": 5.0,
-        "wind_direction_10m": 240
+        "temperature_2m": -1.4,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": -4.2,
+        "weather_code": 0,
+        "wind_speed_10m": 1.8,
+        "wind_direction_10m": 233
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Izmir",
+      "latitude": 38.4237,
+      "longitude": 27.1428,
+      "timestamp": "2026-12-14T00:21:37.379512",
+      "current": {
+        "time": "2026-12-14T03:15",
+        "interval": 900,
+        "temperature_2m": -0.1,
+        "relative_humidity_2m": 88,
+        "apparent_temperature": -3.2,
+        "weather_code": 0,
+        "wind_speed_10m": 4.6,
+        "wind_direction_10m": 129
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Antalya",
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "timestamp": "2026-12-14T00:21:37.380449",
+      "current": {
+        "time": "2026-12-14T03:15",
+        "interval": 900,
+        "temperature_2m": 11.5,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": 6.8,
+        "weather_code": 2,
+        "wind_speed_10m": 18.3,
+        "wind_direction_10m": 338
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Cappadocia",
+      "latitude": 38.6431,
+      "longitude": 34.8289,
+      "timestamp": "2026-12-14T00:21:37.384237",
+      "current": {
+        "time": "2026-12-14T03:15",
+        "interval": 900,
+        "temperature_2m": 0.7,
+        "relative_humidity_2m": 99,
+        "apparent_temperature": -2.0,
+        "weather_code": 77,
+        "wind_speed_10m": 4.7,
+        "wind_direction_10m": 302
       },
       "history_24h": null
     }
