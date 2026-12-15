@@ -1,80 +1,42 @@
 {
   "country": "Germany",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "cities": [
-    {
-      "country": "Germany",
-      "country_code": "DE",
-      "city": "Munich",
-      "latitude": 48.1351,
-      "longitude": 11.582,
-      "timestamp": "2026-12-14T00:21:37.245971",
-      "current": {
-        "time": "2026-12-14T01:15",
-        "interval": 900,
-        "temperature_2m": 5.8,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 1.8,
-        "weather_code": 61,
-        "wind_speed_10m": 16.2,
-        "wind_direction_10m": 269
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Germany",
-      "country_code": "DE",
-      "city": "Berlin",
-      "latitude": 52.52,
-      "longitude": 13.405,
-      "timestamp": "2026-12-14T00:21:37.246895",
-      "current": {
-        "time": "2026-12-14T01:15",
-        "interval": 900,
-        "temperature_2m": -0.6,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": -4.3,
-        "weather_code": 3,
-        "wind_speed_10m": 8.6,
-        "wind_direction_10m": 2
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Germany",
-      "country_code": "DE",
-      "city": "Hamburg",
-      "latitude": 53.5511,
-      "longitude": 9.9937,
-      "timestamp": "2026-12-14T00:21:37.247838",
-      "current": {
-        "time": "2026-12-14T01:15",
-        "interval": 900,
-        "temperature_2m": 1.0,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -1.6,
-        "weather_code": 3,
-        "wind_speed_10m": 2.9,
-        "wind_direction_10m": 90
-      },
-      "history_24h": null
-    },
     {
       "country": "Germany",
       "country_code": "DE",
       "city": "Frankfurt",
       "latitude": 50.1109,
       "longitude": 8.6821,
-      "timestamp": "2026-12-14T00:21:37.250831",
+      "timestamp": "2026-12-15T05:56:56.558791",
       "current": {
-        "time": "2026-12-14T01:15",
+        "time": "2026-12-15T06:45",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 4.4,
+        "temperature_2m": 8.2,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 6.0,
         "weather_code": 3,
-        "wind_speed_10m": 8.9,
-        "wind_direction_10m": 230
+        "wind_speed_10m": 10.3,
+        "wind_direction_10m": 216
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Munich",
+      "latitude": 48.1351,
+      "longitude": 11.582,
+      "timestamp": "2026-12-15T05:56:56.560039",
+      "current": {
+        "time": "2026-12-15T06:45",
+        "interval": 900,
+        "temperature_2m": 6.1,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 2.8,
+        "weather_code": 3,
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 243
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Cologne",
       "latitude": 50.9375,
       "longitude": 6.9603,
-      "timestamp": "2026-12-14T00:21:37.252684",
+      "timestamp": "2026-12-15T05:56:56.561096",
       "current": {
-        "time": "2026-12-14T01:15",
+        "time": "2026-12-15T06:45",
         "interval": 900,
-        "temperature_2m": 7.7,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 4.7,
+        "temperature_2m": 10.7,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 8.4,
         "weather_code": 3,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 272
+        "wind_speed_10m": 11.9,
+        "wind_direction_10m": 236
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Berlin",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "timestamp": "2026-12-15T05:56:56.567063",
+      "current": {
+        "time": "2026-12-15T06:45",
+        "interval": 900,
+        "temperature_2m": 5.0,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 2.8,
+        "weather_code": 61,
+        "wind_speed_10m": 6.2,
+        "wind_direction_10m": 234
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Hamburg",
+      "latitude": 53.5511,
+      "longitude": 9.9937,
+      "timestamp": "2026-12-15T05:56:56.570000",
+      "current": {
+        "time": "2026-12-15T06:45",
+        "interval": 900,
+        "temperature_2m": 9.8,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": 7.5,
+        "weather_code": 53,
+        "wind_speed_10m": 13.8,
+        "wind_direction_10m": 255
       },
       "history_24h": null
     }
