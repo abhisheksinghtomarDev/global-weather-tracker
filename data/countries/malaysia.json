@@ -1,6 +1,6 @@
 {
   "country": "Malaysia",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cities": [
     {
       "country": "Malaysia",
@@ -8,16 +8,16 @@
       "city": "Kuala Lumpur",
       "latitude": 3.139,
       "longitude": 101.6869,
-      "timestamp": "2026-12-16T19:13:38.490525",
+      "timestamp": "2026-12-17T15:31:01.179490",
       "current": {
-        "time": "2026-12-17T03:00",
+        "time": "2026-12-17T23:30",
         "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 32.1,
-        "weather_code": 3,
-        "wind_speed_10m": 2.4,
-        "wind_direction_10m": 9
+        "temperature_2m": 26.4,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 33.1,
+        "weather_code": 51,
+        "wind_speed_10m": 1.1,
+        "wind_direction_10m": 198
       },
       "history_24h": null
     },
@@ -27,35 +27,16 @@
       "city": "Penang",
       "latitude": 5.4141,
       "longitude": 100.3288,
-      "timestamp": "2026-12-16T19:13:38.491970",
+      "timestamp": "2026-12-17T15:31:01.181641",
       "current": {
-        "time": "2026-12-17T03:00",
+        "time": "2026-12-17T23:30",
         "interval": 900,
         "temperature_2m": 26.5,
-        "relative_humidity_2m": 95,
-        "apparent_temperature": 33.1,
+        "relative_humidity_2m": 99,
+        "apparent_temperature": 33.6,
         "weather_code": 3,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 162
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Malaysia",
-      "country_code": "MY",
-      "city": "Langkawi",
-      "latitude": 6.3371,
-      "longitude": 99.8521,
-      "timestamp": "2026-12-16T19:13:38.524135",
-      "current": {
-        "time": "2026-12-17T03:00",
-        "interval": 900,
-        "temperature_2m": 26.6,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 31.4,
-        "weather_code": 3,
-        "wind_speed_10m": 11.1,
-        "wind_direction_10m": 76
+        "wind_speed_10m": 3.5,
+        "wind_direction_10m": 99
       },
       "history_24h": null
     },
@@ -65,16 +46,16 @@
       "city": "Johor Bahru",
       "latitude": 1.4927,
       "longitude": 103.7414,
-      "timestamp": "2026-12-16T19:13:38.526719",
+      "timestamp": "2026-12-17T15:31:01.183238",
       "current": {
-        "time": "2026-12-17T03:00",
+        "time": "2026-12-17T23:30",
         "interval": 900,
-        "temperature_2m": 25.8,
+        "temperature_2m": 25.6,
         "relative_humidity_2m": 97,
-        "apparent_temperature": 32.2,
-        "weather_code": 51,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 311
+        "apparent_temperature": 32.0,
+        "weather_code": 3,
+        "wind_speed_10m": 2.9,
+        "wind_direction_10m": 30
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Kuching",
       "latitude": 1.5575,
       "longitude": 110.3595,
-      "timestamp": "2026-12-16T19:13:38.527743",
+      "timestamp": "2026-12-17T15:31:01.184541",
       "current": {
-        "time": "2026-12-17T03:00",
+        "time": "2026-12-17T23:30",
         "interval": 900,
-        "temperature_2m": 24.6,
+        "temperature_2m": 25.5,
         "relative_humidity_2m": 100,
-        "apparent_temperature": 30.5,
-        "weather_code": 81,
-        "wind_speed_10m": 3.8,
-        "wind_direction_10m": 59
+        "apparent_temperature": 31.9,
+        "weather_code": 51,
+        "wind_speed_10m": 4.8,
+        "wind_direction_10m": 202
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "city": "Langkawi",
+      "latitude": 6.3371,
+      "longitude": 99.8521,
+      "timestamp": "2026-12-17T15:31:01.185812",
+      "current": {
+        "time": "2026-12-17T23:30",
+        "interval": 900,
+        "temperature_2m": 27.7,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 31.8,
+        "weather_code": 3,
+        "wind_speed_10m": 13.4,
+        "wind_direction_10m": 63
       },
       "history_24h": null
     }

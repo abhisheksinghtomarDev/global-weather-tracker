@@ -1,6 +1,6 @@
 {
   "country": "Canada",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cities": [
     {
       "country": "Canada",
@@ -8,16 +8,16 @@
       "city": "Vancouver",
       "latitude": 49.2827,
       "longitude": -123.1207,
-      "timestamp": "2026-12-16T19:13:38.229239",
+      "timestamp": "2026-12-17T15:31:01.084025",
       "current": {
-        "time": "2026-12-16T12:00",
+        "time": "2026-12-17T08:30",
         "interval": 900,
-        "temperature_2m": 6.6,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": 3.0,
-        "weather_code": 3,
-        "wind_speed_10m": 11.2,
-        "wind_direction_10m": 124
+        "temperature_2m": 5.4,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 2.7,
+        "weather_code": 51,
+        "wind_speed_10m": 9.2,
+        "wind_direction_10m": 95
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Montreal",
       "latitude": 45.5017,
       "longitude": -73.5673,
-      "timestamp": "2026-12-16T19:13:38.230381",
+      "timestamp": "2026-12-17T15:31:01.085591",
       "current": {
-        "time": "2026-12-16T14:00",
+        "time": "2026-12-17T10:30",
         "interval": 900,
-        "temperature_2m": 2.1,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": -2.1,
-        "weather_code": 3,
-        "wind_speed_10m": 13.7,
-        "wind_direction_10m": 340
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "city": "Calgary",
-      "latitude": 51.0447,
-      "longitude": -114.0719,
-      "timestamp": "2026-12-16T19:13:38.232165",
-      "current": {
-        "time": "2026-12-16T13:00",
-        "interval": 900,
-        "temperature_2m": -1.4,
-        "relative_humidity_2m": 48,
-        "apparent_temperature": -5.3,
+        "temperature_2m": -4.1,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": -8.3,
         "weather_code": 0,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 133
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "city": "Ottawa",
-      "latitude": 45.4215,
-      "longitude": -75.6972,
-      "timestamp": "2026-12-16T19:13:38.236711",
-      "current": {
-        "time": "2026-12-16T14:00",
-        "interval": 900,
-        "temperature_2m": -1.2,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": -6.9,
-        "weather_code": 2,
-        "wind_speed_10m": 19.9,
-        "wind_direction_10m": 324
+        "wind_speed_10m": 8.3,
+        "wind_direction_10m": 287
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Toronto",
       "latitude": 43.6532,
       "longitude": -79.3832,
-      "timestamp": "2026-12-16T19:13:38.241116",
+      "timestamp": "2026-12-17T15:31:01.087131",
       "current": {
-        "time": "2026-12-16T14:00",
+        "time": "2026-12-17T10:30",
         "interval": 900,
-        "temperature_2m": 1.4,
-        "relative_humidity_2m": 71,
-        "apparent_temperature": -4.0,
-        "weather_code": 2,
-        "wind_speed_10m": 19.8,
-        "wind_direction_10m": 318
+        "temperature_2m": 1.0,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": -3.1,
+        "weather_code": 3,
+        "wind_speed_10m": 11.0,
+        "wind_direction_10m": 210
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "city": "Ottawa",
+      "latitude": 45.4215,
+      "longitude": -75.6972,
+      "timestamp": "2026-12-17T15:31:01.088619",
+      "current": {
+        "time": "2026-12-17T10:30",
+        "interval": 900,
+        "temperature_2m": -4.0,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": -7.5,
+        "weather_code": 3,
+        "wind_speed_10m": 5.1,
+        "wind_direction_10m": 154
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "city": "Calgary",
+      "latitude": 51.0447,
+      "longitude": -114.0719,
+      "timestamp": "2026-12-17T15:31:01.095119",
+      "current": {
+        "time": "2026-12-17T09:30",
+        "interval": 900,
+        "temperature_2m": -1.7,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": -8.0,
+        "weather_code": 0,
+        "wind_speed_10m": 19.7,
+        "wind_direction_10m": 298
       },
       "history_24h": null
     }

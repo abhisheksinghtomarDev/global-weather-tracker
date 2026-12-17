@@ -1,6 +1,6 @@
 {
   "country": "Portugal",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cities": [
     {
       "country": "Portugal",
@@ -8,35 +8,16 @@
       "city": "Lisbon",
       "latitude": 38.7223,
       "longitude": -9.1393,
-      "timestamp": "2026-12-16T19:13:38.755651",
+      "timestamp": "2026-12-17T15:31:01.248175",
       "current": {
-        "time": "2026-12-16T19:00",
+        "time": "2026-12-17T15:30",
         "interval": 900,
-        "temperature_2m": 13.3,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 12.1,
+        "temperature_2m": 14.0,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 11.4,
         "weather_code": 3,
-        "wind_speed_10m": 11.6,
-        "wind_direction_10m": 334
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Portugal",
-      "country_code": "PT",
-      "city": "Porto",
-      "latitude": 41.1579,
-      "longitude": -8.6291,
-      "timestamp": "2026-12-16T19:13:38.772139",
-      "current": {
-        "time": "2026-12-16T19:00",
-        "interval": 900,
-        "temperature_2m": 11.9,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 11.3,
-        "weather_code": 3,
-        "wind_speed_10m": 5.5,
-        "wind_direction_10m": 337
+        "wind_speed_10m": 14.8,
+        "wind_direction_10m": 276
       },
       "history_24h": null
     },
@@ -46,35 +27,35 @@
       "city": "Algarve",
       "latitude": 37.0194,
       "longitude": -7.9322,
-      "timestamp": "2026-12-16T19:13:38.773441",
+      "timestamp": "2026-12-17T15:31:01.249473",
       "current": {
-        "time": "2026-12-16T19:00",
+        "time": "2026-12-17T15:30",
         "interval": 900,
-        "temperature_2m": 16.6,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 15.1,
-        "weather_code": 61,
-        "wind_speed_10m": 22.2,
-        "wind_direction_10m": 222
+        "temperature_2m": 14.8,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 13.0,
+        "weather_code": 3,
+        "wind_speed_10m": 13.0,
+        "wind_direction_10m": 284
       },
       "history_24h": null
     },
     {
       "country": "Portugal",
       "country_code": "PT",
-      "city": "Coimbra",
-      "latitude": 40.2033,
-      "longitude": -8.4103,
-      "timestamp": "2026-12-16T19:13:38.775032",
+      "city": "Porto",
+      "latitude": 41.1579,
+      "longitude": -8.6291,
+      "timestamp": "2026-12-17T15:31:01.250484",
       "current": {
-        "time": "2026-12-16T19:00",
+        "time": "2026-12-17T15:30",
         "interval": 900,
-        "temperature_2m": 12.3,
-        "relative_humidity_2m": 95,
-        "apparent_temperature": 12.2,
-        "weather_code": 3,
-        "wind_speed_10m": 4.1,
-        "wind_direction_10m": 315
+        "temperature_2m": 11.8,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 10.5,
+        "weather_code": 61,
+        "wind_speed_10m": 7.9,
+        "wind_direction_10m": 204
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Sintra",
       "latitude": 38.7976,
       "longitude": -9.3908,
-      "timestamp": "2026-12-16T19:13:38.776229",
+      "timestamp": "2026-12-17T15:31:01.252064",
       "current": {
-        "time": "2026-12-16T19:00",
+        "time": "2026-12-17T15:30",
         "interval": 900,
-        "temperature_2m": 12.1,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 10.1,
+        "temperature_2m": 11.9,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 9.6,
+        "weather_code": 61,
+        "wind_speed_10m": 14.8,
+        "wind_direction_10m": 283
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "city": "Coimbra",
+      "latitude": 40.2033,
+      "longitude": -8.4103,
+      "timestamp": "2026-12-17T15:31:01.253369",
+      "current": {
+        "time": "2026-12-17T15:30",
+        "interval": 900,
+        "temperature_2m": 11.8,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 10.8,
         "weather_code": 3,
-        "wind_speed_10m": 15.1,
-        "wind_direction_10m": 342
+        "wind_speed_10m": 7.5,
+        "wind_direction_10m": 215
       },
       "history_24h": null
     }
