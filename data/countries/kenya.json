@@ -1,6 +1,6 @@
 {
   "country": "Kenya",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "cities": [
     {
       "country": "Kenya",
@@ -8,16 +8,16 @@
       "city": "Nairobi",
       "latitude": -1.2921,
       "longitude": 36.8219,
-      "timestamp": "2026-12-17T15:31:01.287658",
+      "timestamp": "2026-12-18T15:30:28.453783",
       "current": {
-        "time": "2026-12-17T18:30",
+        "time": "2026-12-18T18:30",
         "interval": 900,
-        "temperature_2m": 21.3,
-        "relative_humidity_2m": 71,
-        "apparent_temperature": 21.8,
-        "weather_code": 0,
-        "wind_speed_10m": 10.2,
-        "wind_direction_10m": 18
+        "temperature_2m": 19.6,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 19.8,
+        "weather_code": 53,
+        "wind_speed_10m": 14.2,
+        "wind_direction_10m": 26
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Mombasa",
       "latitude": -4.0435,
       "longitude": 39.6682,
-      "timestamp": "2026-12-17T15:31:01.288897",
+      "timestamp": "2026-12-18T15:30:28.454439",
       "current": {
-        "time": "2026-12-17T18:30",
+        "time": "2026-12-18T18:30",
         "interval": 900,
-        "temperature_2m": 28.7,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 33.7,
-        "weather_code": 51,
-        "wind_speed_10m": 9.6,
-        "wind_direction_10m": 95
+        "temperature_2m": 28.6,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 33.8,
+        "weather_code": 1,
+        "wind_speed_10m": 9.1,
+        "wind_direction_10m": 76
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Nakuru",
       "latitude": -0.3031,
       "longitude": 36.08,
-      "timestamp": "2026-12-17T15:31:01.291426",
+      "timestamp": "2026-12-18T15:30:28.455265",
       "current": {
-        "time": "2026-12-17T18:30",
+        "time": "2026-12-18T18:30",
         "interval": 900,
-        "temperature_2m": 24.7,
-        "relative_humidity_2m": 43,
-        "apparent_temperature": 23.4,
-        "weather_code": 51,
-        "wind_speed_10m": 11.4,
-        "wind_direction_10m": 11
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Kenya",
-      "country_code": "KE",
-      "city": "Malindi",
-      "latitude": -3.2138,
-      "longitude": 40.1169,
-      "timestamp": "2026-12-17T15:31:01.364383",
-      "current": {
-        "time": "2026-12-17T18:30",
-        "interval": 900,
-        "temperature_2m": 28.4,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 33.0,
-        "weather_code": 0,
-        "wind_speed_10m": 13.3,
-        "wind_direction_10m": 82
+        "temperature_2m": 20.9,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": 20.2,
+        "weather_code": 53,
+        "wind_speed_10m": 16.3,
+        "wind_direction_10m": 313
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Kisumu",
       "latitude": -0.1022,
       "longitude": 34.7617,
-      "timestamp": "2026-12-17T15:31:01.367260",
+      "timestamp": "2026-12-18T15:30:28.455928",
       "current": {
-        "time": "2026-12-17T18:30",
+        "time": "2026-12-18T18:30",
         "interval": 900,
-        "temperature_2m": 25.8,
-        "relative_humidity_2m": 61,
-        "apparent_temperature": 26.1,
+        "temperature_2m": 21.7,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 24.9,
+        "weather_code": 81,
+        "wind_speed_10m": 2.0,
+        "wind_direction_10m": 153
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Kenya",
+      "country_code": "KE",
+      "city": "Malindi",
+      "latitude": -3.2138,
+      "longitude": 40.1169,
+      "timestamp": "2026-12-18T15:30:28.456610",
+      "current": {
+        "time": "2026-12-18T18:30",
+        "interval": 900,
+        "temperature_2m": 28.3,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 33.6,
         "weather_code": 1,
-        "wind_speed_10m": 17.2,
-        "wind_direction_10m": 254
+        "wind_speed_10m": 10.7,
+        "wind_direction_10m": 83
       },
       "history_24h": null
     }

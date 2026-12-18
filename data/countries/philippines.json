@@ -1,6 +1,6 @@
 {
   "country": "Philippines",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "cities": [
     {
       "country": "Philippines",
@@ -8,35 +8,16 @@
       "city": "Manila",
       "latitude": 14.5995,
       "longitude": 120.9842,
-      "timestamp": "2026-12-17T15:31:01.187144",
+      "timestamp": "2026-12-18T15:30:28.392247",
       "current": {
-        "time": "2026-12-17T23:30",
+        "time": "2026-12-18T23:30",
         "interval": 900,
         "temperature_2m": 27.4,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": 32.3,
-        "weather_code": 1,
-        "wind_speed_10m": 1.0,
-        "wind_direction_10m": 135
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Philippines",
-      "country_code": "PH",
-      "city": "Cebu",
-      "latitude": 10.3157,
-      "longitude": 123.8854,
-      "timestamp": "2026-12-17T15:31:01.188434",
-      "current": {
-        "time": "2026-12-17T23:30",
-        "interval": 900,
-        "temperature_2m": 25.6,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 29.9,
-        "weather_code": 51,
-        "wind_speed_10m": 14.2,
-        "wind_direction_10m": 58
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 31.3,
+        "weather_code": 0,
+        "wind_speed_10m": 4.2,
+        "wind_direction_10m": 102
       },
       "history_24h": null
     },
@@ -46,16 +27,35 @@
       "city": "Davao",
       "latitude": 7.0731,
       "longitude": 125.6128,
-      "timestamp": "2026-12-17T15:31:01.189826",
+      "timestamp": "2026-12-18T15:30:28.393614",
       "current": {
-        "time": "2026-12-17T23:30",
+        "time": "2026-12-18T23:30",
         "interval": 900,
-        "temperature_2m": 25.5,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 28.6,
+        "temperature_2m": 26.1,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 28.8,
         "weather_code": 0,
-        "wind_speed_10m": 13.1,
-        "wind_direction_10m": 342
+        "wind_speed_10m": 16.3,
+        "wind_direction_10m": 335
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "city": "Cebu",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "timestamp": "2026-12-18T15:30:28.394304",
+      "current": {
+        "time": "2026-12-18T23:30",
+        "interval": 900,
+        "temperature_2m": 25.7,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 29.6,
+        "weather_code": 1,
+        "wind_speed_10m": 15.2,
+        "wind_direction_10m": 51
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Palawan",
       "latitude": 9.8348,
       "longitude": 118.7383,
-      "timestamp": "2026-12-17T15:31:01.191140",
+      "timestamp": "2026-12-18T15:30:28.395707",
       "current": {
-        "time": "2026-12-17T23:30",
+        "time": "2026-12-18T23:30",
         "interval": 900,
-        "temperature_2m": 26.1,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 32.3,
+        "temperature_2m": 25.7,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 31.8,
         "weather_code": 0,
-        "wind_speed_10m": 0.8,
-        "wind_direction_10m": 135
+        "wind_speed_10m": 2.1,
+        "wind_direction_10m": 255
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Boracay",
       "latitude": 11.9674,
       "longitude": 121.924,
-      "timestamp": "2026-12-17T15:31:01.192498",
+      "timestamp": "2026-12-18T15:30:28.396341",
       "current": {
-        "time": "2026-12-17T23:30",
+        "time": "2026-12-18T23:30",
         "interval": 900,
-        "temperature_2m": 26.1,
-        "relative_humidity_2m": 89,
+        "temperature_2m": 25.8,
+        "relative_humidity_2m": 92,
         "apparent_temperature": 28.6,
-        "weather_code": 53,
-        "wind_speed_10m": 24.7,
-        "wind_direction_10m": 76
+        "weather_code": 51,
+        "wind_speed_10m": 24.8,
+        "wind_direction_10m": 68
       },
       "history_24h": null
     }

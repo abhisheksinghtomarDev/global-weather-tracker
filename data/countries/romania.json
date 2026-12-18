@@ -1,6 +1,6 @@
 {
   "country": "Romania",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "cities": [
     {
       "country": "Romania",
@@ -8,16 +8,16 @@
       "city": "Bucharest",
       "latitude": 44.4268,
       "longitude": 26.1025,
-      "timestamp": "2026-12-17T15:31:01.493960",
+      "timestamp": "2026-12-18T15:30:28.486561",
       "current": {
-        "time": "2026-12-17T17:30",
+        "time": "2026-12-18T17:30",
         "interval": 900,
         "temperature_2m": 5.4,
         "relative_humidity_2m": 81,
-        "apparent_temperature": 3.3,
-        "weather_code": 0,
-        "wind_speed_10m": 2.6,
-        "wind_direction_10m": 146
+        "apparent_temperature": 3.4,
+        "weather_code": 3,
+        "wind_speed_10m": 2.1,
+        "wind_direction_10m": 121
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Cluj-Napoca",
       "latitude": 46.7712,
       "longitude": 23.6236,
-      "timestamp": "2026-12-17T15:31:01.495364",
+      "timestamp": "2026-12-18T15:30:28.487339",
       "current": {
-        "time": "2026-12-17T17:30",
+        "time": "2026-12-18T17:30",
         "interval": 900,
-        "temperature_2m": 0.5,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": -2.2,
-        "weather_code": 0,
-        "wind_speed_10m": 3.5,
-        "wind_direction_10m": 114
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Romania",
-      "country_code": "RO",
-      "city": "Brasov",
-      "latitude": 45.6427,
-      "longitude": 25.5887,
-      "timestamp": "2026-12-17T15:31:01.533043",
-      "current": {
-        "time": "2026-12-17T17:30",
-        "interval": 900,
-        "temperature_2m": -0.5,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": -2.9,
-        "weather_code": 0,
-        "wind_speed_10m": 0.5,
-        "wind_direction_10m": 135
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Romania",
-      "country_code": "RO",
-      "city": "Sibiu",
-      "latitude": 45.7928,
-      "longitude": 24.1433,
-      "timestamp": "2026-12-17T15:31:01.534631",
-      "current": {
-        "time": "2026-12-17T17:30",
-        "interval": 900,
-        "temperature_2m": 0.9,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": -1.8,
-        "weather_code": 0,
-        "wind_speed_10m": 3.3,
-        "wind_direction_10m": 84
+        "temperature_2m": 0.3,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": -2.7,
+        "weather_code": 45,
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 70
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Timisoara",
       "latitude": 45.7537,
       "longitude": 21.2251,
-      "timestamp": "2026-12-17T15:31:01.535658",
+      "timestamp": "2026-12-18T15:30:28.488290",
       "current": {
-        "time": "2026-12-17T17:30",
+        "time": "2026-12-18T17:30",
         "interval": 900,
-        "temperature_2m": 6.3,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 3.8,
+        "temperature_2m": 5.8,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 3.0,
+        "weather_code": 1,
+        "wind_speed_10m": 7.6,
+        "wind_direction_10m": 106
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "city": "Brasov",
+      "latitude": 45.6427,
+      "longitude": 25.5887,
+      "timestamp": "2026-12-18T15:30:28.488996",
+      "current": {
+        "time": "2026-12-18T17:30",
+        "interval": 900,
+        "temperature_2m": 0.7,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": -1.5,
         "weather_code": 3,
-        "wind_speed_10m": 6.8,
-        "wind_direction_10m": 110
+        "wind_speed_10m": 0.8,
+        "wind_direction_10m": 297
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "city": "Sibiu",
+      "latitude": 45.7928,
+      "longitude": 24.1433,
+      "timestamp": "2026-12-18T15:30:28.489817",
+      "current": {
+        "time": "2026-12-18T17:30",
+        "interval": 900,
+        "temperature_2m": 0.6,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": -1.7,
+        "weather_code": 45,
+        "wind_speed_10m": 1.5,
+        "wind_direction_10m": 225
       },
       "history_24h": null
     }
