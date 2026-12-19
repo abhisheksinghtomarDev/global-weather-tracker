@@ -1,42 +1,42 @@
 {
   "country": "Norway",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "cities": [
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "city": "Bergen",
-      "latitude": 60.3913,
-      "longitude": 5.3221,
-      "timestamp": "2026-12-18T15:30:28.413121",
-      "current": {
-        "time": "2026-12-18T16:30",
-        "interval": 900,
-        "temperature_2m": 9.6,
-        "relative_humidity_2m": 56,
-        "apparent_temperature": 2.7,
-        "weather_code": 3,
-        "wind_speed_10m": 34.2,
-        "wind_direction_10m": 145
-      },
-      "history_24h": null
-    },
     {
       "country": "Norway",
       "country_code": "NO",
       "city": "Oslo",
       "latitude": 59.9139,
       "longitude": 10.7522,
-      "timestamp": "2026-12-18T15:30:28.413961",
+      "timestamp": "2026-12-19T14:49:31.558795",
       "current": {
-        "time": "2026-12-18T16:30",
+        "time": "2026-12-19T15:45",
         "interval": 900,
-        "temperature_2m": 3.7,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 0.7,
-        "weather_code": 51,
+        "temperature_2m": 5.2,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": 2.6,
+        "weather_code": 3,
         "wind_speed_10m": 9.0,
-        "wind_direction_10m": 118
+        "wind_direction_10m": 78
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "city": "Bergen",
+      "latitude": 60.3913,
+      "longitude": 5.3221,
+      "timestamp": "2026-12-19T14:49:31.596164",
+      "current": {
+        "time": "2026-12-19T15:45",
+        "interval": 900,
+        "temperature_2m": 10.6,
+        "relative_humidity_2m": 65,
+        "apparent_temperature": 7.1,
+        "weather_code": 3,
+        "wind_speed_10m": 15.1,
+        "wind_direction_10m": 138
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Trondheim",
       "latitude": 63.4305,
       "longitude": 10.3951,
-      "timestamp": "2026-12-18T15:30:28.414477",
+      "timestamp": "2026-12-19T14:49:31.597122",
       "current": {
-        "time": "2026-12-18T16:30",
+        "time": "2026-12-19T15:45",
         "interval": 900,
-        "temperature_2m": 2.0,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": -4.7,
-        "weather_code": 3,
-        "wind_speed_10m": 27.7,
-        "wind_direction_10m": 177
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "city": "Stavanger",
-      "latitude": 58.969,
-      "longitude": 5.7331,
-      "timestamp": "2026-12-18T15:30:28.415169",
-      "current": {
-        "time": "2026-12-18T16:30",
-        "interval": 900,
-        "temperature_2m": 7.3,
+        "temperature_2m": 6.1,
         "relative_humidity_2m": 74,
-        "apparent_temperature": -0.4,
-        "weather_code": 3,
-        "wind_speed_10m": 41.4,
-        "wind_direction_10m": 125
+        "apparent_temperature": 2.5,
+        "weather_code": 1,
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 184
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Tromso",
       "latitude": 69.6492,
       "longitude": 18.9553,
-      "timestamp": "2026-12-18T15:30:28.415830",
+      "timestamp": "2026-12-19T14:49:31.598078",
       "current": {
-        "time": "2026-12-18T16:30",
+        "time": "2026-12-19T15:45",
         "interval": 900,
-        "temperature_2m": 6.0,
-        "relative_humidity_2m": 69,
-        "apparent_temperature": -1.5,
-        "weather_code": 51,
-        "wind_speed_10m": 37.8,
-        "wind_direction_10m": 176
+        "temperature_2m": 2.3,
+        "relative_humidity_2m": 63,
+        "apparent_temperature": -4.4,
+        "weather_code": 3,
+        "wind_speed_10m": 27.4,
+        "wind_direction_10m": 189
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "city": "Stavanger",
+      "latitude": 58.969,
+      "longitude": 5.7331,
+      "timestamp": "2026-12-19T14:49:31.642590",
+      "current": {
+        "time": "2026-12-19T15:45",
+        "interval": 900,
+        "temperature_2m": 8.1,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 4.4,
+        "weather_code": 3,
+        "wind_speed_10m": 16.6,
+        "wind_direction_10m": 121
       },
       "history_24h": null
     }

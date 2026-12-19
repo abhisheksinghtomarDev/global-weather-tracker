@@ -1,6 +1,6 @@
 {
   "country": "Turkey",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "cities": [
     {
       "country": "Turkey",
@@ -8,35 +8,16 @@
       "city": "Istanbul",
       "latitude": 41.0082,
       "longitude": 28.9784,
-      "timestamp": "2026-12-18T15:30:28.375836",
+      "timestamp": "2026-12-19T14:49:31.517447",
       "current": {
-        "time": "2026-12-18T18:30",
+        "time": "2026-12-19T17:45",
         "interval": 900,
-        "temperature_2m": 8.1,
-        "relative_humidity_2m": 67,
-        "apparent_temperature": 6.2,
-        "weather_code": 1,
-        "wind_speed_10m": 1.4,
-        "wind_direction_10m": 270
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Ankara",
-      "latitude": 39.9334,
-      "longitude": 32.8597,
-      "timestamp": "2026-12-18T15:30:28.376355",
-      "current": {
-        "time": "2026-12-18T18:30",
-        "interval": 900,
-        "temperature_2m": 0.6,
-        "relative_humidity_2m": 71,
-        "apparent_temperature": -2.5,
-        "weather_code": 0,
-        "wind_speed_10m": 3.4,
-        "wind_direction_10m": 32
+        "temperature_2m": 12.2,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 8.8,
+        "weather_code": 3,
+        "wind_speed_10m": 16.5,
+        "wind_direction_10m": 190
       },
       "history_24h": null
     },
@@ -46,35 +27,16 @@
       "city": "Izmir",
       "latitude": 38.4237,
       "longitude": 27.1428,
-      "timestamp": "2026-12-18T15:30:28.377132",
+      "timestamp": "2026-12-19T14:49:31.517703",
       "current": {
-        "time": "2026-12-18T18:30",
+        "time": "2026-12-19T17:45",
         "interval": 900,
-        "temperature_2m": 11.0,
-        "relative_humidity_2m": 57,
-        "apparent_temperature": 8.7,
+        "temperature_2m": 15.1,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 13.7,
         "weather_code": 3,
-        "wind_speed_10m": 4.8,
-        "wind_direction_10m": 77
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Antalya",
-      "latitude": 36.8969,
-      "longitude": 30.7133,
-      "timestamp": "2026-12-18T15:30:28.377787",
-      "current": {
-        "time": "2026-12-18T18:30",
-        "interval": 900,
-        "temperature_2m": 15.5,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 14.8,
-        "weather_code": 0,
-        "wind_speed_10m": 2.5,
-        "wind_direction_10m": 45
+        "wind_speed_10m": 12.0,
+        "wind_direction_10m": 196
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Cappadocia",
       "latitude": 38.6431,
       "longitude": 34.8289,
-      "timestamp": "2026-12-18T15:30:28.379173",
+      "timestamp": "2026-12-19T14:49:31.519195",
       "current": {
-        "time": "2026-12-18T18:30",
+        "time": "2026-12-19T17:45",
         "interval": 900,
-        "temperature_2m": 0.2,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": -2.8,
-        "weather_code": 0,
-        "wind_speed_10m": 1.5,
-        "wind_direction_10m": 284
+        "temperature_2m": 1.9,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": -1.0,
+        "weather_code": 3,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 129
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Antalya",
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "timestamp": "2026-12-19T14:49:31.520173",
+      "current": {
+        "time": "2026-12-19T17:45",
+        "interval": 900,
+        "temperature_2m": 14.9,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": 13.5,
+        "weather_code": 3,
+        "wind_speed_10m": 4.7,
+        "wind_direction_10m": 351
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Ankara",
+      "latitude": 39.9334,
+      "longitude": 32.8597,
+      "timestamp": "2026-12-19T14:49:31.521640",
+      "current": {
+        "time": "2026-12-19T17:45",
+        "interval": 900,
+        "temperature_2m": 1.9,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": -1.2,
+        "weather_code": 3,
+        "wind_speed_10m": 3.2,
+        "wind_direction_10m": 27
       },
       "history_24h": null
     }

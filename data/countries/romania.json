@@ -1,61 +1,42 @@
 {
   "country": "Romania",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "cities": [
-    {
-      "country": "Romania",
-      "country_code": "RO",
-      "city": "Bucharest",
-      "latitude": 44.4268,
-      "longitude": 26.1025,
-      "timestamp": "2026-12-18T15:30:28.486561",
-      "current": {
-        "time": "2026-12-18T17:30",
-        "interval": 900,
-        "temperature_2m": 5.4,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 3.4,
-        "weather_code": 3,
-        "wind_speed_10m": 2.1,
-        "wind_direction_10m": 121
-      },
-      "history_24h": null
-    },
     {
       "country": "Romania",
       "country_code": "RO",
       "city": "Cluj-Napoca",
       "latitude": 46.7712,
       "longitude": 23.6236,
-      "timestamp": "2026-12-18T15:30:28.487339",
+      "timestamp": "2026-12-19T14:49:31.982137",
       "current": {
-        "time": "2026-12-18T17:30",
+        "time": "2026-12-19T16:45",
         "interval": 900,
-        "temperature_2m": 0.3,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": -2.7,
-        "weather_code": 45,
-        "wind_speed_10m": 5.4,
-        "wind_direction_10m": 70
+        "temperature_2m": 0.6,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": -2.6,
+        "weather_code": 3,
+        "wind_speed_10m": 6.6,
+        "wind_direction_10m": 77
       },
       "history_24h": null
     },
     {
       "country": "Romania",
       "country_code": "RO",
-      "city": "Timisoara",
-      "latitude": 45.7537,
-      "longitude": 21.2251,
-      "timestamp": "2026-12-18T15:30:28.488290",
+      "city": "Bucharest",
+      "latitude": 44.4268,
+      "longitude": 26.1025,
+      "timestamp": "2026-12-19T14:49:31.984359",
       "current": {
-        "time": "2026-12-18T17:30",
+        "time": "2026-12-19T16:45",
         "interval": 900,
-        "temperature_2m": 5.8,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 3.0,
-        "weather_code": 1,
-        "wind_speed_10m": 7.6,
-        "wind_direction_10m": 106
+        "temperature_2m": 3.2,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 0.5,
+        "weather_code": 3,
+        "wind_speed_10m": 4.6,
+        "wind_direction_10m": 219
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Brasov",
       "latitude": 45.6427,
       "longitude": 25.5887,
-      "timestamp": "2026-12-18T15:30:28.488996",
+      "timestamp": "2026-12-19T14:49:32.019787",
       "current": {
-        "time": "2026-12-18T17:30",
+        "time": "2026-12-19T16:45",
         "interval": 900,
-        "temperature_2m": 0.7,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": -1.5,
+        "temperature_2m": -1.1,
+        "relative_humidity_2m": 99,
+        "apparent_temperature": -3.4,
+        "weather_code": 45,
+        "wind_speed_10m": 0.4,
+        "wind_direction_10m": 90
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "city": "Timisoara",
+      "latitude": 45.7537,
+      "longitude": 21.2251,
+      "timestamp": "2026-12-19T14:49:32.021459",
+      "current": {
+        "time": "2026-12-19T16:45",
+        "interval": 900,
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": 8.2,
         "weather_code": 3,
-        "wind_speed_10m": 0.8,
-        "wind_direction_10m": 297
+        "wind_speed_10m": 15.1,
+        "wind_direction_10m": 170
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Sibiu",
       "latitude": 45.7928,
       "longitude": 24.1433,
-      "timestamp": "2026-12-18T15:30:28.489817",
+      "timestamp": "2026-12-19T14:49:32.022813",
       "current": {
-        "time": "2026-12-18T17:30",
+        "time": "2026-12-19T16:45",
         "interval": 900,
-        "temperature_2m": 0.6,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": -1.7,
-        "weather_code": 45,
-        "wind_speed_10m": 1.5,
-        "wind_direction_10m": 225
+        "temperature_2m": 1.0,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": -1.6,
+        "weather_code": 2,
+        "wind_speed_10m": 3.2,
+        "wind_direction_10m": 90
       },
       "history_24h": null
     }
