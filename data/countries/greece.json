@@ -1,61 +1,23 @@
 {
   "country": "Greece",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "cities": [
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "city": "Athens",
-      "latitude": 37.9838,
-      "longitude": 23.7275,
-      "timestamp": "2026-12-19T14:49:31.644867",
-      "current": {
-        "time": "2026-12-19T16:45",
-        "interval": 900,
-        "temperature_2m": 14.7,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 14.4,
-        "weather_code": 2,
-        "wind_speed_10m": 4.8,
-        "wind_direction_10m": 167
-      },
-      "history_24h": null
-    },
     {
       "country": "Greece",
       "country_code": "GR",
       "city": "Thessaloniki",
       "latitude": 40.6401,
       "longitude": 22.9444,
-      "timestamp": "2026-12-19T14:49:31.645739",
+      "timestamp": "2026-12-20T14:59:09.440182",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 9.6,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 8.2,
-        "weather_code": 2,
-        "wind_speed_10m": 2.7,
-        "wind_direction_10m": 293
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "city": "Santorini",
-      "latitude": 36.3932,
-      "longitude": 25.4615,
-      "timestamp": "2026-12-19T14:49:31.646752",
-      "current": {
-        "time": "2026-12-19T16:45",
-        "interval": 900,
-        "temperature_2m": 15.3,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 14.4,
+        "temperature_2m": 12.6,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 11.9,
         "weather_code": 3,
-        "wind_speed_10m": 8.4,
-        "wind_direction_10m": 227
+        "wind_speed_10m": 4.0,
+        "wind_direction_10m": 265
       },
       "history_24h": null
     },
@@ -65,16 +27,54 @@
       "city": "Mykonos",
       "latitude": 37.4467,
       "longitude": 25.3289,
-      "timestamp": "2026-12-19T14:49:31.652166",
+      "timestamp": "2026-12-20T14:59:09.441768",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 15.5,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 13.3,
+        "temperature_2m": 16.1,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": 14.4,
+        "weather_code": 2,
+        "wind_speed_10m": 15.5,
+        "wind_direction_10m": 193
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "city": "Santorini",
+      "latitude": 36.3932,
+      "longitude": 25.4615,
+      "timestamp": "2026-12-20T14:59:09.443831",
+      "current": {
+        "time": "2026-12-20T16:45",
+        "interval": 900,
+        "temperature_2m": 15.4,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 13.9,
         "weather_code": 3,
-        "wind_speed_10m": 20.1,
-        "wind_direction_10m": 207
+        "wind_speed_10m": 11.5,
+        "wind_direction_10m": 160
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "city": "Athens",
+      "latitude": 37.9838,
+      "longitude": 23.7275,
+      "timestamp": "2026-12-20T14:59:09.444393",
+      "current": {
+        "time": "2026-12-20T16:45",
+        "interval": 900,
+        "temperature_2m": 15.4,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 14.3,
+        "weather_code": 3,
+        "wind_speed_10m": 13.8,
+        "wind_direction_10m": 173
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Crete",
       "latitude": 35.2401,
       "longitude": 24.8317,
-      "timestamp": "2026-12-19T14:49:31.654239",
+      "timestamp": "2026-12-20T14:59:09.447301",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 8.3,
-        "relative_humidity_2m": 52,
-        "apparent_temperature": 4.5,
-        "weather_code": 3,
-        "wind_speed_10m": 10.8,
-        "wind_direction_10m": 210
+        "temperature_2m": 9.7,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": 5.5,
+        "weather_code": 1,
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 200
       },
       "history_24h": null
     }

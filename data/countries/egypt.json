@@ -1,6 +1,6 @@
 {
   "country": "Egypt",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "cities": [
     {
       "country": "Egypt",
@@ -8,16 +8,16 @@
       "city": "Cairo",
       "latitude": 30.0444,
       "longitude": 31.2357,
-      "timestamp": "2026-12-19T14:49:31.543071",
+      "timestamp": "2026-12-20T14:59:09.380920",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 19.2,
-        "relative_humidity_2m": 43,
-        "apparent_temperature": 17.0,
+        "temperature_2m": 19.9,
+        "relative_humidity_2m": 41,
+        "apparent_temperature": 17.9,
         "weather_code": 0,
-        "wind_speed_10m": 8.7,
-        "wind_direction_10m": 45
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": 25
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Alexandria",
       "latitude": 31.2001,
       "longitude": 29.9187,
-      "timestamp": "2026-12-19T14:49:31.548165",
+      "timestamp": "2026-12-20T14:59:09.383651",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 18.5,
-        "relative_humidity_2m": 59,
-        "apparent_temperature": 17.4,
+        "temperature_2m": 17.9,
+        "relative_humidity_2m": 64,
+        "apparent_temperature": 16.7,
         "weather_code": 1,
-        "wind_speed_10m": 8.1,
-        "wind_direction_10m": 13
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Egypt",
-      "country_code": "EG",
-      "city": "Aswan",
-      "latitude": 24.0889,
-      "longitude": 32.8998,
-      "timestamp": "2026-12-19T14:49:31.548837",
-      "current": {
-        "time": "2026-12-19T16:45",
-        "interval": 900,
-        "temperature_2m": 23.8,
-        "relative_humidity_2m": 35,
-        "apparent_temperature": 21.3,
-        "weather_code": 0,
-        "wind_speed_10m": 12.4,
-        "wind_direction_10m": 352
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Egypt",
-      "country_code": "EG",
-      "city": "Sharm El Sheikh",
-      "latitude": 27.9158,
-      "longitude": 34.33,
-      "timestamp": "2026-12-19T14:49:31.551628",
-      "current": {
-        "time": "2026-12-19T16:45",
-        "interval": 900,
-        "temperature_2m": 20.8,
-        "relative_humidity_2m": 38,
-        "apparent_temperature": 18.2,
-        "weather_code": 0,
-        "wind_speed_10m": 10.8,
-        "wind_direction_10m": 30
+        "wind_speed_10m": 9.8,
+        "wind_direction_10m": 28
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Luxor",
       "latitude": 25.6872,
       "longitude": 32.6396,
-      "timestamp": "2026-12-19T14:49:31.553421",
+      "timestamp": "2026-12-20T14:59:09.384352",
       "current": {
-        "time": "2026-12-19T16:45",
+        "time": "2026-12-20T16:45",
         "interval": 900,
-        "temperature_2m": 21.8,
-        "relative_humidity_2m": 31,
-        "apparent_temperature": 19.7,
+        "temperature_2m": 22.8,
+        "relative_humidity_2m": 27,
+        "apparent_temperature": 20.3,
         "weather_code": 0,
-        "wind_speed_10m": 4.5,
-        "wind_direction_10m": 29
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 4
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "city": "Aswan",
+      "latitude": 24.0889,
+      "longitude": 32.8998,
+      "timestamp": "2026-12-20T14:59:09.385274",
+      "current": {
+        "time": "2026-12-20T16:45",
+        "interval": 900,
+        "temperature_2m": 24.6,
+        "relative_humidity_2m": 26,
+        "apparent_temperature": 20.9,
+        "weather_code": 2,
+        "wind_speed_10m": 15.0,
+        "wind_direction_10m": 340
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Egypt",
+      "country_code": "EG",
+      "city": "Sharm El Sheikh",
+      "latitude": 27.9158,
+      "longitude": 34.33,
+      "timestamp": "2026-12-20T14:59:09.396926",
+      "current": {
+        "time": "2026-12-20T16:45",
+        "interval": 900,
+        "temperature_2m": 21.7,
+        "relative_humidity_2m": 35,
+        "apparent_temperature": 19.8,
+        "weather_code": 0,
+        "wind_speed_10m": 5.2,
+        "wind_direction_10m": 155
       },
       "history_24h": null
     }

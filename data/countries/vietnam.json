@@ -1,6 +1,6 @@
 {
   "country": "Vietnam",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "cities": [
     {
       "country": "Vietnam",
@@ -8,73 +8,16 @@
       "city": "Ho Chi Minh City",
       "latitude": 10.8231,
       "longitude": 106.6297,
-      "timestamp": "2026-12-19T14:49:31.512580",
+      "timestamp": "2026-12-20T14:59:09.311355",
       "current": {
-        "time": "2026-12-19T21:45",
+        "time": "2026-12-20T21:45",
         "interval": 900,
-        "temperature_2m": 28.0,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": 32.4,
-        "weather_code": 1,
-        "wind_speed_10m": 6.5,
-        "wind_direction_10m": 178
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Vietnam",
-      "country_code": "VN",
-      "city": "Hue",
-      "latitude": 16.4637,
-      "longitude": 107.5869,
-      "timestamp": "2026-12-19T14:49:31.512814",
-      "current": {
-        "time": "2026-12-19T21:45",
-        "interval": 900,
-        "temperature_2m": 23.6,
-        "relative_humidity_2m": 95,
-        "apparent_temperature": 27.6,
-        "weather_code": 53,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 329
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Vietnam",
-      "country_code": "VN",
-      "city": "Da Nang",
-      "latitude": 16.0544,
-      "longitude": 108.2022,
-      "timestamp": "2026-12-19T14:49:31.515660",
-      "current": {
-        "time": "2026-12-19T21:45",
-        "interval": 900,
-        "temperature_2m": 25.0,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 29.5,
-        "weather_code": 3,
-        "wind_speed_10m": 6.9,
-        "wind_direction_10m": 332
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Vietnam",
-      "country_code": "VN",
-      "city": "Nha Trang",
-      "latitude": 12.2451,
-      "longitude": 109.1945,
-      "timestamp": "2026-12-19T14:49:31.516448",
-      "current": {
-        "time": "2026-12-19T21:45",
-        "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 30.5,
-        "weather_code": 3,
-        "wind_speed_10m": 7.1,
-        "wind_direction_10m": 339
+        "temperature_2m": 27.6,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 33.7,
+        "weather_code": 51,
+        "wind_speed_10m": 1.5,
+        "wind_direction_10m": 166
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Hanoi",
       "latitude": 21.0285,
       "longitude": 105.8542,
-      "timestamp": "2026-12-19T14:49:31.523684",
+      "timestamp": "2026-12-20T14:59:09.312627",
       "current": {
-        "time": "2026-12-19T21:45",
+        "time": "2026-12-20T21:45",
         "interval": 900,
-        "temperature_2m": 13.2,
-        "relative_humidity_2m": 57,
-        "apparent_temperature": 9.3,
-        "weather_code": 3,
-        "wind_speed_10m": 18.9,
-        "wind_direction_10m": 11
+        "temperature_2m": 12.6,
+        "relative_humidity_2m": 55,
+        "apparent_temperature": 9.8,
+        "weather_code": 2,
+        "wind_speed_10m": 8.9,
+        "wind_direction_10m": 45
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "city": "Hue",
+      "latitude": 16.4637,
+      "longitude": 107.5869,
+      "timestamp": "2026-12-20T14:59:09.316715",
+      "current": {
+        "time": "2026-12-20T21:45",
+        "interval": 900,
+        "temperature_2m": 20.1,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 20.4,
+        "weather_code": 51,
+        "wind_speed_10m": 15.9,
+        "wind_direction_10m": 338
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "city": "Nha Trang",
+      "latitude": 12.2451,
+      "longitude": 109.1945,
+      "timestamp": "2026-12-20T14:59:09.320354",
+      "current": {
+        "time": "2026-12-20T21:45",
+        "interval": 900,
+        "temperature_2m": 24.8,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 27.3,
+        "weather_code": 51,
+        "wind_speed_10m": 13.1,
+        "wind_direction_10m": 327
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "city": "Da Nang",
+      "latitude": 16.0544,
+      "longitude": 108.2022,
+      "timestamp": "2026-12-20T14:59:09.329791",
+      "current": {
+        "time": "2026-12-20T21:45",
+        "interval": 900,
+        "temperature_2m": 20.8,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 21.3,
+        "weather_code": 51,
+        "wind_speed_10m": 17.9,
+        "wind_direction_10m": 328
       },
       "history_24h": null
     }
