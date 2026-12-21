@@ -1,6 +1,6 @@
 {
   "country": "Philippines",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cities": [
     {
       "country": "Philippines",
@@ -8,35 +8,16 @@
       "city": "Manila",
       "latitude": 14.5995,
       "longitude": 120.9842,
-      "timestamp": "2026-12-20T14:59:09.357058",
+      "timestamp": "2026-12-21T18:27:49.147547",
       "current": {
-        "time": "2026-12-20T22:45",
+        "time": "2026-12-22T02:15",
         "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 67,
-        "apparent_temperature": 31.2,
-        "weather_code": 0,
-        "wind_speed_10m": 8.2,
-        "wind_direction_10m": 126
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Philippines",
-      "country_code": "PH",
-      "city": "Davao",
-      "latitude": 7.0731,
-      "longitude": 125.6128,
-      "timestamp": "2026-12-20T14:59:09.369975",
-      "current": {
-        "time": "2026-12-20T22:45",
-        "interval": 900,
-        "temperature_2m": 26.4,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 29.1,
-        "weather_code": 0,
-        "wind_speed_10m": 16.8,
-        "wind_direction_10m": 337
+        "temperature_2m": 25.1,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 30.6,
+        "weather_code": 1,
+        "wind_speed_10m": 1.3,
+        "wind_direction_10m": 344
       },
       "history_24h": null
     },
@@ -46,35 +27,16 @@
       "city": "Boracay",
       "latitude": 11.9674,
       "longitude": 121.924,
-      "timestamp": "2026-12-20T14:59:09.371580",
+      "timestamp": "2026-12-21T18:27:49.149425",
       "current": {
-        "time": "2026-12-20T22:45",
+        "time": "2026-12-22T02:15",
         "interval": 900,
-        "temperature_2m": 26.2,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 29.5,
+        "temperature_2m": 26.1,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 27.3,
         "weather_code": 51,
-        "wind_speed_10m": 15.6,
-        "wind_direction_10m": 71
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Philippines",
-      "country_code": "PH",
-      "city": "Palawan",
-      "latitude": 9.8348,
-      "longitude": 118.7383,
-      "timestamp": "2026-12-20T14:59:09.372258",
-      "current": {
-        "time": "2026-12-20T22:45",
-        "interval": 900,
-        "temperature_2m": 25.6,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 31.5,
-        "weather_code": 3,
-        "wind_speed_10m": 2.6,
-        "wind_direction_10m": 282
+        "wind_speed_10m": 26.4,
+        "wind_direction_10m": 65
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Cebu",
       "latitude": 10.3157,
       "longitude": 123.8854,
-      "timestamp": "2026-12-20T14:59:09.375331",
+      "timestamp": "2026-12-21T18:27:49.150515",
       "current": {
-        "time": "2026-12-20T22:45",
+        "time": "2026-12-22T02:15",
         "interval": 900,
-        "temperature_2m": 25.4,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 30.4,
+        "temperature_2m": 24.3,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 27.9,
+        "weather_code": 51,
+        "wind_speed_10m": 14.0,
+        "wind_direction_10m": 48
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "city": "Davao",
+      "latitude": 7.0731,
+      "longitude": 125.6128,
+      "timestamp": "2026-12-21T18:27:49.156954",
+      "current": {
+        "time": "2026-12-22T02:15",
+        "interval": 900,
+        "temperature_2m": 25.2,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 27.8,
         "weather_code": 1,
-        "wind_speed_10m": 6.9,
-        "wind_direction_10m": 355
+        "wind_speed_10m": 14.7,
+        "wind_direction_10m": 337
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "city": "Palawan",
+      "latitude": 9.8348,
+      "longitude": 118.7383,
+      "timestamp": "2026-12-21T18:27:49.174346",
+      "current": {
+        "time": "2026-12-22T02:15",
+        "interval": 900,
+        "temperature_2m": 25.3,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 30.7,
+        "weather_code": 0,
+        "wind_speed_10m": 3.6,
+        "wind_direction_10m": 110
       },
       "history_24h": null
     }

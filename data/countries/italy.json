@@ -1,42 +1,42 @@
 {
   "country": "Italy",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cities": [
-    {
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Rome",
-      "latitude": 41.9028,
-      "longitude": 12.4964,
-      "timestamp": "2026-12-20T14:59:09.260893",
-      "current": {
-        "time": "2026-12-20T15:45",
-        "interval": 900,
-        "temperature_2m": 15.2,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 14.3,
-        "weather_code": 81,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 203
-      },
-      "history_24h": null
-    },
     {
       "country": "Italy",
       "country_code": "IT",
       "city": "Naples",
       "latitude": 40.8518,
       "longitude": 14.2681,
-      "timestamp": "2026-12-20T14:59:09.261849",
+      "timestamp": "2026-12-21T18:27:49.079543",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 15.2,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 12.7,
-        "weather_code": 61,
-        "wind_speed_10m": 23.1,
-        "wind_direction_10m": 195
+        "temperature_2m": 12.5,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 11.8,
+        "weather_code": 3,
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 233
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Rome",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "timestamp": "2026-12-21T18:27:49.081151",
+      "current": {
+        "time": "2026-12-21T19:15",
+        "interval": 900,
+        "temperature_2m": 11.5,
+        "relative_humidity_2m": 71,
+        "apparent_temperature": 9.7,
+        "weather_code": 2,
+        "wind_speed_10m": 6.3,
+        "wind_direction_10m": 156
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Milan",
       "latitude": 45.4642,
       "longitude": 9.19,
-      "timestamp": "2026-12-20T14:59:09.263312",
+      "timestamp": "2026-12-21T18:27:49.084916",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 7.1,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 5.7,
-        "weather_code": 2,
-        "wind_speed_10m": 1.8,
-        "wind_direction_10m": 349
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Italy",
-      "country_code": "IT",
-      "city": "Florence",
-      "latitude": 43.7696,
-      "longitude": 11.2558,
-      "timestamp": "2026-12-20T14:59:09.263828",
-      "current": {
-        "time": "2026-12-20T15:45",
-        "interval": 900,
-        "temperature_2m": 13.1,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 12.6,
-        "weather_code": 3,
-        "wind_speed_10m": 5.1,
-        "wind_direction_10m": 225
+        "temperature_2m": 6.3,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 4.8,
+        "weather_code": 45,
+        "wind_speed_10m": 3.2,
+        "wind_direction_10m": 207
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Venice",
       "latitude": 45.4408,
       "longitude": 12.3155,
-      "timestamp": "2026-12-20T14:59:09.283416",
+      "timestamp": "2026-12-21T18:27:49.089245",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 11.6,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 8.7,
-        "weather_code": 63,
-        "wind_speed_10m": 21.2,
-        "wind_direction_10m": 198
+        "temperature_2m": 8.4,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": 7.2,
+        "weather_code": 45,
+        "wind_speed_10m": 4.7,
+        "wind_direction_10m": 122
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "city": "Florence",
+      "latitude": 43.7696,
+      "longitude": 11.2558,
+      "timestamp": "2026-12-21T18:27:49.107055",
+      "current": {
+        "time": "2026-12-21T19:15",
+        "interval": 900,
+        "temperature_2m": 9.2,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 8.4,
+        "weather_code": 3,
+        "wind_speed_10m": 1.8,
+        "wind_direction_10m": 90
       },
       "history_24h": null
     }

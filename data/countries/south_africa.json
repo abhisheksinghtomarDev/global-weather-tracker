@@ -1,23 +1,23 @@
 {
   "country": "South Africa",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cities": [
     {
       "country": "South Africa",
       "country_code": "ZA",
-      "city": "Johannesburg",
-      "latitude": -26.2041,
-      "longitude": 28.0473,
-      "timestamp": "2026-12-20T14:59:09.372957",
+      "city": "Durban",
+      "latitude": -29.8587,
+      "longitude": 31.0218,
+      "timestamp": "2026-12-21T18:27:49.154628",
       "current": {
-        "time": "2026-12-20T16:45",
+        "time": "2026-12-21T20:15",
         "interval": 900,
-        "temperature_2m": 22.8,
-        "relative_humidity_2m": 58,
-        "apparent_temperature": 23.2,
-        "weather_code": 55,
-        "wind_speed_10m": 6.1,
-        "wind_direction_10m": 293
+        "temperature_2m": 23.4,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 26.3,
+        "weather_code": 0,
+        "wind_speed_10m": 10.3,
+        "wind_direction_10m": 215
       },
       "history_24h": null
     },
@@ -27,16 +27,35 @@
       "city": "Cape Town",
       "latitude": -33.9249,
       "longitude": 18.4241,
-      "timestamp": "2026-12-20T14:59:09.376031",
+      "timestamp": "2026-12-21T18:27:49.157964",
       "current": {
-        "time": "2026-12-20T16:45",
+        "time": "2026-12-21T20:15",
         "interval": 900,
-        "temperature_2m": 22.2,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 23.9,
-        "weather_code": 2,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 321
+        "temperature_2m": 19.7,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 21.0,
+        "weather_code": 0,
+        "wind_speed_10m": 5.1,
+        "wind_direction_10m": 231
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "city": "Johannesburg",
+      "latitude": -26.2041,
+      "longitude": 28.0473,
+      "timestamp": "2026-12-21T18:27:49.161354",
+      "current": {
+        "time": "2026-12-21T20:15",
+        "interval": 900,
+        "temperature_2m": 22.9,
+        "relative_humidity_2m": 51,
+        "apparent_temperature": 23.3,
+        "weather_code": 0,
+        "wind_speed_10m": 1.8,
+        "wind_direction_10m": 360
       },
       "history_24h": null
     },
@@ -46,35 +65,16 @@
       "city": "Port Elizabeth",
       "latitude": -33.9608,
       "longitude": 25.5852,
-      "timestamp": "2026-12-20T14:59:09.377415",
+      "timestamp": "2026-12-21T18:27:49.171682",
       "current": {
-        "time": "2026-12-20T16:45",
+        "time": "2026-12-21T20:15",
         "interval": 900,
-        "temperature_2m": 21.6,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 20.3,
-        "weather_code": 2,
-        "wind_speed_10m": 28.1,
-        "wind_direction_10m": 90
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "city": "Durban",
-      "latitude": -29.8587,
-      "longitude": 31.0218,
-      "timestamp": "2026-12-20T14:59:09.378117",
-      "current": {
-        "time": "2026-12-20T16:45",
-        "interval": 900,
-        "temperature_2m": 25.2,
-        "relative_humidity_2m": 73,
-        "apparent_temperature": 26.7,
-        "weather_code": 51,
-        "wind_speed_10m": 16.1,
-        "wind_direction_10m": 186
+        "temperature_2m": 20.6,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 22.0,
+        "weather_code": 0,
+        "wind_speed_10m": 15.0,
+        "wind_direction_10m": 104
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Pretoria",
       "latitude": -25.7479,
       "longitude": 28.2293,
-      "timestamp": "2026-12-20T14:59:09.379056",
+      "timestamp": "2026-12-21T18:27:49.176883",
       "current": {
-        "time": "2026-12-20T16:45",
+        "time": "2026-12-21T20:15",
         "interval": 900,
-        "temperature_2m": 28.1,
-        "relative_humidity_2m": 44,
-        "apparent_temperature": 29.0,
-        "weather_code": 51,
-        "wind_speed_10m": 4.7,
-        "wind_direction_10m": 189
+        "temperature_2m": 22.9,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 25.7,
+        "weather_code": 1,
+        "wind_speed_10m": 3.4,
+        "wind_direction_10m": 65
       },
       "history_24h": null
     }

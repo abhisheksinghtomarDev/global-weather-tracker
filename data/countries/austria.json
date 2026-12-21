@@ -1,42 +1,42 @@
 {
   "country": "Austria",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cities": [
     {
       "country": "Austria",
       "country_code": "AT",
-      "city": "Vienna",
-      "latitude": 48.2082,
-      "longitude": 16.3738,
-      "timestamp": "2026-12-20T14:59:09.538089",
+      "city": "Hallstatt",
+      "latitude": 47.5622,
+      "longitude": 13.6493,
+      "timestamp": "2026-12-21T18:27:49.269436",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 14.0,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 10.7,
-        "weather_code": 3,
-        "wind_speed_10m": 19.3,
-        "wind_direction_10m": 147
+        "temperature_2m": 5.1,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": 3.5,
+        "weather_code": 80,
+        "wind_speed_10m": 1.5,
+        "wind_direction_10m": 346
       },
       "history_24h": null
     },
     {
       "country": "Austria",
       "country_code": "AT",
-      "city": "Salzburg",
-      "latitude": 47.8095,
-      "longitude": 13.055,
-      "timestamp": "2026-12-20T14:59:09.539100",
+      "city": "Vienna",
+      "latitude": 48.2082,
+      "longitude": 16.3738,
+      "timestamp": "2026-12-21T18:27:49.270915",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 5.3,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 3.7,
+        "temperature_2m": 8.2,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": 5.8,
         "weather_code": 3,
-        "wind_speed_10m": 2.5,
-        "wind_direction_10m": 352
+        "wind_speed_10m": 5.2,
+        "wind_direction_10m": 282
       },
       "history_24h": null
     },
@@ -46,16 +46,35 @@
       "city": "Graz",
       "latitude": 47.0707,
       "longitude": 15.4395,
-      "timestamp": "2026-12-20T14:59:09.542930",
+      "timestamp": "2026-12-21T18:27:49.272474",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 10.1,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 9.6,
+        "temperature_2m": 7.4,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": 5.8,
+        "weather_code": 80,
+        "wind_speed_10m": 3.3,
+        "wind_direction_10m": 84
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Austria",
+      "country_code": "AT",
+      "city": "Salzburg",
+      "latitude": 47.8095,
+      "longitude": 13.055,
+      "timestamp": "2026-12-21T18:27:49.274503",
+      "current": {
+        "time": "2026-12-21T19:15",
+        "interval": 900,
+        "temperature_2m": 4.7,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 3.0,
         "weather_code": 61,
-        "wind_speed_10m": 1.1,
-        "wind_direction_10m": 360
+        "wind_speed_10m": 2.1,
+        "wind_direction_10m": 149
       },
       "history_24h": null
     },
@@ -65,35 +84,16 @@
       "city": "Innsbruck",
       "latitude": 47.2692,
       "longitude": 11.4041,
-      "timestamp": "2026-12-20T14:59:09.544710",
+      "timestamp": "2026-12-21T18:27:49.283274",
       "current": {
-        "time": "2026-12-20T15:45",
+        "time": "2026-12-21T19:15",
         "interval": 900,
-        "temperature_2m": 6.3,
+        "temperature_2m": 3.4,
         "relative_humidity_2m": 96,
-        "apparent_temperature": 5.0,
-        "weather_code": 61,
-        "wind_speed_10m": 1.0,
-        "wind_direction_10m": 225
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Austria",
-      "country_code": "AT",
-      "city": "Hallstatt",
-      "latitude": 47.5622,
-      "longitude": 13.6493,
-      "timestamp": "2026-12-20T14:59:09.559662",
-      "current": {
-        "time": "2026-12-20T15:45",
-        "interval": 900,
-        "temperature_2m": 10.2,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 7.1,
-        "weather_code": 3,
-        "wind_speed_10m": 14.4,
-        "wind_direction_10m": 1
+        "apparent_temperature": 1.8,
+        "weather_code": 80,
+        "wind_speed_10m": 0.0,
+        "wind_direction_10m": 270
       },
       "history_24h": null
     }
