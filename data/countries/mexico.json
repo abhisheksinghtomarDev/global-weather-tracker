@@ -1,42 +1,23 @@
 {
   "country": "Mexico",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "cities": [
     {
       "country": "Mexico",
       "country_code": "MX",
-      "city": "Monterrey",
-      "latitude": 25.6866,
-      "longitude": -100.3161,
-      "timestamp": "2026-12-21T18:27:49.087752",
+      "city": "Mexico City",
+      "latitude": 19.4326,
+      "longitude": -99.1332,
+      "timestamp": "2026-12-22T16:22:25.605942",
       "current": {
-        "time": "2026-12-21T12:15",
+        "time": "2026-12-22T10:15",
         "interval": 900,
-        "temperature_2m": 23.4,
-        "relative_humidity_2m": 43,
-        "apparent_temperature": 23.4,
-        "weather_code": 0,
-        "wind_speed_10m": 6.9,
-        "wind_direction_10m": 79
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Mexico",
-      "country_code": "MX",
-      "city": "Cancun",
-      "latitude": 21.1619,
-      "longitude": -86.8515,
-      "timestamp": "2026-12-21T18:27:49.094848",
-      "current": {
-        "time": "2026-12-21T13:15",
-        "interval": 900,
-        "temperature_2m": 27.1,
-        "relative_humidity_2m": 55,
-        "apparent_temperature": 29.4,
-        "weather_code": 0,
-        "wind_speed_10m": 8.9,
-        "wind_direction_10m": 104
+        "temperature_2m": 18.1,
+        "relative_humidity_2m": 44,
+        "apparent_temperature": 16.5,
+        "weather_code": 1,
+        "wind_speed_10m": 4.9,
+        "wind_direction_10m": 82
       },
       "history_24h": null
     },
@@ -46,35 +27,54 @@
       "city": "Guadalajara",
       "latitude": 20.6597,
       "longitude": -103.3496,
-      "timestamp": "2026-12-21T18:27:49.099041",
+      "timestamp": "2026-12-22T16:22:25.610123",
       "current": {
-        "time": "2026-12-21T12:15",
+        "time": "2026-12-22T10:15",
         "interval": 900,
-        "temperature_2m": 20.7,
-        "relative_humidity_2m": 55,
-        "apparent_temperature": 22.0,
+        "temperature_2m": 18.4,
+        "relative_humidity_2m": 67,
+        "apparent_temperature": 18.7,
         "weather_code": 0,
-        "wind_speed_10m": 2.7,
-        "wind_direction_10m": 132
+        "wind_speed_10m": 2.8,
+        "wind_direction_10m": 165
       },
       "history_24h": null
     },
     {
       "country": "Mexico",
       "country_code": "MX",
-      "city": "Mexico City",
-      "latitude": 19.4326,
-      "longitude": -99.1332,
-      "timestamp": "2026-12-21T18:27:49.100310",
+      "city": "Monterrey",
+      "latitude": 25.6866,
+      "longitude": -100.3161,
+      "timestamp": "2026-12-22T16:22:25.614257",
       "current": {
-        "time": "2026-12-21T12:15",
+        "time": "2026-12-22T10:15",
         "interval": 900,
-        "temperature_2m": 19.7,
-        "relative_humidity_2m": 45,
-        "apparent_temperature": 20.0,
-        "weather_code": 1,
-        "wind_speed_10m": 3.4,
-        "wind_direction_10m": 155
+        "temperature_2m": 22.7,
+        "relative_humidity_2m": 52,
+        "apparent_temperature": 23.0,
+        "weather_code": 0,
+        "wind_speed_10m": 2.5,
+        "wind_direction_10m": 80
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Mexico",
+      "country_code": "MX",
+      "city": "Cancun",
+      "latitude": 21.1619,
+      "longitude": -86.8515,
+      "timestamp": "2026-12-22T16:22:25.615802",
+      "current": {
+        "time": "2026-12-22T11:15",
+        "interval": 900,
+        "temperature_2m": 28.5,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": 30.5,
+        "weather_code": 3,
+        "wind_speed_10m": 14.9,
+        "wind_direction_10m": 135
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Tijuana",
       "latitude": 32.5149,
       "longitude": -117.0382,
-      "timestamp": "2026-12-21T18:27:49.101355",
+      "timestamp": "2026-12-22T16:22:25.617406",
       "current": {
-        "time": "2026-12-21T10:15",
+        "time": "2026-12-22T08:15",
         "interval": 900,
-        "temperature_2m": 14.5,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 12.6,
-        "weather_code": 3,
-        "wind_speed_10m": 14.8,
-        "wind_direction_10m": 301
+        "temperature_2m": 9.9,
+        "relative_humidity_2m": 49,
+        "apparent_temperature": 7.1,
+        "weather_code": 0,
+        "wind_speed_10m": 3.7,
+        "wind_direction_10m": 139
       },
       "history_24h": null
     }

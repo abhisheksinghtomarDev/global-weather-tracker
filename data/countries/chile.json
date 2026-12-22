@@ -1,23 +1,42 @@
 {
   "country": "Chile",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "cities": [
+    {
+      "country": "Chile",
+      "country_code": "CL",
+      "city": "Valparaiso",
+      "latitude": -33.0472,
+      "longitude": -71.6127,
+      "timestamp": "2026-12-22T16:22:25.787361",
+      "current": {
+        "time": "2026-12-22T13:15",
+        "interval": 900,
+        "temperature_2m": 23.2,
+        "relative_humidity_2m": 51,
+        "apparent_temperature": 22.2,
+        "weather_code": 1,
+        "wind_speed_10m": 25.5,
+        "wind_direction_10m": 207
+      },
+      "history_24h": null
+    },
     {
       "country": "Chile",
       "country_code": "CL",
       "city": "Santiago",
       "latitude": -33.4489,
       "longitude": -70.6693,
-      "timestamp": "2026-12-21T18:27:49.220853",
+      "timestamp": "2026-12-22T16:22:25.788596",
       "current": {
-        "time": "2026-12-21T15:15",
+        "time": "2026-12-22T13:15",
         "interval": 900,
-        "temperature_2m": 26.6,
-        "relative_humidity_2m": 39,
-        "apparent_temperature": 26.8,
-        "weather_code": 3,
-        "wind_speed_10m": 4.9,
-        "wind_direction_10m": 246
+        "temperature_2m": 25.4,
+        "relative_humidity_2m": 41,
+        "apparent_temperature": 26.7,
+        "weather_code": 2,
+        "wind_speed_10m": 5.6,
+        "wind_direction_10m": 255
       },
       "history_24h": null
     },
@@ -27,16 +46,16 @@
       "city": "Punta Arenas",
       "latitude": -53.1638,
       "longitude": -70.9171,
-      "timestamp": "2026-12-21T18:27:49.225808",
+      "timestamp": "2026-12-22T16:22:25.790102",
       "current": {
-        "time": "2026-12-21T15:15",
+        "time": "2026-12-22T13:15",
         "interval": 900,
-        "temperature_2m": 10.8,
-        "relative_humidity_2m": 46,
-        "apparent_temperature": 8.7,
-        "weather_code": 1,
-        "wind_speed_10m": 12.5,
-        "wind_direction_10m": 110
+        "temperature_2m": 13.5,
+        "relative_humidity_2m": 63,
+        "apparent_temperature": 9.4,
+        "weather_code": 51,
+        "wind_speed_10m": 22.2,
+        "wind_direction_10m": 44
       },
       "history_24h": null
     },
@@ -46,35 +65,16 @@
       "city": "Puerto Montt",
       "latitude": -41.4689,
       "longitude": -72.9424,
-      "timestamp": "2026-12-21T18:27:49.229485",
+      "timestamp": "2026-12-22T16:22:25.791178",
       "current": {
-        "time": "2026-12-21T15:15",
+        "time": "2026-12-22T13:15",
         "interval": 900,
-        "temperature_2m": 19.8,
-        "relative_humidity_2m": 58,
-        "apparent_temperature": 17.1,
-        "weather_code": 53,
-        "wind_speed_10m": 29.0,
-        "wind_direction_10m": 334
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Chile",
-      "country_code": "CL",
-      "city": "Valparaiso",
-      "latitude": -33.0472,
-      "longitude": -71.6127,
-      "timestamp": "2026-12-21T18:27:49.231668",
-      "current": {
-        "time": "2026-12-21T15:15",
-        "interval": 900,
-        "temperature_2m": 23.7,
-        "relative_humidity_2m": 62,
-        "apparent_temperature": 23.6,
-        "weather_code": 3,
-        "wind_speed_10m": 20.8,
-        "wind_direction_10m": 210
+        "temperature_2m": 17.8,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 16.0,
+        "weather_code": 55,
+        "wind_speed_10m": 29.1,
+        "wind_direction_10m": 351
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Easter Island",
       "latitude": -27.1127,
       "longitude": -109.3497,
-      "timestamp": "2026-12-21T18:27:49.232541",
+      "timestamp": "2026-12-22T16:22:25.792364",
       "current": {
-        "time": "2026-12-21T13:15",
+        "time": "2026-12-22T11:15",
         "interval": 900,
-        "temperature_2m": 19.9,
-        "relative_humidity_2m": 57,
-        "apparent_temperature": 19.3,
-        "weather_code": 3,
-        "wind_speed_10m": 16.3,
-        "wind_direction_10m": 125
+        "temperature_2m": 19.1,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": 16.8,
+        "weather_code": 51,
+        "wind_speed_10m": 22.5,
+        "wind_direction_10m": 123
       },
       "history_24h": null
     }
