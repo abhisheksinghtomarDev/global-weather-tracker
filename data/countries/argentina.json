@@ -1,6 +1,6 @@
 {
   "country": "Argentina",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cities": [
     {
       "country": "Argentina",
@@ -8,35 +8,16 @@
       "city": "Buenos Aires",
       "latitude": -34.6037,
       "longitude": -58.3816,
-      "timestamp": "2026-12-22T16:22:25.770030",
+      "timestamp": "2026-12-23T16:09:48.563850",
       "current": {
-        "time": "2026-12-22T13:15",
+        "time": "2026-12-23T13:00",
         "interval": 900,
-        "temperature_2m": 29.0,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 35.2,
-        "weather_code": 0,
-        "wind_speed_10m": 10.5,
-        "wind_direction_10m": 59
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Argentina",
-      "country_code": "AR",
-      "city": "Cordoba",
-      "latitude": -31.4201,
-      "longitude": -64.1888,
-      "timestamp": "2026-12-22T16:22:25.774658",
-      "current": {
-        "time": "2026-12-22T13:15",
-        "interval": 900,
-        "temperature_2m": 32.7,
-        "relative_humidity_2m": 45,
-        "apparent_temperature": 37.8,
-        "weather_code": 0,
-        "wind_speed_10m": 9.6,
-        "wind_direction_10m": 62
+        "temperature_2m": 26.0,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 28.7,
+        "weather_code": 95,
+        "wind_speed_10m": 7.3,
+        "wind_direction_10m": 83
       },
       "history_24h": null
     },
@@ -46,16 +27,35 @@
       "city": "Mendoza",
       "latitude": -32.8895,
       "longitude": -68.8458,
-      "timestamp": "2026-12-22T16:22:25.779108",
+      "timestamp": "2026-12-23T16:09:48.567128",
       "current": {
-        "time": "2026-12-22T13:15",
+        "time": "2026-12-23T13:00",
+        "interval": 900,
+        "temperature_2m": 28.9,
+        "relative_humidity_2m": 28,
+        "apparent_temperature": 29.0,
+        "weather_code": 1,
+        "wind_speed_10m": 12.0,
+        "wind_direction_10m": 133
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Argentina",
+      "country_code": "AR",
+      "city": "Cordoba",
+      "latitude": -31.4201,
+      "longitude": -64.1888,
+      "timestamp": "2026-12-23T16:09:48.568587",
+      "current": {
+        "time": "2026-12-23T13:00",
         "interval": 900,
         "temperature_2m": 29.4,
-        "relative_humidity_2m": 31,
-        "apparent_temperature": 32.1,
-        "weather_code": 2,
-        "wind_speed_10m": 2.5,
-        "wind_direction_10m": 135
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 35.5,
+        "weather_code": 3,
+        "wind_speed_10m": 7.4,
+        "wind_direction_10m": 26
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Rosario",
       "latitude": -32.9442,
       "longitude": -60.6505,
-      "timestamp": "2026-12-22T16:22:25.782750",
+      "timestamp": "2026-12-23T16:09:48.569883",
       "current": {
-        "time": "2026-12-22T13:15",
+        "time": "2026-12-23T13:00",
         "interval": 900,
-        "temperature_2m": 31.4,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 37.9,
-        "weather_code": 1,
-        "wind_speed_10m": 9.3,
-        "wind_direction_10m": 22
+        "temperature_2m": 25.8,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 31.0,
+        "weather_code": 96,
+        "wind_speed_10m": 5.7,
+        "wind_direction_10m": 103
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Bariloche",
       "latitude": -41.1335,
       "longitude": -71.3103,
-      "timestamp": "2026-12-22T16:22:25.784756",
+      "timestamp": "2026-12-23T16:09:48.582543",
       "current": {
-        "time": "2026-12-22T13:15",
+        "time": "2026-12-23T13:00",
         "interval": 900,
-        "temperature_2m": 14.5,
+        "temperature_2m": 13.1,
         "relative_humidity_2m": 62,
-        "apparent_temperature": 11.0,
+        "apparent_temperature": 10.2,
         "weather_code": 51,
-        "wind_speed_10m": 28.0,
-        "wind_direction_10m": 296
+        "wind_speed_10m": 21.7,
+        "wind_direction_10m": 313
       },
       "history_24h": null
     }

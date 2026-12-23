@@ -1,42 +1,23 @@
 {
   "country": "France",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cities": [
-    {
-      "country": "France",
-      "country_code": "FR",
-      "city": "Lyon",
-      "latitude": 45.764,
-      "longitude": 4.8357,
-      "timestamp": "2026-12-22T16:22:25.535483",
-      "current": {
-        "time": "2026-12-22T17:15",
-        "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 3.8,
-        "weather_code": 61,
-        "wind_speed_10m": 10.7,
-        "wind_direction_10m": 312
-      },
-      "history_24h": null
-    },
     {
       "country": "France",
       "country_code": "FR",
       "city": "Paris",
       "latitude": 48.8566,
       "longitude": 2.3522,
-      "timestamp": "2026-12-22T16:22:25.537087",
+      "timestamp": "2026-12-23T16:09:48.323456",
       "current": {
-        "time": "2026-12-22T17:15",
+        "time": "2026-12-23T17:00",
         "interval": 900,
-        "temperature_2m": 8.9,
-        "relative_humidity_2m": 71,
-        "apparent_temperature": 5.7,
-        "weather_code": 2,
-        "wind_speed_10m": 11.8,
-        "wind_direction_10m": 310
+        "temperature_2m": 10.0,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 7.7,
+        "weather_code": 3,
+        "wind_speed_10m": 10.0,
+        "wind_direction_10m": 240
       },
       "history_24h": null
     },
@@ -46,16 +27,16 @@
       "city": "Marseille",
       "latitude": 43.2965,
       "longitude": 5.3698,
-      "timestamp": "2026-12-22T16:22:25.537986",
+      "timestamp": "2026-12-23T16:09:48.325208",
       "current": {
-        "time": "2026-12-22T17:15",
+        "time": "2026-12-23T17:00",
         "interval": 900,
-        "temperature_2m": 10.2,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 7.0,
+        "temperature_2m": 9.7,
+        "relative_humidity_2m": 61,
+        "apparent_temperature": 4.0,
         "weather_code": 3,
-        "wind_speed_10m": 14.7,
-        "wind_direction_10m": 338
+        "wind_speed_10m": 24.3,
+        "wind_direction_10m": 331
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Nice",
       "latitude": 43.7102,
       "longitude": 7.262,
-      "timestamp": "2026-12-22T16:22:25.539313",
+      "timestamp": "2026-12-23T16:09:48.326675",
       "current": {
-        "time": "2026-12-22T17:15",
+        "time": "2026-12-23T17:00",
         "interval": 900,
-        "temperature_2m": 10.1,
+        "temperature_2m": 12.9,
+        "relative_humidity_2m": 64,
+        "apparent_temperature": 11.6,
+        "weather_code": 2,
+        "wind_speed_10m": 1.8,
+        "wind_direction_10m": 259
+      },
+      "history_24h": null
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "city": "Lyon",
+      "latitude": 45.764,
+      "longitude": 4.8357,
+      "timestamp": "2026-12-23T16:09:48.327610",
+      "current": {
+        "time": "2026-12-23T17:00",
+        "interval": 900,
+        "temperature_2m": 7.9,
         "relative_humidity_2m": 75,
-        "apparent_temperature": 8.1,
-        "weather_code": 3,
-        "wind_speed_10m": 6.8,
-        "wind_direction_10m": 342
+        "apparent_temperature": 5.4,
+        "weather_code": 2,
+        "wind_speed_10m": 6.6,
+        "wind_direction_10m": 22
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Toulouse",
       "latitude": 43.6047,
       "longitude": 1.4442,
-      "timestamp": "2026-12-22T16:22:25.540800",
+      "timestamp": "2026-12-23T16:09:48.330727",
       "current": {
-        "time": "2026-12-22T17:15",
+        "time": "2026-12-23T17:00",
         "interval": 900,
-        "temperature_2m": 8.3,
-        "relative_humidity_2m": 70,
-        "apparent_temperature": 5.0,
-        "weather_code": 1,
-        "wind_speed_10m": 11.7,
-        "wind_direction_10m": 304
+        "temperature_2m": 10.0,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 7.4,
+        "weather_code": 3,
+        "wind_speed_10m": 9.5,
+        "wind_direction_10m": 281
       },
       "history_24h": null
     }

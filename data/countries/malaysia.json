@@ -1,6 +1,6 @@
 {
   "country": "Malaysia",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cities": [
     {
       "country": "Malaysia",
@@ -8,16 +8,16 @@
       "city": "Kuala Lumpur",
       "latitude": 3.139,
       "longitude": 101.6869,
-      "timestamp": "2026-12-22T16:22:25.671329",
+      "timestamp": "2026-12-23T16:09:48.432497",
       "current": {
-        "time": "2026-12-23T00:15",
+        "time": "2026-12-24T00:00",
         "interval": 900,
-        "temperature_2m": 25.0,
+        "temperature_2m": 25.1,
         "relative_humidity_2m": 97,
-        "apparent_temperature": 31.2,
-        "weather_code": 51,
-        "wind_speed_10m": 0.7,
-        "wind_direction_10m": 194
+        "apparent_temperature": 31.3,
+        "weather_code": 3,
+        "wind_speed_10m": 1.4,
+        "wind_direction_10m": 113
       },
       "history_24h": null
     },
@@ -27,54 +27,16 @@
       "city": "Penang",
       "latitude": 5.4141,
       "longitude": 100.3288,
-      "timestamp": "2026-12-22T16:22:25.673681",
+      "timestamp": "2026-12-23T16:09:48.434106",
       "current": {
-        "time": "2026-12-23T00:15",
+        "time": "2026-12-24T00:00",
         "interval": 900,
-        "temperature_2m": 26.3,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 32.7,
-        "weather_code": 3,
-        "wind_speed_10m": 5.6,
-        "wind_direction_10m": 61
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Malaysia",
-      "country_code": "MY",
-      "city": "Johor Bahru",
-      "latitude": 1.4927,
-      "longitude": 103.7414,
-      "timestamp": "2026-12-22T16:22:25.679100",
-      "current": {
-        "time": "2026-12-23T00:15",
-        "interval": 900,
-        "temperature_2m": 24.8,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 30.1,
-        "weather_code": 53,
-        "wind_speed_10m": 6.1,
-        "wind_direction_10m": 355
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Malaysia",
-      "country_code": "MY",
-      "city": "Kuching",
-      "latitude": 1.5575,
-      "longitude": 110.3595,
-      "timestamp": "2026-12-22T16:22:25.682722",
-      "current": {
-        "time": "2026-12-23T00:15",
-        "interval": 900,
-        "temperature_2m": 26.5,
+        "temperature_2m": 26.9,
         "relative_humidity_2m": 95,
-        "apparent_temperature": 33.2,
-        "weather_code": 45,
-        "wind_speed_10m": 2.4,
-        "wind_direction_10m": 243
+        "apparent_temperature": 33.9,
+        "weather_code": 3,
+        "wind_speed_10m": 2.5,
+        "wind_direction_10m": 120
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Langkawi",
       "latitude": 6.3371,
       "longitude": 99.8521,
-      "timestamp": "2026-12-22T16:22:25.684418",
+      "timestamp": "2026-12-23T16:09:48.436947",
       "current": {
-        "time": "2026-12-23T00:15",
+        "time": "2026-12-24T00:00",
         "interval": 900,
-        "temperature_2m": 27.3,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 30.6,
+        "temperature_2m": 27.7,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 31.1,
         "weather_code": 3,
-        "wind_speed_10m": 15.7,
-        "wind_direction_10m": 60
+        "wind_speed_10m": 14.7,
+        "wind_direction_10m": 49
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "city": "Kuching",
+      "latitude": 1.5575,
+      "longitude": 110.3595,
+      "timestamp": "2026-12-23T16:09:48.440230",
+      "current": {
+        "time": "2026-12-24T00:00",
+        "interval": 900,
+        "temperature_2m": 25.9,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 31.6,
+        "weather_code": 51,
+        "wind_speed_10m": 6.3,
+        "wind_direction_10m": 114
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Malaysia",
+      "country_code": "MY",
+      "city": "Johor Bahru",
+      "latitude": 1.4927,
+      "longitude": 103.7414,
+      "timestamp": "2026-12-23T16:09:48.443298",
+      "current": {
+        "time": "2026-12-24T00:00",
+        "interval": 900,
+        "temperature_2m": 24.8,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 30.0,
+        "weather_code": 51,
+        "wind_speed_10m": 7.3,
+        "wind_direction_10m": 324
       },
       "history_24h": null
     }
