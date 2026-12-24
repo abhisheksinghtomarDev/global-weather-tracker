@@ -1,61 +1,23 @@
 {
   "country": "Ukraine",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "cities": [
-    {
-      "country": "Ukraine",
-      "country_code": "UA",
-      "city": "Kyiv",
-      "latitude": 50.4501,
-      "longitude": 30.5234,
-      "timestamp": "2026-12-23T16:09:48.996505",
-      "current": {
-        "time": "2026-12-23T18:00",
-        "interval": 900,
-        "temperature_2m": 3.3,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 0.3,
-        "weather_code": 3,
-        "wind_speed_10m": 8.2,
-        "wind_direction_10m": 151
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Ukraine",
-      "country_code": "UA",
-      "city": "Lviv",
-      "latitude": 49.8397,
-      "longitude": 24.0297,
-      "timestamp": "2026-12-23T16:09:49.008996",
-      "current": {
-        "time": "2026-12-23T18:00",
-        "interval": 900,
-        "temperature_2m": 4.5,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 0.9,
-        "weather_code": 3,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 264
-      },
-      "history_24h": null
-    },
     {
       "country": "Ukraine",
       "country_code": "UA",
       "city": "Odessa",
       "latitude": 46.4825,
       "longitude": 30.7233,
-      "timestamp": "2026-12-23T16:09:49.012037",
+      "timestamp": "2026-12-24T16:00:53.244884",
       "current": {
-        "time": "2026-12-23T18:00",
+        "time": "2026-12-24T18:00",
         "interval": 900,
-        "temperature_2m": 6.0,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 3.8,
+        "temperature_2m": 4.9,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 2.5,
         "weather_code": 3,
-        "wind_speed_10m": 6.1,
-        "wind_direction_10m": 90
+        "wind_speed_10m": 7.0,
+        "wind_direction_10m": 69
       },
       "history_24h": null
     },
@@ -65,16 +27,16 @@
       "city": "Kharkiv",
       "latitude": 49.9935,
       "longitude": 36.2304,
-      "timestamp": "2026-12-23T16:09:49.013999",
+      "timestamp": "2026-12-24T16:00:53.248016",
       "current": {
-        "time": "2026-12-23T18:00",
+        "time": "2026-12-24T18:00",
         "interval": 900,
-        "temperature_2m": 2.2,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": -1.2,
+        "temperature_2m": 1.2,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": -2.2,
         "weather_code": 3,
-        "wind_speed_10m": 9.7,
-        "wind_direction_10m": 138
+        "wind_speed_10m": 9.2,
+        "wind_direction_10m": 111
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Chernivtsi",
       "latitude": 48.2921,
       "longitude": 25.9398,
-      "timestamp": "2026-12-23T16:09:49.015527",
+      "timestamp": "2026-12-24T16:00:53.248941",
       "current": {
-        "time": "2026-12-23T18:00",
+        "time": "2026-12-24T18:00",
         "interval": 900,
-        "temperature_2m": 5.0,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 3.2,
+        "temperature_2m": 2.5,
+        "relative_humidity_2m": 100,
+        "apparent_temperature": -0.4,
         "weather_code": 45,
-        "wind_speed_10m": 3.4,
-        "wind_direction_10m": 72
+        "wind_speed_10m": 8.2,
+        "wind_direction_10m": 119
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Ukraine",
+      "country_code": "UA",
+      "city": "Kyiv",
+      "latitude": 50.4501,
+      "longitude": 30.5234,
+      "timestamp": "2026-12-24T16:00:53.253663",
+      "current": {
+        "time": "2026-12-24T18:00",
+        "interval": 900,
+        "temperature_2m": 3.4,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 1.0,
+        "weather_code": 3,
+        "wind_speed_10m": 5.1,
+        "wind_direction_10m": 129
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Ukraine",
+      "country_code": "UA",
+      "city": "Lviv",
+      "latitude": 49.8397,
+      "longitude": 24.0297,
+      "timestamp": "2026-12-24T16:00:53.254573",
+      "current": {
+        "time": "2026-12-24T18:00",
+        "interval": 900,
+        "temperature_2m": 4.7,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": 0.5,
+        "weather_code": 0,
+        "wind_speed_10m": 14.8,
+        "wind_direction_10m": 196
       },
       "history_24h": null
     }
