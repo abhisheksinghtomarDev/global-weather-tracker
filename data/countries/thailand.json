@@ -1,6 +1,6 @@
 {
   "country": "Thailand",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cities": [
     {
       "country": "Thailand",
@@ -8,16 +8,16 @@
       "city": "Bangkok",
       "latitude": 13.7563,
       "longitude": 100.5018,
-      "timestamp": "2026-12-24T16:00:52.398296",
+      "timestamp": "2026-12-25T16:08:57.912777",
       "current": {
-        "time": "2026-12-24T23:00",
+        "time": "2026-12-25T23:00",
         "interval": 900,
-        "temperature_2m": 27.2,
-        "relative_humidity_2m": 58,
-        "apparent_temperature": 29.4,
-        "weather_code": 3,
-        "wind_speed_10m": 5.4,
-        "wind_direction_10m": 346
+        "temperature_2m": 29.5,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": 32.6,
+        "weather_code": 0,
+        "wind_speed_10m": 7.3,
+        "wind_direction_10m": 38
       },
       "history_24h": null
     },
@@ -27,35 +27,16 @@
       "city": "Chiang Mai",
       "latitude": 18.7883,
       "longitude": 98.9853,
-      "timestamp": "2026-12-24T16:00:52.417197",
+      "timestamp": "2026-12-25T16:08:57.917016",
       "current": {
-        "time": "2026-12-24T23:00",
+        "time": "2026-12-25T23:00",
         "interval": 900,
-        "temperature_2m": 22.1,
-        "relative_humidity_2m": 73,
-        "apparent_temperature": 24.3,
-        "weather_code": 2,
-        "wind_speed_10m": 2.4,
-        "wind_direction_10m": 347
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Thailand",
-      "country_code": "TH",
-      "city": "Phuket",
-      "latitude": 7.8804,
-      "longitude": 98.3923,
-      "timestamp": "2026-12-24T16:00:52.429626",
-      "current": {
-        "time": "2026-12-24T23:00",
-        "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 32.5,
-        "weather_code": 3,
-        "wind_speed_10m": 11.3,
-        "wind_direction_10m": 47
+        "temperature_2m": 21.7,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 24.4,
+        "weather_code": 0,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 337
       },
       "history_24h": null
     },
@@ -65,16 +46,16 @@
       "city": "Pattaya",
       "latitude": 12.9279,
       "longitude": 100.8844,
-      "timestamp": "2026-12-24T16:00:52.439013",
+      "timestamp": "2026-12-25T16:08:57.919910",
       "current": {
-        "time": "2026-12-24T23:00",
+        "time": "2026-12-25T23:00",
         "interval": 900,
-        "temperature_2m": 26.4,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 29.0,
-        "weather_code": 2,
-        "wind_speed_10m": 8.7,
-        "wind_direction_10m": 63
+        "temperature_2m": 27.5,
+        "relative_humidity_2m": 67,
+        "apparent_temperature": 30.1,
+        "weather_code": 0,
+        "wind_speed_10m": 11.3,
+        "wind_direction_10m": 51
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Krabi",
       "latitude": 8.0863,
       "longitude": 98.9083,
-      "timestamp": "2026-12-24T16:00:52.439953",
+      "timestamp": "2026-12-25T16:08:57.922405",
       "current": {
-        "time": "2026-12-24T23:00",
+        "time": "2026-12-25T23:00",
         "interval": 900,
-        "temperature_2m": 25.7,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 29.5,
+        "temperature_2m": 25.3,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": 29.7,
         "weather_code": 3,
-        "wind_speed_10m": 9.8,
-        "wind_direction_10m": 50
+        "wind_speed_10m": 8.3,
+        "wind_direction_10m": 49
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Thailand",
+      "country_code": "TH",
+      "city": "Phuket",
+      "latitude": 7.8804,
+      "longitude": 98.3923,
+      "timestamp": "2026-12-25T16:08:57.923255",
+      "current": {
+        "time": "2026-12-25T23:00",
+        "interval": 900,
+        "temperature_2m": 28.2,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 33.5,
+        "weather_code": 1,
+        "wind_speed_10m": 8.5,
+        "wind_direction_10m": 69
       },
       "history_24h": null
     }

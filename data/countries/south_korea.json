@@ -1,6 +1,6 @@
 {
   "country": "South Korea",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cities": [
     {
       "country": "South Korea",
@@ -8,35 +8,16 @@
       "city": "Seoul",
       "latitude": 37.5665,
       "longitude": 126.978,
-      "timestamp": "2026-12-24T16:00:52.208716",
+      "timestamp": "2026-12-25T16:08:57.885645",
       "current": {
-        "time": "2026-12-25T01:00",
+        "time": "2026-12-26T01:00",
         "interval": 900,
-        "temperature_2m": 0.5,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": -2.7,
-        "weather_code": 2,
-        "wind_speed_10m": 2.7,
-        "wind_direction_10m": 293
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "city": "Busan",
-      "latitude": 35.1796,
-      "longitude": 129.0756,
-      "timestamp": "2026-12-24T16:00:52.209800",
-      "current": {
-        "time": "2026-12-25T01:00",
-        "interval": 900,
-        "temperature_2m": 6.8,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 4.9,
-        "weather_code": 51,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 338
+        "temperature_2m": -12.1,
+        "relative_humidity_2m": 35,
+        "apparent_temperature": -17.7,
+        "weather_code": 0,
+        "wind_speed_10m": 11.0,
+        "wind_direction_10m": 311
       },
       "history_24h": null
     },
@@ -46,35 +27,35 @@
       "city": "Daegu",
       "latitude": 35.8714,
       "longitude": 128.6014,
-      "timestamp": "2026-12-24T16:00:52.210795",
+      "timestamp": "2026-12-25T16:08:57.889621",
       "current": {
-        "time": "2026-12-25T01:00",
+        "time": "2026-12-26T01:00",
         "interval": 900,
-        "temperature_2m": 5.0,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 2.8,
-        "weather_code": 2,
-        "wind_speed_10m": 3.3,
-        "wind_direction_10m": 283
+        "temperature_2m": -6.1,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": -11.8,
+        "weather_code": 0,
+        "wind_speed_10m": 14.2,
+        "wind_direction_10m": 297
       },
       "history_24h": null
     },
     {
       "country": "South Korea",
       "country_code": "KR",
-      "city": "Incheon",
-      "latitude": 37.4563,
-      "longitude": 126.7052,
-      "timestamp": "2026-12-24T16:00:52.211917",
+      "city": "Busan",
+      "latitude": 35.1796,
+      "longitude": 129.0756,
+      "timestamp": "2026-12-25T16:08:57.890718",
       "current": {
-        "time": "2026-12-25T01:00",
+        "time": "2026-12-26T01:00",
         "interval": 900,
-        "temperature_2m": -0.3,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": -4.0,
-        "weather_code": 2,
-        "wind_speed_10m": 7.2,
-        "wind_direction_10m": 357
+        "temperature_2m": -3.8,
+        "relative_humidity_2m": 62,
+        "apparent_temperature": -9.7,
+        "weather_code": 0,
+        "wind_speed_10m": 18.5,
+        "wind_direction_10m": 303
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Daejeon",
       "latitude": 36.3504,
       "longitude": 127.3845,
-      "timestamp": "2026-12-24T16:00:52.220212",
+      "timestamp": "2026-12-25T16:08:57.895470",
       "current": {
-        "time": "2026-12-25T01:00",
+        "time": "2026-12-26T01:00",
         "interval": 900,
-        "temperature_2m": 1.7,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": -1.4,
-        "weather_code": 3,
-        "wind_speed_10m": 3.9,
-        "wind_direction_10m": 326
+        "temperature_2m": -8.0,
+        "relative_humidity_2m": 52,
+        "apparent_temperature": -14.1,
+        "weather_code": 0,
+        "wind_speed_10m": 16.4,
+        "wind_direction_10m": 320
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "city": "Incheon",
+      "latitude": 37.4563,
+      "longitude": 126.7052,
+      "timestamp": "2026-12-25T16:08:57.902999",
+      "current": {
+        "time": "2026-12-26T01:00",
+        "interval": 900,
+        "temperature_2m": -11.4,
+        "relative_humidity_2m": 48,
+        "apparent_temperature": -19.4,
+        "weather_code": 0,
+        "wind_speed_10m": 28.3,
+        "wind_direction_10m": 333
       },
       "history_24h": null
     }

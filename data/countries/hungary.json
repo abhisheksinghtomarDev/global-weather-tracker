@@ -1,61 +1,23 @@
 {
   "country": "Hungary",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cities": [
-    {
-      "country": "Hungary",
-      "country_code": "HU",
-      "city": "Debrecen",
-      "latitude": 47.5316,
-      "longitude": 21.6273,
-      "timestamp": "2026-12-24T16:00:54.224042",
-      "current": {
-        "time": "2026-12-24T17:00",
-        "interval": 900,
-        "temperature_2m": 4.1,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 0.7,
-        "weather_code": 51,
-        "wind_speed_10m": 13.0,
-        "wind_direction_10m": 184
-      },
-      "history_24h": null
-    },
     {
       "country": "Hungary",
       "country_code": "HU",
       "city": "Szeged",
       "latitude": 46.253,
       "longitude": 20.1414,
-      "timestamp": "2026-12-24T16:00:54.225090",
+      "timestamp": "2026-12-25T16:08:58.240407",
       "current": {
-        "time": "2026-12-24T17:00",
+        "time": "2026-12-25T17:00",
         "interval": 900,
-        "temperature_2m": 6.3,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 3.6,
-        "weather_code": 51,
-        "wind_speed_10m": 10.1,
-        "wind_direction_10m": 219
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Hungary",
-      "country_code": "HU",
-      "city": "Pecs",
-      "latitude": 46.0792,
-      "longitude": 18.2,
-      "timestamp": "2026-12-24T16:00:54.225235",
-      "current": {
-        "time": "2026-12-24T17:00",
-        "interval": 900,
-        "temperature_2m": 4.4,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 1.1,
-        "weather_code": 53,
-        "wind_speed_10m": 11.9,
-        "wind_direction_10m": 267
+        "temperature_2m": 5.7,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 1.8,
+        "weather_code": 3,
+        "wind_speed_10m": 15.8,
+        "wind_direction_10m": 17
       },
       "history_24h": null
     },
@@ -65,16 +27,54 @@
       "city": "Budapest",
       "latitude": 47.4979,
       "longitude": 19.0402,
-      "timestamp": "2026-12-24T16:00:54.232986",
+      "timestamp": "2026-12-25T16:08:58.241947",
       "current": {
-        "time": "2026-12-24T17:00",
+        "time": "2026-12-25T17:00",
+        "interval": 900,
+        "temperature_2m": 6.5,
+        "relative_humidity_2m": 87,
+        "apparent_temperature": 4.3,
+        "weather_code": 1,
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 6
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Hungary",
+      "country_code": "HU",
+      "city": "Debrecen",
+      "latitude": 47.5316,
+      "longitude": 21.6273,
+      "timestamp": "2026-12-25T16:08:58.243002",
+      "current": {
+        "time": "2026-12-25T17:00",
+        "interval": 900,
+        "temperature_2m": 4.0,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 1.2,
+        "weather_code": 0,
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": 12
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Hungary",
+      "country_code": "HU",
+      "city": "Pecs",
+      "latitude": 46.0792,
+      "longitude": 18.2,
+      "timestamp": "2026-12-25T16:08:58.248448",
+      "current": {
+        "time": "2026-12-25T17:00",
         "interval": 900,
         "temperature_2m": 5.6,
         "relative_humidity_2m": 88,
-        "apparent_temperature": 3.0,
-        "weather_code": 51,
-        "wind_speed_10m": 7.9,
-        "wind_direction_10m": 214
+        "apparent_temperature": 2.6,
+        "weather_code": 0,
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 1
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Lake Balaton",
       "latitude": 46.7094,
       "longitude": 17.5526,
-      "timestamp": "2026-12-24T16:00:54.235969",
+      "timestamp": "2026-12-25T16:08:58.250020",
       "current": {
-        "time": "2026-12-24T17:00",
+        "time": "2026-12-25T17:00",
         "interval": 900,
-        "temperature_2m": 4.9,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 2.6,
-        "weather_code": 61,
-        "wind_speed_10m": 5.9,
-        "wind_direction_10m": 218
+        "temperature_2m": 6.7,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 3.4,
+        "weather_code": 3,
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 354
       },
       "history_24h": null
     }
