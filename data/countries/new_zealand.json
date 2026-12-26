@@ -1,80 +1,42 @@
 {
   "country": "New Zealand",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "cities": [
-    {
-      "country": "New Zealand",
-      "country_code": "NZ",
-      "city": "Auckland",
-      "latitude": -36.8509,
-      "longitude": 174.7645,
-      "timestamp": "2026-12-25T16:08:58.092158",
-      "current": {
-        "time": "2026-12-26T05:00",
-        "interval": 900,
-        "temperature_2m": 18.0,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 18.7,
-        "weather_code": 2,
-        "wind_speed_10m": 7.5,
-        "wind_direction_10m": 237
-      },
-      "history_24h": null
-    },
     {
       "country": "New Zealand",
       "country_code": "NZ",
       "city": "Wellington",
       "latitude": -41.2865,
       "longitude": 174.7762,
-      "timestamp": "2026-12-25T16:08:58.097750",
+      "timestamp": "2026-12-26T15:26:02.451120",
       "current": {
-        "time": "2026-12-26T05:00",
+        "time": "2026-12-27T04:15",
         "interval": 900,
-        "temperature_2m": 14.6,
+        "temperature_2m": 12.5,
         "relative_humidity_2m": 84,
-        "apparent_temperature": 11.1,
-        "weather_code": 3,
-        "wind_speed_10m": 28.1,
-        "wind_direction_10m": 154
+        "apparent_temperature": 11.7,
+        "weather_code": 45,
+        "wind_speed_10m": 6.0,
+        "wind_direction_10m": 155
       },
       "history_24h": null
     },
     {
       "country": "New Zealand",
       "country_code": "NZ",
-      "city": "Christchurch",
-      "latitude": -43.5321,
-      "longitude": 172.6362,
-      "timestamp": "2026-12-25T16:08:58.099132",
+      "city": "Auckland",
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "timestamp": "2026-12-26T15:26:02.452494",
       "current": {
-        "time": "2026-12-26T05:00",
+        "time": "2026-12-27T04:15",
         "interval": 900,
-        "temperature_2m": 13.8,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 12.6,
-        "weather_code": 3,
-        "wind_speed_10m": 4.7,
-        "wind_direction_10m": 212
-      },
-      "history_24h": null
-    },
-    {
-      "country": "New Zealand",
-      "country_code": "NZ",
-      "city": "Rotorua",
-      "latitude": -38.1378,
-      "longitude": 176.2514,
-      "timestamp": "2026-12-25T16:08:58.101201",
-      "current": {
-        "time": "2026-12-26T05:00",
-        "interval": 900,
-        "temperature_2m": 14.6,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 13.4,
-        "weather_code": 3,
-        "wind_speed_10m": 15.7,
-        "wind_direction_10m": 237
+        "temperature_2m": 19.6,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": 20.2,
+        "weather_code": 51,
+        "wind_speed_10m": 14.4,
+        "wind_direction_10m": 9
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Queenstown",
       "latitude": -45.0312,
       "longitude": 168.6626,
-      "timestamp": "2026-12-25T16:08:58.102724",
+      "timestamp": "2026-12-26T15:26:02.455711",
       "current": {
-        "time": "2026-12-26T05:00",
+        "time": "2026-12-27T04:15",
         "interval": 900,
-        "temperature_2m": 9.9,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 9.1,
-        "weather_code": 45,
-        "wind_speed_10m": 2.8,
-        "wind_direction_10m": 198
+        "temperature_2m": 14.4,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": 15.6,
+        "weather_code": 0,
+        "wind_speed_10m": 0.2,
+        "wind_direction_10m": 90
+      },
+      "history_24h": null
+    },
+    {
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "city": "Christchurch",
+      "latitude": -43.5321,
+      "longitude": 172.6362,
+      "timestamp": "2026-12-26T15:26:02.457378",
+      "current": {
+        "time": "2026-12-27T04:15",
+        "interval": 900,
+        "temperature_2m": 13.3,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 11.8,
+        "weather_code": 0,
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 57
+      },
+      "history_24h": null
+    },
+    {
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "city": "Rotorua",
+      "latitude": -38.1378,
+      "longitude": 176.2514,
+      "timestamp": "2026-12-26T15:26:02.462511",
+      "current": {
+        "time": "2026-12-27T04:15",
+        "interval": 900,
+        "temperature_2m": 15.3,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 15.2,
+        "weather_code": 3,
+        "wind_speed_10m": 7.3,
+        "wind_direction_10m": 171
       },
       "history_24h": null
     }

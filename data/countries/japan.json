@@ -1,6 +1,6 @@
 {
   "country": "Japan",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "cities": [
     {
       "country": "Japan",
@@ -8,72 +8,34 @@
       "city": "Tokyo",
       "latitude": 35.6762,
       "longitude": 139.6503,
-      "timestamp": "2026-12-25T16:08:57.829555",
+      "timestamp": "2026-12-26T15:26:02.039622",
       "current": {
-        "time": "2026-12-26T01:00",
+        "time": "2026-12-27T00:15",
         "interval": 900,
-        "temperature_2m": 2.4,
-        "relative_humidity_2m": 99,
-        "apparent_temperature": 0.4,
-        "weather_code": 3,
-        "wind_speed_10m": 1.8,
-        "wind_direction_10m": 323
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "city": "Sapporo",
-      "latitude": 43.0618,
-      "longitude": 141.3545,
-      "timestamp": "2026-12-25T16:08:57.831582",
-      "current": {
-        "time": "2026-12-26T01:00",
-        "interval": 900,
-        "temperature_2m": -3.8,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -8.5,
-        "weather_code": 75,
-        "wind_speed_10m": 13.3,
-        "wind_direction_10m": 337
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "city": "Nagoya",
-      "latitude": 35.1815,
-      "longitude": 136.9066,
-      "timestamp": "2026-12-25T16:08:57.835274",
-      "current": {
-        "time": "2026-12-26T01:00",
-        "interval": 900,
-        "temperature_2m": 7.9,
-        "relative_humidity_2m": 61,
-        "apparent_temperature": 4.5,
-        "weather_code": 3,
-        "wind_speed_10m": 9.1,
-        "wind_direction_10m": 288
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "city": "Yokohama",
-      "latitude": 35.4437,
-      "longitude": 139.638,
-      "timestamp": "2026-12-25T16:08:57.846708",
-      "current": {
-        "time": "2026-12-26T01:00",
-        "interval": 900,
-        "temperature_2m": 6.1,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 4.5,
+        "temperature_2m": 1.1,
+        "relative_humidity_2m": 47,
+        "apparent_temperature": -2.7,
         "weather_code": 2,
-        "wind_speed_10m": 3.6,
+        "wind_speed_10m": 4.3,
+        "wind_direction_10m": 355
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Osaka",
+      "latitude": 34.6937,
+      "longitude": 135.5023,
+      "timestamp": "2026-12-26T15:26:02.041056",
+      "current": {
+        "time": "2026-12-27T00:15",
+        "interval": 900,
+        "temperature_2m": 2.0,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": -2.4,
+        "weather_code": 0,
+        "wind_speed_10m": 11.2,
         "wind_direction_10m": 264
       },
       "history_24h": null
@@ -84,35 +46,73 @@
       "city": "Kyoto",
       "latitude": 35.0116,
       "longitude": 135.7681,
-      "timestamp": "2026-12-25T16:08:57.854447",
+      "timestamp": "2026-12-26T15:26:02.043566",
       "current": {
-        "time": "2026-12-26T01:00",
+        "time": "2026-12-27T00:15",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 54,
-        "apparent_temperature": 3.1,
-        "weather_code": 2,
-        "wind_speed_10m": 9.4,
-        "wind_direction_10m": 272
+        "temperature_2m": 0.1,
+        "relative_humidity_2m": 63,
+        "apparent_temperature": -3.5,
+        "weather_code": 0,
+        "wind_speed_10m": 5.2,
+        "wind_direction_10m": 214
       },
       "history_24h": null
     },
     {
       "country": "Japan",
       "country_code": "JP",
-      "city": "Osaka",
-      "latitude": 34.6937,
-      "longitude": 135.5023,
-      "timestamp": "2026-12-25T16:08:57.866117",
+      "city": "Yokohama",
+      "latitude": 35.4437,
+      "longitude": 139.638,
+      "timestamp": "2026-12-26T15:26:02.046342",
       "current": {
-        "time": "2026-12-26T01:00",
+        "time": "2026-12-27T00:15",
         "interval": 900,
-        "temperature_2m": 7.2,
-        "relative_humidity_2m": 51,
-        "apparent_temperature": 2.8,
+        "temperature_2m": 2.1,
+        "relative_humidity_2m": 44,
+        "apparent_temperature": -2.3,
         "weather_code": 1,
-        "wind_speed_10m": 13.3,
-        "wind_direction_10m": 273
+        "wind_speed_10m": 8.6,
+        "wind_direction_10m": 358
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Sapporo",
+      "latitude": 43.0618,
+      "longitude": 141.3545,
+      "timestamp": "2026-12-26T15:26:02.047568",
+      "current": {
+        "time": "2026-12-27T00:15",
+        "interval": 900,
+        "temperature_2m": -15.4,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": -19.8,
+        "weather_code": 0,
+        "wind_speed_10m": 4.5,
+        "wind_direction_10m": 166
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Nagoya",
+      "latitude": 35.1815,
+      "longitude": 136.9066,
+      "timestamp": "2026-12-26T15:26:02.050187",
+      "current": {
+        "time": "2026-12-27T00:15",
+        "interval": 900,
+        "temperature_2m": 0.2,
+        "relative_humidity_2m": 64,
+        "apparent_temperature": -3.0,
+        "weather_code": 1,
+        "wind_speed_10m": 2.2,
+        "wind_direction_10m": 90
       },
       "history_24h": null
     }
