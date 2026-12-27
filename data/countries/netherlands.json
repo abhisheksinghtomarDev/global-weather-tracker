@@ -1,42 +1,42 @@
 {
   "country": "Netherlands",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "cities": [
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "city": "Amsterdam",
-      "latitude": 52.3676,
-      "longitude": 4.9041,
-      "timestamp": "2026-12-26T15:26:02.308977",
-      "current": {
-        "time": "2026-12-26T16:15",
-        "interval": 900,
-        "temperature_2m": 10.5,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 5.8,
-        "weather_code": 3,
-        "wind_speed_10m": 27.7,
-        "wind_direction_10m": 211
-      },
-      "history_24h": null
-    },
     {
       "country": "Netherlands",
       "country_code": "NL",
       "city": "Rotterdam",
       "latitude": 51.9244,
       "longitude": 4.4777,
-      "timestamp": "2026-12-26T15:26:02.311180",
+      "timestamp": "2026-12-27T15:48:20.159029",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 10.4,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 6.0,
+        "temperature_2m": 8.6,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 4.6,
+        "weather_code": 1,
+        "wind_speed_10m": 17.6,
+        "wind_direction_10m": 230
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "latitude": 52.3676,
+      "longitude": 4.9041,
+      "timestamp": "2026-12-27T15:48:20.159971",
+      "current": {
+        "time": "2026-12-27T16:45",
+        "interval": 900,
+        "temperature_2m": 8.5,
+        "relative_humidity_2m": 74,
+        "apparent_temperature": 4.4,
         "weather_code": 3,
-        "wind_speed_10m": 25.9,
-        "wind_direction_10m": 209
+        "wind_speed_10m": 18.7,
+        "wind_direction_10m": 243
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "The Hague",
       "latitude": 52.0705,
       "longitude": 4.3007,
-      "timestamp": "2026-12-26T15:26:02.312484",
+      "timestamp": "2026-12-27T15:48:20.161029",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 10.3,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 5.7,
-        "weather_code": 3,
-        "wind_speed_10m": 27.0,
-        "wind_direction_10m": 207
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "city": "Utrecht",
-      "latitude": 52.0907,
-      "longitude": 5.1214,
-      "timestamp": "2026-12-26T15:26:02.313835",
-      "current": {
-        "time": "2026-12-26T16:15",
-        "interval": 900,
-        "temperature_2m": 10.2,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 6.1,
-        "weather_code": 3,
-        "wind_speed_10m": 24.5,
-        "wind_direction_10m": 209
+        "temperature_2m": 8.4,
+        "relative_humidity_2m": 74,
+        "apparent_temperature": 4.4,
+        "weather_code": 0,
+        "wind_speed_10m": 18.0,
+        "wind_direction_10m": 243
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Eindhoven",
       "latitude": 51.4416,
       "longitude": 5.4697,
-      "timestamp": "2026-12-26T15:26:02.323509",
+      "timestamp": "2026-12-27T15:48:20.161936",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 10.3,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 6.6,
+        "temperature_2m": 7.3,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 4.1,
         "weather_code": 3,
-        "wind_speed_10m": 20.5,
-        "wind_direction_10m": 215
+        "wind_speed_10m": 11.9,
+        "wind_direction_10m": 231
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Utrecht",
+      "latitude": 52.0907,
+      "longitude": 5.1214,
+      "timestamp": "2026-12-27T15:48:20.164571",
+      "current": {
+        "time": "2026-12-27T16:45",
+        "interval": 900,
+        "temperature_2m": 7.9,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 4.2,
+        "weather_code": 3,
+        "wind_speed_10m": 16.2,
+        "wind_direction_10m": 224
       },
       "history_24h": null
     }

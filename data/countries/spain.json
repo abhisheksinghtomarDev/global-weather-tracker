@@ -1,61 +1,23 @@
 {
   "country": "Spain",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "cities": [
-    {
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Madrid",
-      "latitude": 40.4168,
-      "longitude": -3.7038,
-      "timestamp": "2026-12-26T15:26:02.154640",
-      "current": {
-        "time": "2026-12-26T16:15",
-        "interval": 900,
-        "temperature_2m": 14.5,
-        "relative_humidity_2m": 46,
-        "apparent_temperature": 12.6,
-        "weather_code": 0,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 162
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Spain",
-      "country_code": "ES",
-      "city": "Barcelona",
-      "latitude": 41.3851,
-      "longitude": 2.1734,
-      "timestamp": "2026-12-26T15:26:02.156389",
-      "current": {
-        "time": "2026-12-26T16:15",
-        "interval": 900,
-        "temperature_2m": 15.3,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 14.7,
-        "weather_code": 0,
-        "wind_speed_10m": 5.6,
-        "wind_direction_10m": 117
-      },
-      "history_24h": null
-    },
     {
       "country": "Spain",
       "country_code": "ES",
       "city": "Valencia",
       "latitude": 39.4699,
       "longitude": -0.3763,
-      "timestamp": "2026-12-26T15:26:02.158834",
+      "timestamp": "2026-12-27T15:48:20.102536",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 22.0,
-        "relative_humidity_2m": 39,
-        "apparent_temperature": 20.9,
-        "weather_code": 0,
-        "wind_speed_10m": 3.1,
-        "wind_direction_10m": 111
+        "temperature_2m": 19.7,
+        "relative_humidity_2m": 30,
+        "apparent_temperature": 17.7,
+        "weather_code": 3,
+        "wind_speed_10m": 0.7,
+        "wind_direction_10m": 360
       },
       "history_24h": null
     },
@@ -65,16 +27,35 @@
       "city": "Seville",
       "latitude": 37.3891,
       "longitude": -5.9845,
-      "timestamp": "2026-12-26T15:26:02.163694",
+      "timestamp": "2026-12-27T15:48:20.103487",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 19.3,
-        "relative_humidity_2m": 38,
-        "apparent_temperature": 17.5,
-        "weather_code": 0,
-        "wind_speed_10m": 3.3,
-        "wind_direction_10m": 41
+        "temperature_2m": 18.2,
+        "relative_humidity_2m": 37,
+        "apparent_temperature": 16.3,
+        "weather_code": 1,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 342
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "timestamp": "2026-12-27T15:48:20.104880",
+      "current": {
+        "time": "2026-12-27T16:45",
+        "interval": 900,
+        "temperature_2m": 13.1,
+        "relative_humidity_2m": 42,
+        "apparent_temperature": 10.6,
+        "weather_code": 3,
+        "wind_speed_10m": 2.7,
+        "wind_direction_10m": 23
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Bilbao",
       "latitude": 43.263,
       "longitude": -2.935,
-      "timestamp": "2026-12-26T15:26:02.168471",
+      "timestamp": "2026-12-27T15:48:20.106016",
       "current": {
-        "time": "2026-12-26T16:15",
+        "time": "2026-12-27T16:45",
         "interval": 900,
-        "temperature_2m": 17.6,
-        "relative_humidity_2m": 38,
-        "apparent_temperature": 14.9,
-        "weather_code": 0,
-        "wind_speed_10m": 3.9,
-        "wind_direction_10m": 338
+        "temperature_2m": 13.1,
+        "relative_humidity_2m": 74,
+        "apparent_temperature": 11.4,
+        "weather_code": 51,
+        "wind_speed_10m": 9.4,
+        "wind_direction_10m": 317
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Barcelona",
+      "latitude": 41.3851,
+      "longitude": 2.1734,
+      "timestamp": "2026-12-27T15:48:20.106753",
+      "current": {
+        "time": "2026-12-27T16:45",
+        "interval": 900,
+        "temperature_2m": 14.0,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 12.8,
+        "weather_code": 3,
+        "wind_speed_10m": 6.1,
+        "wind_direction_10m": 90
       },
       "history_24h": null
     }
