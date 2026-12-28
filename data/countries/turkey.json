@@ -1,6 +1,6 @@
 {
   "country": "Turkey",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cities": [
     {
       "country": "Turkey",
@@ -8,35 +8,16 @@
       "city": "Istanbul",
       "latitude": 41.0082,
       "longitude": 28.9784,
-      "timestamp": "2026-12-27T15:48:20.125148",
+      "timestamp": "2026-12-28T19:37:57.481828",
       "current": {
-        "time": "2026-12-27T18:45",
+        "time": "2026-12-28T22:30",
         "interval": 900,
-        "temperature_2m": 6.8,
+        "temperature_2m": 5.4,
         "relative_humidity_2m": 87,
-        "apparent_temperature": 3.0,
-        "weather_code": 61,
-        "wind_speed_10m": 17.4,
-        "wind_direction_10m": 22
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "city": "Ankara",
-      "latitude": 39.9334,
-      "longitude": 32.8597,
-      "timestamp": "2026-12-27T15:48:20.127199",
-      "current": {
-        "time": "2026-12-27T18:45",
-        "interval": 900,
-        "temperature_2m": 7.5,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 5.1,
-        "weather_code": 61,
-        "wind_speed_10m": 7.4,
-        "wind_direction_10m": 51
+        "apparent_temperature": 3.6,
+        "weather_code": 3,
+        "wind_speed_10m": 1.6,
+        "wind_direction_10m": 333
       },
       "history_24h": null
     },
@@ -46,16 +27,16 @@
       "city": "Izmir",
       "latitude": 38.4237,
       "longitude": 27.1428,
-      "timestamp": "2026-12-27T15:48:20.127993",
+      "timestamp": "2026-12-28T19:37:57.485317",
       "current": {
-        "time": "2026-12-27T18:45",
+        "time": "2026-12-28T22:30",
         "interval": 900,
-        "temperature_2m": 9.7,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 8.3,
-        "weather_code": 61,
-        "wind_speed_10m": 3.6,
-        "wind_direction_10m": 360
+        "temperature_2m": 5.4,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 3.2,
+        "weather_code": 3,
+        "wind_speed_10m": 5.8,
+        "wind_direction_10m": 90
       },
       "history_24h": null
     },
@@ -65,16 +46,16 @@
       "city": "Antalya",
       "latitude": 36.8969,
       "longitude": 30.7133,
-      "timestamp": "2026-12-27T15:48:20.129571",
+      "timestamp": "2026-12-28T19:37:57.488407",
       "current": {
-        "time": "2026-12-27T18:45",
+        "time": "2026-12-28T22:30",
         "interval": 900,
-        "temperature_2m": 12.7,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 10.6,
-        "weather_code": 63,
-        "wind_speed_10m": 15.7,
-        "wind_direction_10m": 110
+        "temperature_2m": 10.9,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 9.0,
+        "weather_code": 1,
+        "wind_speed_10m": 5.9,
+        "wind_direction_10m": 346
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Cappadocia",
       "latitude": 38.6431,
       "longitude": 34.8289,
-      "timestamp": "2026-12-27T15:48:20.132303",
+      "timestamp": "2026-12-28T19:37:57.493086",
       "current": {
-        "time": "2026-12-27T18:45",
+        "time": "2026-12-28T22:30",
         "interval": 900,
-        "temperature_2m": 8.0,
-        "relative_humidity_2m": 55,
-        "apparent_temperature": 1.8,
+        "temperature_2m": 4.3,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 2.5,
         "weather_code": 3,
-        "wind_speed_10m": 27.8,
-        "wind_direction_10m": 137
+        "wind_speed_10m": 1.8,
+        "wind_direction_10m": 90
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "city": "Ankara",
+      "latitude": 39.9334,
+      "longitude": 32.8597,
+      "timestamp": "2026-12-28T19:37:57.495027",
+      "current": {
+        "time": "2026-12-28T22:30",
+        "interval": 900,
+        "temperature_2m": 5.0,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": 3.3,
+        "weather_code": 80,
+        "wind_speed_10m": 2.5,
+        "wind_direction_10m": 225
       },
       "history_24h": null
     }

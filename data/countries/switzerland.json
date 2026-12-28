@@ -1,41 +1,22 @@
 {
   "country": "Switzerland",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cities": [
-    {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "city": "Bern",
-      "latitude": 46.948,
-      "longitude": 7.4474,
-      "timestamp": "2026-12-27T15:48:21.190113",
-      "current": {
-        "time": "2026-12-27T16:45",
-        "interval": 900,
-        "temperature_2m": 5.4,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 3.1,
-        "weather_code": 61,
-        "wind_speed_10m": 4.0,
-        "wind_direction_10m": 270
-      },
-      "history_24h": null
-    },
     {
       "country": "Switzerland",
       "country_code": "CH",
       "city": "Zurich",
       "latitude": 47.3769,
       "longitude": 8.5417,
-      "timestamp": "2026-12-27T15:48:21.191173",
+      "timestamp": "2026-12-28T19:37:58.609900",
       "current": {
-        "time": "2026-12-27T16:45",
+        "time": "2026-12-28T20:30",
         "interval": 900,
-        "temperature_2m": 6.7,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": 4.7,
-        "weather_code": 61,
-        "wind_speed_10m": 2.2,
+        "temperature_2m": 8.7,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": 6.6,
+        "weather_code": 2,
+        "wind_speed_10m": 6.5,
         "wind_direction_10m": 270
       },
       "history_24h": null
@@ -46,16 +27,16 @@
       "city": "Geneva",
       "latitude": 46.2044,
       "longitude": 6.1432,
-      "timestamp": "2026-12-27T15:48:21.191857",
+      "timestamp": "2026-12-28T19:37:58.611256",
       "current": {
-        "time": "2026-12-27T16:45",
+        "time": "2026-12-28T20:30",
         "interval": 900,
-        "temperature_2m": 8.4,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 6.8,
-        "weather_code": 3,
-        "wind_speed_10m": 2.5,
-        "wind_direction_10m": 262
+        "temperature_2m": 6.9,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 5.4,
+        "weather_code": 1,
+        "wind_speed_10m": 1.3,
+        "wind_direction_10m": 146
       },
       "history_24h": null
     },
@@ -65,16 +46,16 @@
       "city": "Interlaken",
       "latitude": 46.6863,
       "longitude": 7.8632,
-      "timestamp": "2026-12-27T15:48:21.192256",
+      "timestamp": "2026-12-28T19:37:58.618011",
       "current": {
-        "time": "2026-12-27T16:45",
+        "time": "2026-12-28T20:30",
         "interval": 900,
         "temperature_2m": 4.7,
-        "relative_humidity_2m": 87,
-        "apparent_temperature": 2.8,
-        "weather_code": 61,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 2.7,
+        "weather_code": 2,
         "wind_speed_10m": 1.3,
-        "wind_direction_10m": 214
+        "wind_direction_10m": 326
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Lucerne",
       "latitude": 47.0502,
       "longitude": 8.3093,
-      "timestamp": "2026-12-27T15:48:21.192852",
+      "timestamp": "2026-12-28T19:37:58.619423",
       "current": {
-        "time": "2026-12-27T16:45",
+        "time": "2026-12-28T20:30",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 4.8,
+        "temperature_2m": 8.5,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": 6.0,
         "weather_code": 3,
-        "wind_speed_10m": 3.7,
-        "wind_direction_10m": 259
+        "wind_speed_10m": 8.0,
+        "wind_direction_10m": 275
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Bern",
+      "latitude": 46.948,
+      "longitude": 7.4474,
+      "timestamp": "2026-12-28T19:37:58.619614",
+      "current": {
+        "time": "2026-12-28T20:30",
+        "interval": 900,
+        "temperature_2m": 7.4,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 4.7,
+        "weather_code": 2,
+        "wind_speed_10m": 9.3,
+        "wind_direction_10m": 257
       },
       "history_24h": null
     }

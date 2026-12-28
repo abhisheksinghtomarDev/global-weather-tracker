@@ -1,6 +1,6 @@
 {
   "country": "Greece",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cities": [
     {
       "country": "Greece",
@@ -8,16 +8,16 @@
       "city": "Athens",
       "latitude": 37.9838,
       "longitude": 23.7275,
-      "timestamp": "2026-12-27T15:48:21.196794",
+      "timestamp": "2026-12-28T19:37:57.695171",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 9.5,
-        "relative_humidity_2m": 64,
-        "apparent_temperature": 7.4,
-        "weather_code": 1,
-        "wind_speed_10m": 3.8,
-        "wind_direction_10m": 17
+        "temperature_2m": 9.2,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 7.5,
+        "weather_code": 3,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 39
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Santorini",
       "latitude": 36.3932,
       "longitude": 25.4615,
-      "timestamp": "2026-12-27T15:48:21.250376",
+      "timestamp": "2026-12-28T19:37:57.696712",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 11.7,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 5.9,
-        "weather_code": 2,
-        "wind_speed_10m": 35.6,
-        "wind_direction_10m": 344
+        "temperature_2m": 11.9,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 9.5,
+        "weather_code": 3,
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 296
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Thessaloniki",
       "latitude": 40.6401,
       "longitude": 22.9444,
-      "timestamp": "2026-12-27T15:48:21.252133",
+      "timestamp": "2026-12-28T19:37:57.698343",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 8.7,
-        "relative_humidity_2m": 61,
-        "apparent_temperature": 5.8,
-        "weather_code": 0,
-        "wind_speed_10m": 6.9,
-        "wind_direction_10m": 354
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "city": "Crete",
-      "latitude": 35.2401,
-      "longitude": 24.8317,
-      "timestamp": "2026-12-27T15:48:21.253302",
-      "current": {
-        "time": "2026-12-27T17:45",
-        "interval": 900,
-        "temperature_2m": 3.4,
-        "relative_humidity_2m": 100,
-        "apparent_temperature": -2.7,
-        "weather_code": 55,
-        "wind_speed_10m": 31.1,
-        "wind_direction_10m": 350
+        "temperature_2m": 7.1,
+        "relative_humidity_2m": 63,
+        "apparent_temperature": 4.2,
+        "weather_code": 2,
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 356
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Mykonos",
       "latitude": 37.4467,
       "longitude": 25.3289,
-      "timestamp": "2026-12-27T15:48:21.254477",
+      "timestamp": "2026-12-28T19:37:57.726056",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 11.7,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 5.3,
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 9.9,
+        "weather_code": 2,
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": 295
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "city": "Crete",
+      "latitude": 35.2401,
+      "longitude": 24.8317,
+      "timestamp": "2026-12-28T19:37:57.727781",
+      "current": {
+        "time": "2026-12-28T21:30",
+        "interval": 900,
+        "temperature_2m": 3.7,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 0.6,
         "weather_code": 3,
-        "wind_speed_10m": 38.9,
-        "wind_direction_10m": 359
+        "wind_speed_10m": 8.7,
+        "wind_direction_10m": 287
       },
       "history_24h": null
     }

@@ -1,6 +1,6 @@
 {
   "country": "Finland",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cities": [
     {
       "country": "Finland",
@@ -8,16 +8,16 @@
       "city": "Helsinki",
       "latitude": 60.1699,
       "longitude": 24.9384,
-      "timestamp": "2026-12-27T15:48:20.564368",
+      "timestamp": "2026-12-28T19:37:58.209285",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 3.6,
+        "temperature_2m": 4.4,
         "relative_humidity_2m": 87,
-        "apparent_temperature": -5.0,
-        "weather_code": 51,
-        "wind_speed_10m": 46.4,
-        "wind_direction_10m": 187
+        "apparent_temperature": -2.2,
+        "weather_code": 3,
+        "wind_speed_10m": 33.1,
+        "wind_direction_10m": 185
       },
       "history_24h": null
     },
@@ -27,16 +27,16 @@
       "city": "Tampere",
       "latitude": 61.4978,
       "longitude": 23.7608,
-      "timestamp": "2026-12-27T15:48:20.569234",
+      "timestamp": "2026-12-28T19:37:58.245739",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 3.6,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -3.1,
+        "temperature_2m": 2.9,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": -2.1,
         "weather_code": 51,
-        "wind_speed_10m": 33.5,
-        "wind_direction_10m": 175
+        "wind_speed_10m": 22.0,
+        "wind_direction_10m": 170
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Turku",
       "latitude": 60.4518,
       "longitude": 22.2666,
-      "timestamp": "2026-12-27T15:48:20.571249",
+      "timestamp": "2026-12-28T19:37:58.247065",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 5.1,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": -2.0,
-        "weather_code": 55,
-        "wind_speed_10m": 39.6,
-        "wind_direction_10m": 179
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Rovaniemi",
-      "latitude": 66.5039,
-      "longitude": 25.7294,
-      "timestamp": "2026-12-27T15:48:20.572186",
-      "current": {
-        "time": "2026-12-27T17:45",
-        "interval": 900,
-        "temperature_2m": 3.9,
-        "relative_humidity_2m": 92,
+        "temperature_2m": 4.0,
+        "relative_humidity_2m": 93,
         "apparent_temperature": -1.5,
-        "weather_code": 55,
-        "wind_speed_10m": 25.2,
-        "wind_direction_10m": 189
+        "weather_code": 53,
+        "wind_speed_10m": 27.0,
+        "wind_direction_10m": 176
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Oulu",
       "latitude": 65.0121,
       "longitude": 25.4651,
-      "timestamp": "2026-12-27T15:48:20.688893",
+      "timestamp": "2026-12-28T19:37:58.296008",
       "current": {
-        "time": "2026-12-27T17:45",
+        "time": "2026-12-28T21:30",
         "interval": 900,
-        "temperature_2m": 4.2,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": -1.7,
-        "weather_code": 53,
-        "wind_speed_10m": 29.5,
-        "wind_direction_10m": 168
+        "temperature_2m": 1.6,
+        "relative_humidity_2m": 96,
+        "apparent_temperature": -3.2,
+        "weather_code": 51,
+        "wind_speed_10m": 19.4,
+        "wind_direction_10m": 155
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Rovaniemi",
+      "latitude": 66.5039,
+      "longitude": 25.7294,
+      "timestamp": "2026-12-28T19:37:58.308680",
+      "current": {
+        "time": "2026-12-28T21:30",
+        "interval": 900,
+        "temperature_2m": 1.0,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": -4.1,
+        "weather_code": 51,
+        "wind_speed_10m": 20.2,
+        "wind_direction_10m": 194
       },
       "history_24h": null
     }

@@ -1,61 +1,42 @@
 {
   "country": "Philippines",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "cities": [
-    {
-      "country": "Philippines",
-      "country_code": "PH",
-      "city": "Cebu",
-      "latitude": 10.3157,
-      "longitude": 123.8854,
-      "timestamp": "2026-12-27T15:48:20.145674",
-      "current": {
-        "time": "2026-12-27T23:45",
-        "interval": 900,
-        "temperature_2m": 26.1,
-        "relative_humidity_2m": 87,
-        "apparent_temperature": 30.2,
-        "weather_code": 0,
-        "wind_speed_10m": 13.0,
-        "wind_direction_10m": 56
-      },
-      "history_24h": null
-    },
     {
       "country": "Philippines",
       "country_code": "PH",
       "city": "Manila",
       "latitude": 14.5995,
       "longitude": 120.9842,
-      "timestamp": "2026-12-27T15:48:20.146393",
+      "timestamp": "2026-12-28T19:37:57.522827",
       "current": {
-        "time": "2026-12-27T23:45",
+        "time": "2026-12-29T03:30",
         "interval": 900,
-        "temperature_2m": 25.5,
-        "relative_humidity_2m": 81,
-        "apparent_temperature": 29.4,
-        "weather_code": 2,
-        "wind_speed_10m": 7.8,
-        "wind_direction_10m": 352
+        "temperature_2m": 25.4,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 31.0,
+        "weather_code": 0,
+        "wind_speed_10m": 2.1,
+        "wind_direction_10m": 59
       },
       "history_24h": null
     },
     {
       "country": "Philippines",
       "country_code": "PH",
-      "city": "Boracay",
-      "latitude": 11.9674,
-      "longitude": 121.924,
-      "timestamp": "2026-12-27T15:48:20.147541",
+      "city": "Cebu",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "timestamp": "2026-12-28T19:37:57.524770",
       "current": {
-        "time": "2026-12-27T23:45",
+        "time": "2026-12-29T03:30",
         "interval": 900,
         "temperature_2m": 25.3,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 28.9,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 29.2,
         "weather_code": 51,
         "wind_speed_10m": 14.3,
-        "wind_direction_10m": 73
+        "wind_direction_10m": 45
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Davao",
       "latitude": 7.0731,
       "longitude": 125.6128,
-      "timestamp": "2026-12-27T15:48:20.148408",
+      "timestamp": "2026-12-28T19:37:57.527971",
       "current": {
-        "time": "2026-12-27T23:45",
+        "time": "2026-12-29T03:30",
         "interval": 900,
-        "temperature_2m": 25.0,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 28.9,
-        "weather_code": 51,
-        "wind_speed_10m": 11.2,
-        "wind_direction_10m": 355
+        "temperature_2m": 24.1,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 27.8,
+        "weather_code": 1,
+        "wind_speed_10m": 12.1,
+        "wind_direction_10m": 345
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Philippines",
+      "country_code": "PH",
+      "city": "Boracay",
+      "latitude": 11.9674,
+      "longitude": 121.924,
+      "timestamp": "2026-12-28T19:37:57.529889",
+      "current": {
+        "time": "2026-12-29T03:30",
+        "interval": 900,
+        "temperature_2m": 26.0,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 28.7,
+        "weather_code": 2,
+        "wind_speed_10m": 20.7,
+        "wind_direction_10m": 87
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Palawan",
       "latitude": 9.8348,
       "longitude": 118.7383,
-      "timestamp": "2026-12-27T15:48:20.149324",
+      "timestamp": "2026-12-28T19:37:57.531850",
       "current": {
-        "time": "2026-12-27T23:45",
+        "time": "2026-12-29T03:30",
         "interval": 900,
-        "temperature_2m": 23.9,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 29.3,
+        "temperature_2m": 24.0,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 28.9,
         "weather_code": 0,
-        "wind_speed_10m": 1.9,
-        "wind_direction_10m": 292
+        "wind_speed_10m": 1.7,
+        "wind_direction_10m": 257
       },
       "history_24h": null
     }
