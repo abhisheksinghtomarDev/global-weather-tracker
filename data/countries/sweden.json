@@ -1,80 +1,23 @@
 {
   "country": "Sweden",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "cities": [
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "latitude": 59.3293,
-      "longitude": 18.0686,
-      "timestamp": "2026-12-28T19:37:57.560840",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 4.6,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 1.2,
-        "weather_code": 3,
-        "wind_speed_10m": 13.7,
-        "wind_direction_10m": 249
-      },
-      "history_24h": null
-    },
     {
       "country": "Sweden",
       "country_code": "SE",
       "city": "Gothenburg",
       "latitude": 57.7089,
       "longitude": 11.9746,
-      "timestamp": "2026-12-28T19:37:57.562785",
+      "timestamp": "2026-12-29T16:53:38.397761",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 6.6,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": -0.1,
-        "weather_code": 2,
-        "wind_speed_10m": 34.9,
-        "wind_direction_10m": 277
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "latitude": 59.8588,
-      "longitude": 17.6389,
-      "timestamp": "2026-12-28T19:37:57.634276",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 4.0,
-        "relative_humidity_2m": 99,
-        "apparent_temperature": 1.0,
-        "weather_code": 3,
-        "wind_speed_10m": 10.8,
-        "wind_direction_10m": 227
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "city": "Malmo",
-      "latitude": 55.6045,
-      "longitude": 13.0038,
-      "timestamp": "2026-12-28T19:37:57.635838",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 6.7,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 0.5,
-        "weather_code": 3,
-        "wind_speed_10m": 33.1,
-        "wind_direction_10m": 273
+        "temperature_2m": 6.4,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 1.2,
+        "weather_code": 1,
+        "wind_speed_10m": 23.4,
+        "wind_direction_10m": 265
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Kiruna",
       "latitude": 67.8557,
       "longitude": 20.2253,
-      "timestamp": "2026-12-28T19:37:57.693574",
+      "timestamp": "2026-12-29T16:53:38.399275",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": -5.5,
+        "temperature_2m": -2.4,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": -5.9,
+        "weather_code": 3,
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 292
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "latitude": 59.8588,
+      "longitude": 17.6389,
+      "timestamp": "2026-12-29T16:53:38.401043",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 0.0,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": -4.1,
+        "weather_code": 0,
+        "wind_speed_10m": 12.2,
+        "wind_direction_10m": 249
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "city": "Malmo",
+      "latitude": 55.6045,
+      "longitude": 13.0038,
+      "timestamp": "2026-12-29T16:53:38.402044",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 6.7,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 2.2,
+        "weather_code": 3,
+        "wind_speed_10m": 22.7,
+        "wind_direction_10m": 245
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "city": "Stockholm",
+      "latitude": 59.3293,
+      "longitude": 18.0686,
+      "timestamp": "2026-12-29T16:53:38.410492",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 2.6,
         "relative_humidity_2m": 88,
-        "apparent_temperature": -12.1,
-        "weather_code": 1,
-        "wind_speed_10m": 24.5,
-        "wind_direction_10m": 206
+        "apparent_temperature": -1.4,
+        "weather_code": 0,
+        "wind_speed_10m": 14.0,
+        "wind_direction_10m": 255
       },
       "history_24h": null
     }

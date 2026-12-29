@@ -1,6 +1,6 @@
 {
   "country": "United States",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "cities": [
     {
       "country": "United States",
@@ -8,35 +8,16 @@
       "city": "New York",
       "latitude": 40.7128,
       "longitude": -74.006,
-      "timestamp": "2026-12-28T19:37:57.282696",
+      "timestamp": "2026-12-29T16:53:38.189685",
       "current": {
-        "time": "2026-12-28T14:30",
+        "time": "2026-12-29T11:45",
         "interval": 900,
-        "temperature_2m": 6.6,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 0.1,
-        "weather_code": 61,
-        "wind_speed_10m": 36.5,
-        "wind_direction_10m": 29
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "city": "Los Angeles",
-      "latitude": 34.0522,
-      "longitude": -118.2437,
-      "timestamp": "2026-12-28T19:37:57.284441",
-      "current": {
-        "time": "2026-12-28T11:30",
-        "interval": 900,
-        "temperature_2m": 20.2,
-        "relative_humidity_2m": 22,
-        "apparent_temperature": 17.0,
-        "weather_code": 3,
-        "wind_speed_10m": 7.0,
-        "wind_direction_10m": 112
+        "temperature_2m": 5.3,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 0.7,
+        "weather_code": 1,
+        "wind_speed_10m": 19.5,
+        "wind_direction_10m": 304
       },
       "history_24h": null
     },
@@ -46,35 +27,16 @@
       "city": "Phoenix",
       "latitude": 33.4484,
       "longitude": -112.074,
-      "timestamp": "2026-12-28T19:37:57.286365",
+      "timestamp": "2026-12-29T16:53:38.194310",
       "current": {
-        "time": "2026-12-28T12:30",
+        "time": "2026-12-29T09:45",
         "interval": 900,
-        "temperature_2m": 20.9,
-        "relative_humidity_2m": 11,
-        "apparent_temperature": 15.8,
-        "weather_code": 3,
-        "wind_speed_10m": 13.9,
-        "wind_direction_10m": 106
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "city": "Chicago",
-      "latitude": 41.8781,
-      "longitude": -87.6298,
-      "timestamp": "2026-12-28T19:37:57.288486",
-      "current": {
-        "time": "2026-12-28T13:30",
-        "interval": 900,
-        "temperature_2m": 3.0,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": -0.8,
-        "weather_code": 2,
-        "wind_speed_10m": 11.4,
-        "wind_direction_10m": 83
+        "temperature_2m": 13.8,
+        "relative_humidity_2m": 30,
+        "apparent_temperature": 10.6,
+        "weather_code": 0,
+        "wind_speed_10m": 3.8,
+        "wind_direction_10m": 278
       },
       "history_24h": null
     },
@@ -84,54 +46,35 @@
       "city": "Seattle",
       "latitude": 47.6062,
       "longitude": -122.3321,
-      "timestamp": "2026-12-28T19:37:57.300679",
+      "timestamp": "2026-12-29T16:53:38.202543",
       "current": {
-        "time": "2026-12-28T11:30",
+        "time": "2026-12-29T08:45",
         "interval": 900,
-        "temperature_2m": 9.6,
-        "relative_humidity_2m": 63,
-        "apparent_temperature": 6.3,
+        "temperature_2m": 6.4,
+        "relative_humidity_2m": 76,
+        "apparent_temperature": 3.4,
         "weather_code": 3,
-        "wind_speed_10m": 11.4,
-        "wind_direction_10m": 154
+        "wind_speed_10m": 8.9,
+        "wind_direction_10m": 124
       },
       "history_24h": null
     },
     {
       "country": "United States",
       "country_code": "US",
-      "city": "Houston",
-      "latitude": 29.7604,
-      "longitude": -95.3698,
-      "timestamp": "2026-12-28T19:37:57.302681",
+      "city": "Los Angeles",
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "timestamp": "2026-12-29T16:53:38.206593",
       "current": {
-        "time": "2026-12-28T13:30",
+        "time": "2026-12-29T08:45",
         "interval": 900,
-        "temperature_2m": 15.3,
-        "relative_humidity_2m": 48,
+        "temperature_2m": 13.2,
+        "relative_humidity_2m": 91,
         "apparent_temperature": 13.5,
-        "weather_code": 0,
-        "wind_speed_10m": 6.3,
-        "wind_direction_10m": 348
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "city": "Miami",
-      "latitude": 25.7617,
-      "longitude": -80.1918,
-      "timestamp": "2026-12-28T19:37:57.308651",
-      "current": {
-        "time": "2026-12-28T14:30",
-        "interval": 900,
-        "temperature_2m": 20.1,
-        "relative_humidity_2m": 46,
-        "apparent_temperature": 18.3,
-        "weather_code": 0,
-        "wind_speed_10m": 9.0,
-        "wind_direction_10m": 8
+        "weather_code": 3,
+        "wind_speed_10m": 1.1,
+        "wind_direction_10m": 347
       },
       "history_24h": null
     },
@@ -141,16 +84,54 @@
       "city": "San Francisco",
       "latitude": 37.7749,
       "longitude": -122.4194,
-      "timestamp": "2026-12-28T19:37:57.309765",
+      "timestamp": "2026-12-29T16:53:38.207842",
       "current": {
-        "time": "2026-12-28T11:30",
+        "time": "2026-12-29T08:45",
         "interval": 900,
-        "temperature_2m": 12.9,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 9.9,
-        "weather_code": 61,
-        "wind_speed_10m": 22.1,
-        "wind_direction_10m": 249
+        "temperature_2m": 10.7,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 7.9,
+        "weather_code": 51,
+        "wind_speed_10m": 17.7,
+        "wind_direction_10m": 153
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "city": "Chicago",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "timestamp": "2026-12-29T16:53:38.211118",
+      "current": {
+        "time": "2026-12-29T10:45",
+        "interval": 900,
+        "temperature_2m": 3.4,
+        "relative_humidity_2m": 92,
+        "apparent_temperature": 0.1,
+        "weather_code": 3,
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 340
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "city": "Houston",
+      "latitude": 29.7604,
+      "longitude": -95.3698,
+      "timestamp": "2026-12-29T16:53:38.214756",
+      "current": {
+        "time": "2026-12-29T10:45",
+        "interval": 900,
+        "temperature_2m": 10.7,
+        "relative_humidity_2m": 64,
+        "apparent_temperature": 8.5,
+        "weather_code": 0,
+        "wind_speed_10m": 6.5,
+        "wind_direction_10m": 21
       },
       "history_24h": null
     },
@@ -160,16 +141,16 @@
       "city": "Boston",
       "latitude": 42.3601,
       "longitude": -71.0589,
-      "timestamp": "2026-12-28T19:37:57.310936",
+      "timestamp": "2026-12-29T16:53:38.216400",
       "current": {
-        "time": "2026-12-28T14:30",
+        "time": "2026-12-29T11:45",
         "interval": 900,
-        "temperature_2m": 9.3,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 3.0,
-        "weather_code": 63,
-        "wind_speed_10m": 41.0,
-        "wind_direction_10m": 58
+        "temperature_2m": 5.7,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 1.4,
+        "weather_code": 3,
+        "wind_speed_10m": 18.5,
+        "wind_direction_10m": 266
       },
       "history_24h": null
     },
@@ -179,16 +160,35 @@
       "city": "Denver",
       "latitude": 39.7392,
       "longitude": -104.9903,
-      "timestamp": "2026-12-28T19:37:58.334452",
+      "timestamp": "2026-12-29T16:53:38.219240",
       "current": {
-        "time": "2026-12-28T12:30",
+        "time": "2026-12-29T09:45",
         "interval": 900,
-        "temperature_2m": 8.4,
-        "relative_humidity_2m": 22,
-        "apparent_temperature": 4.2,
-        "weather_code": 0,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 25
+        "temperature_2m": 1.5,
+        "relative_humidity_2m": 46,
+        "apparent_temperature": -2.4,
+        "weather_code": 3,
+        "wind_speed_10m": 4.5,
+        "wind_direction_10m": 327
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "city": "Miami",
+      "latitude": 25.7617,
+      "longitude": -80.1918,
+      "timestamp": "2026-12-29T16:53:38.221188",
+      "current": {
+        "time": "2026-12-29T11:45",
+        "interval": 900,
+        "temperature_2m": 14.1,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 12.1,
+        "weather_code": 3,
+        "wind_speed_10m": 13.8,
+        "wind_direction_10m": 319
       },
       "history_24h": null
     }

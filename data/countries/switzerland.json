@@ -1,6 +1,6 @@
 {
   "country": "Switzerland",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "cities": [
     {
       "country": "Switzerland",
@@ -8,54 +8,16 @@
       "city": "Zurich",
       "latitude": 47.3769,
       "longitude": 8.5417,
-      "timestamp": "2026-12-28T19:37:58.609900",
+      "timestamp": "2026-12-29T16:53:38.409144",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 8.7,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 6.6,
-        "weather_code": 2,
-        "wind_speed_10m": 6.5,
-        "wind_direction_10m": 270
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "city": "Geneva",
-      "latitude": 46.2044,
-      "longitude": 6.1432,
-      "timestamp": "2026-12-28T19:37:58.611256",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 5.4,
-        "weather_code": 1,
-        "wind_speed_10m": 1.3,
-        "wind_direction_10m": 146
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Switzerland",
-      "country_code": "CH",
-      "city": "Interlaken",
-      "latitude": 46.6863,
-      "longitude": 7.8632,
-      "timestamp": "2026-12-28T19:37:58.618011",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 4.7,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 2.7,
-        "weather_code": 2,
-        "wind_speed_10m": 1.3,
-        "wind_direction_10m": 326
+        "temperature_2m": 7.3,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 4.6,
+        "weather_code": 61,
+        "wind_speed_10m": 8.6,
+        "wind_direction_10m": 285
       },
       "history_24h": null
     },
@@ -65,16 +27,16 @@
       "city": "Lucerne",
       "latitude": 47.0502,
       "longitude": 8.3093,
-      "timestamp": "2026-12-28T19:37:58.619423",
+      "timestamp": "2026-12-29T16:53:38.416701",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 8.5,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 6.0,
-        "weather_code": 3,
-        "wind_speed_10m": 8.0,
-        "wind_direction_10m": 275
+        "temperature_2m": 7.2,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 4.8,
+        "weather_code": 2,
+        "wind_speed_10m": 5.6,
+        "wind_direction_10m": 297
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Bern",
       "latitude": 46.948,
       "longitude": 7.4474,
-      "timestamp": "2026-12-28T19:37:58.619614",
+      "timestamp": "2026-12-29T16:53:38.418171",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 7.4,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 4.7,
+        "temperature_2m": 6.2,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 3.6,
+        "weather_code": 3,
+        "wind_speed_10m": 5.9,
+        "wind_direction_10m": 281
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Interlaken",
+      "latitude": 46.6863,
+      "longitude": 7.8632,
+      "timestamp": "2026-12-29T16:53:38.419371",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 3.3,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 1.0,
         "weather_code": 2,
-        "wind_speed_10m": 9.3,
-        "wind_direction_10m": 257
+        "wind_speed_10m": 3.3,
+        "wind_direction_10m": 131
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Geneva",
+      "latitude": 46.2044,
+      "longitude": 6.1432,
+      "timestamp": "2026-12-29T16:53:38.420742",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 7.1,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 4.1,
+        "weather_code": 3,
+        "wind_speed_10m": 9.7,
+        "wind_direction_10m": 207
       },
       "history_24h": null
     }

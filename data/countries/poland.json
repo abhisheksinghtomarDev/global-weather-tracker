@@ -1,61 +1,23 @@
 {
   "country": "Poland",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "cities": [
     {
       "country": "Poland",
       "country_code": "PL",
-      "city": "Krakow",
-      "latitude": 50.0647,
-      "longitude": 19.945,
-      "timestamp": "2026-12-28T19:37:58.677922",
+      "city": "Warsaw",
+      "latitude": 52.2297,
+      "longitude": 21.0122,
+      "timestamp": "2026-12-29T16:53:38.415512",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 4.7,
-        "relative_humidity_2m": 93,
-        "apparent_temperature": 1.0,
-        "weather_code": 51,
-        "wind_speed_10m": 15.1,
-        "wind_direction_10m": 261
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Poland",
-      "country_code": "PL",
-      "city": "Gdansk",
-      "latitude": 54.352,
-      "longitude": 18.6466,
-      "timestamp": "2026-12-28T19:37:58.718834",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 6.7,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 2.7,
-        "weather_code": 80,
-        "wind_speed_10m": 16.9,
-        "wind_direction_10m": 269
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Poland",
-      "country_code": "PL",
-      "city": "Poznan",
-      "latitude": 52.4064,
-      "longitude": 16.9252,
-      "timestamp": "2026-12-28T19:37:58.736614",
-      "current": {
-        "time": "2026-12-28T20:30",
-        "interval": 900,
-        "temperature_2m": 6.6,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 2.8,
-        "weather_code": 80,
-        "wind_speed_10m": 16.2,
-        "wind_direction_10m": 267
+        "temperature_2m": 5.2,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 0.4,
+        "weather_code": 3,
+        "wind_speed_10m": 22.0,
+        "wind_direction_10m": 257
       },
       "history_24h": null
     },
@@ -65,35 +27,73 @@
       "city": "Wroclaw",
       "latitude": 51.1079,
       "longitude": 17.0385,
-      "timestamp": "2026-12-28T19:37:58.738692",
+      "timestamp": "2026-12-29T16:53:38.423126",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 3.1,
-        "weather_code": 80,
-        "wind_speed_10m": 16.7,
-        "wind_direction_10m": 276
+        "temperature_2m": 7.0,
+        "relative_humidity_2m": 70,
+        "apparent_temperature": 3.2,
+        "weather_code": 61,
+        "wind_speed_10m": 13.6,
+        "wind_direction_10m": 253
       },
       "history_24h": null
     },
     {
       "country": "Poland",
       "country_code": "PL",
-      "city": "Warsaw",
-      "latitude": 52.2297,
-      "longitude": 21.0122,
-      "timestamp": "2026-12-28T19:38:00.651040",
+      "city": "Gdansk",
+      "latitude": 54.352,
+      "longitude": 18.6466,
+      "timestamp": "2026-12-29T16:53:38.424254",
       "current": {
-        "time": "2026-12-28T20:30",
+        "time": "2026-12-29T17:45",
         "interval": 900,
-        "temperature_2m": 4.6,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 0.2,
+        "temperature_2m": 6.2,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 2.1,
+        "weather_code": 80,
+        "wind_speed_10m": 17.2,
+        "wind_direction_10m": 259
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "city": "Krakow",
+      "latitude": 50.0647,
+      "longitude": 19.945,
+      "timestamp": "2026-12-29T16:53:38.426858",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 4.8,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 0.6,
         "weather_code": 3,
-        "wind_speed_10m": 20.2,
-        "wind_direction_10m": 261
+        "wind_speed_10m": 16.6,
+        "wind_direction_10m": 254
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "city": "Poznan",
+      "latitude": 52.4064,
+      "longitude": 16.9252,
+      "timestamp": "2026-12-29T16:53:38.429468",
+      "current": {
+        "time": "2026-12-29T17:45",
+        "interval": 900,
+        "temperature_2m": 6.3,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 2.3,
+        "weather_code": 61,
+        "wind_speed_10m": 15.5,
+        "wind_direction_10m": 252
       },
       "history_24h": null
     }
