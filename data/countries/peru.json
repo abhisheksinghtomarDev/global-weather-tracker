@@ -1,61 +1,23 @@
 {
   "country": "Peru",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "cities": [
-    {
-      "country": "Peru",
-      "country_code": "PE",
-      "city": "Lima",
-      "latitude": -12.0464,
-      "longitude": -77.0428,
-      "timestamp": "2026-12-29T16:53:38.461237",
-      "current": {
-        "time": "2026-12-29T11:45",
-        "interval": 900,
-        "temperature_2m": 27.8,
-        "relative_humidity_2m": 73,
-        "apparent_temperature": 31.2,
-        "weather_code": 3,
-        "wind_speed_10m": 17.5,
-        "wind_direction_10m": 184
-      },
-      "history_24h": null
-    },
     {
       "country": "Peru",
       "country_code": "PE",
       "city": "Cusco",
       "latitude": -13.5319,
       "longitude": -71.9675,
-      "timestamp": "2026-12-29T16:53:38.463327",
+      "timestamp": "2026-12-30T17:54:23.849874",
       "current": {
-        "time": "2026-12-29T11:45",
+        "time": "2026-12-30T12:45",
         "interval": 900,
-        "temperature_2m": 15.5,
-        "relative_humidity_2m": 64,
-        "apparent_temperature": 15.0,
-        "weather_code": 3,
-        "wind_speed_10m": 8.6,
-        "wind_direction_10m": 350
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Peru",
-      "country_code": "PE",
-      "city": "Machu Picchu",
-      "latitude": -13.1631,
-      "longitude": -72.545,
-      "timestamp": "2026-12-29T16:53:38.464810",
-      "current": {
-        "time": "2026-12-29T11:45",
-        "interval": 900,
-        "temperature_2m": 18.3,
-        "relative_humidity_2m": 72,
-        "apparent_temperature": 20.2,
-        "weather_code": 53,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 270
+        "temperature_2m": 16.4,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 17.7,
+        "weather_code": 51,
+        "wind_speed_10m": 4.3,
+        "wind_direction_10m": 332
       },
       "history_24h": null
     },
@@ -65,16 +27,16 @@
       "city": "Arequipa",
       "latitude": -16.409,
       "longitude": -71.5375,
-      "timestamp": "2026-12-29T16:53:38.465878",
+      "timestamp": "2026-12-30T17:54:23.855661",
       "current": {
-        "time": "2026-12-29T11:45",
+        "time": "2026-12-30T12:45",
         "interval": 900,
-        "temperature_2m": 23.5,
-        "relative_humidity_2m": 44,
-        "apparent_temperature": 24.5,
-        "weather_code": 0,
-        "wind_speed_10m": 16.6,
-        "wind_direction_10m": 271
+        "temperature_2m": 24.5,
+        "relative_humidity_2m": 41,
+        "apparent_temperature": 24.9,
+        "weather_code": 1,
+        "wind_speed_10m": 16.0,
+        "wind_direction_10m": 269
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Trujillo",
       "latitude": -8.1116,
       "longitude": -79.0288,
-      "timestamp": "2026-12-29T16:53:38.470578",
+      "timestamp": "2026-12-30T17:54:23.856980",
       "current": {
-        "time": "2026-12-29T11:45",
+        "time": "2026-12-30T12:45",
         "interval": 900,
-        "temperature_2m": 30.2,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": 34.4,
+        "temperature_2m": 29.6,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 36.2,
+        "weather_code": 53,
+        "wind_speed_10m": 11.0,
+        "wind_direction_10m": 191
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Peru",
+      "country_code": "PE",
+      "city": "Machu Picchu",
+      "latitude": -13.1631,
+      "longitude": -72.545,
+      "timestamp": "2026-12-30T17:54:23.858006",
+      "current": {
+        "time": "2026-12-30T12:45",
+        "interval": 900,
+        "temperature_2m": 19.9,
+        "relative_humidity_2m": 58,
+        "apparent_temperature": 20.5,
         "weather_code": 51,
-        "wind_speed_10m": 17.9,
-        "wind_direction_10m": 192
+        "wind_speed_10m": 4.3,
+        "wind_direction_10m": 303
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Peru",
+      "country_code": "PE",
+      "city": "Lima",
+      "latitude": -12.0464,
+      "longitude": -77.0428,
+      "timestamp": "2026-12-30T17:54:23.869791",
+      "current": {
+        "time": "2026-12-30T12:45",
+        "interval": 900,
+        "temperature_2m": 28.4,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 32.1,
+        "weather_code": 3,
+        "wind_speed_10m": 15.7,
+        "wind_direction_10m": 175
       },
       "history_24h": null
     }

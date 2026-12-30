@@ -1,6 +1,6 @@
 {
   "country": "South Korea",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "cities": [
     {
       "country": "South Korea",
@@ -8,35 +8,16 @@
       "city": "Seoul",
       "latitude": 37.5665,
       "longitude": 126.978,
-      "timestamp": "2026-12-29T16:53:38.288368",
+      "timestamp": "2026-12-30T17:54:23.666569",
       "current": {
-        "time": "2026-12-30T01:45",
+        "time": "2026-12-31T02:45",
         "interval": 900,
-        "temperature_2m": -2.3,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": -5.5,
-        "weather_code": 0,
-        "wind_speed_10m": 2.2,
-        "wind_direction_10m": 279
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "city": "Daegu",
-      "latitude": 35.8714,
-      "longitude": 128.6014,
-      "timestamp": "2026-12-29T16:53:38.291151",
-      "current": {
-        "time": "2026-12-30T01:45",
-        "interval": 900,
-        "temperature_2m": -2.1,
-        "relative_humidity_2m": 69,
-        "apparent_temperature": -5.9,
-        "weather_code": 0,
-        "wind_speed_10m": 5.4,
-        "wind_direction_10m": 222
+        "temperature_2m": -0.9,
+        "relative_humidity_2m": 79,
+        "apparent_temperature": -4.2,
+        "weather_code": 1,
+        "wind_speed_10m": 3.8,
+        "wind_direction_10m": 41
       },
       "history_24h": null
     },
@@ -46,35 +27,16 @@
       "city": "Daejeon",
       "latitude": 36.3504,
       "longitude": 127.3845,
-      "timestamp": "2026-12-29T16:53:38.296604",
+      "timestamp": "2026-12-30T17:54:23.669276",
       "current": {
-        "time": "2026-12-30T01:45",
+        "time": "2026-12-31T02:45",
         "interval": 900,
-        "temperature_2m": -4.3,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": -8.4,
-        "weather_code": 0,
-        "wind_speed_10m": 7.1,
-        "wind_direction_10m": 210
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "city": "Incheon",
-      "latitude": 37.4563,
-      "longitude": 126.7052,
-      "timestamp": "2026-12-29T16:53:38.298783",
-      "current": {
-        "time": "2026-12-30T01:45",
-        "interval": 900,
-        "temperature_2m": -3.5,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": -7.7,
-        "weather_code": 0,
-        "wind_speed_10m": 9.1,
-        "wind_direction_10m": 108
+        "temperature_2m": -1.9,
+        "relative_humidity_2m": 71,
+        "apparent_temperature": -5.7,
+        "weather_code": 1,
+        "wind_speed_10m": 5.2,
+        "wind_direction_10m": 74
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Busan",
       "latitude": 35.1796,
       "longitude": 129.0756,
-      "timestamp": "2026-12-29T16:53:38.303677",
+      "timestamp": "2026-12-30T17:54:23.669730",
       "current": {
-        "time": "2026-12-30T01:45",
+        "time": "2026-12-31T02:45",
         "interval": 900,
-        "temperature_2m": -0.9,
-        "relative_humidity_2m": 63,
-        "apparent_temperature": -5.2,
+        "temperature_2m": 4.6,
+        "relative_humidity_2m": 69,
+        "apparent_temperature": 1.7,
+        "weather_code": 1,
+        "wind_speed_10m": 5.1,
+        "wind_direction_10m": 356
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "city": "Daegu",
+      "latitude": 35.8714,
+      "longitude": 128.6014,
+      "timestamp": "2026-12-30T17:54:23.671923",
+      "current": {
+        "time": "2026-12-31T02:45",
+        "interval": 900,
+        "temperature_2m": 1.5,
+        "relative_humidity_2m": 50,
+        "apparent_temperature": -1.9,
         "weather_code": 0,
-        "wind_speed_10m": 8.7,
-        "wind_direction_10m": 322
+        "wind_speed_10m": 2.4,
+        "wind_direction_10m": 333
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "city": "Incheon",
+      "latitude": 37.4563,
+      "longitude": 126.7052,
+      "timestamp": "2026-12-30T17:54:23.681828",
+      "current": {
+        "time": "2026-12-31T02:45",
+        "interval": 900,
+        "temperature_2m": -1.5,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": -5.4,
+        "weather_code": 1,
+        "wind_speed_10m": 9.3,
+        "wind_direction_10m": 62
       },
       "history_24h": null
     }
