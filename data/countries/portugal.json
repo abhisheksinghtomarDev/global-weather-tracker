@@ -1,6 +1,6 @@
 {
   "country": "Portugal",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "cities": [
     {
       "country": "Portugal",
@@ -8,54 +8,16 @@
       "city": "Lisbon",
       "latitude": 38.7223,
       "longitude": -9.1393,
-      "timestamp": "2026-12-30T17:54:23.822882",
+      "timestamp": "2026-12-31T16:54:42.417144",
       "current": {
-        "time": "2026-12-30T17:45",
+        "time": "2026-12-31T16:45",
         "interval": 900,
-        "temperature_2m": 13.5,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 12.5,
-        "weather_code": 3,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 330
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Portugal",
-      "country_code": "PT",
-      "city": "Sintra",
-      "latitude": 38.7976,
-      "longitude": -9.3908,
-      "timestamp": "2026-12-30T17:54:23.824999",
-      "current": {
-        "time": "2026-12-30T17:45",
-        "interval": 900,
-        "temperature_2m": 12.2,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 10.8,
-        "weather_code": 3,
-        "wind_speed_10m": 9.4,
-        "wind_direction_10m": 337
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Portugal",
-      "country_code": "PT",
-      "city": "Coimbra",
-      "latitude": 40.2033,
-      "longitude": -8.4103,
-      "timestamp": "2026-12-30T17:54:23.827827",
-      "current": {
-        "time": "2026-12-30T17:45",
-        "interval": 900,
-        "temperature_2m": 11.7,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 11.2,
-        "weather_code": 3,
-        "wind_speed_10m": 3.2,
-        "wind_direction_10m": 153
+        "temperature_2m": 13.1,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 10.5,
+        "weather_code": 2,
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 355
       },
       "history_24h": null
     },
@@ -65,16 +27,16 @@
       "city": "Porto",
       "latitude": 41.1579,
       "longitude": -8.6291,
-      "timestamp": "2026-12-30T17:54:23.837871",
+      "timestamp": "2026-12-31T16:54:42.419652",
       "current": {
-        "time": "2026-12-30T17:45",
+        "time": "2026-12-31T16:45",
         "interval": 900,
-        "temperature_2m": 12.6,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 11.8,
-        "weather_code": 61,
-        "wind_speed_10m": 8.2,
-        "wind_direction_10m": 255
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 8.9,
+        "weather_code": 2,
+        "wind_speed_10m": 11.5,
+        "wind_direction_10m": 340
       },
       "history_24h": null
     },
@@ -84,16 +46,54 @@
       "city": "Algarve",
       "latitude": 37.0194,
       "longitude": -7.9322,
-      "timestamp": "2026-12-30T17:54:23.839280",
+      "timestamp": "2026-12-31T16:54:42.423672",
       "current": {
-        "time": "2026-12-30T17:45",
+        "time": "2026-12-31T16:45",
         "interval": 900,
-        "temperature_2m": 15.1,
-        "relative_humidity_2m": 72,
-        "apparent_temperature": 14.0,
-        "weather_code": 3,
-        "wind_speed_10m": 7.4,
-        "wind_direction_10m": 317
+        "temperature_2m": 14.9,
+        "relative_humidity_2m": 52,
+        "apparent_temperature": 11.5,
+        "weather_code": 0,
+        "wind_speed_10m": 15.3,
+        "wind_direction_10m": 341
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "city": "Coimbra",
+      "latitude": 40.2033,
+      "longitude": -8.4103,
+      "timestamp": "2026-12-31T16:54:42.424460",
+      "current": {
+        "time": "2026-12-31T16:45",
+        "interval": 900,
+        "temperature_2m": 11.5,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 9.1,
+        "weather_code": 1,
+        "wind_speed_10m": 12.4,
+        "wind_direction_10m": 334
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "city": "Sintra",
+      "latitude": 38.7976,
+      "longitude": -9.3908,
+      "timestamp": "2026-12-31T16:54:42.427376",
+      "current": {
+        "time": "2026-12-31T16:45",
+        "interval": 900,
+        "temperature_2m": 11.5,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 8.1,
+        "weather_code": 2,
+        "wind_speed_10m": 17.2,
+        "wind_direction_10m": 350
       },
       "history_24h": null
     }

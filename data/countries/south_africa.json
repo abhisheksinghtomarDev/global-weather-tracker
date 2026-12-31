@@ -1,61 +1,23 @@
 {
   "country": "South Africa",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "cities": [
     {
       "country": "South Africa",
       "country_code": "ZA",
-      "city": "Cape Town",
-      "latitude": -33.9249,
-      "longitude": 18.4241,
-      "timestamp": "2026-12-30T17:54:23.756985",
+      "city": "Johannesburg",
+      "latitude": -26.2041,
+      "longitude": 28.0473,
+      "timestamp": "2026-12-31T16:54:42.320605",
       "current": {
-        "time": "2026-12-30T19:45",
+        "time": "2026-12-31T18:45",
         "interval": 900,
-        "temperature_2m": 20.1,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 21.1,
-        "weather_code": 1,
-        "wind_speed_10m": 7.9,
-        "wind_direction_10m": 300
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "city": "Port Elizabeth",
-      "latitude": -33.9608,
-      "longitude": 25.5852,
-      "timestamp": "2026-12-30T17:54:23.762071",
-      "current": {
-        "time": "2026-12-30T19:45",
-        "interval": 900,
-        "temperature_2m": 21.5,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 23.5,
-        "weather_code": 0,
-        "wind_speed_10m": 8.8,
-        "wind_direction_10m": 136
-      },
-      "history_24h": null
-    },
-    {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "city": "Durban",
-      "latitude": -29.8587,
-      "longitude": 31.0218,
-      "timestamp": "2026-12-30T17:54:23.765288",
-      "current": {
-        "time": "2026-12-30T19:45",
-        "interval": 900,
-        "temperature_2m": 26.0,
-        "relative_humidity_2m": 80,
-        "apparent_temperature": 29.5,
-        "weather_code": 1,
-        "wind_speed_10m": 10.8,
-        "wind_direction_10m": 36
+        "temperature_2m": 21.2,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 23.9,
+        "weather_code": 3,
+        "wind_speed_10m": 3.4,
+        "wind_direction_10m": 180
       },
       "history_24h": null
     },
@@ -65,35 +27,73 @@
       "city": "Pretoria",
       "latitude": -25.7479,
       "longitude": 28.2293,
-      "timestamp": "2026-12-30T17:54:23.768746",
+      "timestamp": "2026-12-31T16:54:42.326210",
       "current": {
-        "time": "2026-12-30T19:45",
+        "time": "2026-12-31T18:45",
         "interval": 900,
-        "temperature_2m": 25.2,
-        "relative_humidity_2m": 64,
-        "apparent_temperature": 26.4,
-        "weather_code": 51,
-        "wind_speed_10m": 12.1,
-        "wind_direction_10m": 122
+        "temperature_2m": 26.7,
+        "relative_humidity_2m": 60,
+        "apparent_temperature": 29.3,
+        "weather_code": 1,
+        "wind_speed_10m": 3.3,
+        "wind_direction_10m": 131
       },
       "history_24h": null
     },
     {
       "country": "South Africa",
       "country_code": "ZA",
-      "city": "Johannesburg",
-      "latitude": -26.2041,
-      "longitude": 28.0473,
-      "timestamp": "2026-12-30T17:54:23.771417",
+      "city": "Cape Town",
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "timestamp": "2026-12-31T16:54:42.326927",
       "current": {
-        "time": "2026-12-30T19:45",
+        "time": "2026-12-31T18:45",
         "interval": 900,
-        "temperature_2m": 24.2,
-        "relative_humidity_2m": 59,
-        "apparent_temperature": 25.1,
+        "temperature_2m": 20.5,
+        "relative_humidity_2m": 67,
+        "apparent_temperature": 19.9,
         "weather_code": 1,
-        "wind_speed_10m": 6.5,
-        "wind_direction_10m": 124
+        "wind_speed_10m": 13.6,
+        "wind_direction_10m": 241
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "city": "Durban",
+      "latitude": -29.8587,
+      "longitude": 31.0218,
+      "timestamp": "2026-12-31T16:54:42.327642",
+      "current": {
+        "time": "2026-12-31T18:45",
+        "interval": 900,
+        "temperature_2m": 26.9,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 29.3,
+        "weather_code": 3,
+        "wind_speed_10m": 21.7,
+        "wind_direction_10m": 196
+      },
+      "history_24h": null
+    },
+    {
+      "country": "South Africa",
+      "country_code": "ZA",
+      "city": "Port Elizabeth",
+      "latitude": -33.9608,
+      "longitude": 25.5852,
+      "timestamp": "2026-12-31T16:54:42.332032",
+      "current": {
+        "time": "2026-12-31T18:45",
+        "interval": 900,
+        "temperature_2m": 22.2,
+        "relative_humidity_2m": 73,
+        "apparent_temperature": 21.8,
+        "weather_code": 51,
+        "wind_speed_10m": 20.4,
+        "wind_direction_10m": 221
       },
       "history_24h": null
     }

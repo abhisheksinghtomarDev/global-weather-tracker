@@ -1,6 +1,6 @@
 {
   "country": "United Kingdom",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "cities": [
     {
       "country": "United Kingdom",
@@ -8,73 +8,16 @@
       "city": "Edinburgh",
       "latitude": 55.9533,
       "longitude": -3.1883,
-      "timestamp": "2026-12-30T17:54:23.599864",
+      "timestamp": "2026-12-31T16:54:42.032397",
       "current": {
-        "time": "2026-12-30T17:45",
+        "time": "2026-12-31T16:45",
         "interval": 900,
         "temperature_2m": 3.6,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": -1.3,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": -0.8,
         "weather_code": 1,
-        "wind_speed_10m": 18.7,
-        "wind_direction_10m": 226
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "city": "London",
-      "latitude": 51.5074,
-      "longitude": -0.1278,
-      "timestamp": "2026-12-30T17:54:23.601936",
-      "current": {
-        "time": "2026-12-30T17:45",
-        "interval": 900,
-        "temperature_2m": 8.1,
-        "relative_humidity_2m": 74,
-        "apparent_temperature": 4.6,
-        "weather_code": 0,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 230
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "city": "Birmingham",
-      "latitude": 52.4862,
-      "longitude": -1.8904,
-      "timestamp": "2026-12-30T17:54:23.610265",
-      "current": {
-        "time": "2026-12-30T17:45",
-        "interval": 900,
-        "temperature_2m": 5.7,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 2.1,
-        "weather_code": 51,
-        "wind_speed_10m": 14.0,
-        "wind_direction_10m": 232
-      },
-      "history_24h": null
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "city": "Glasgow",
-      "latitude": 55.8642,
-      "longitude": -4.2518,
-      "timestamp": "2026-12-30T17:54:23.614241",
-      "current": {
-        "time": "2026-12-30T17:45",
-        "interval": 900,
-        "temperature_2m": 4.2,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": -0.2,
-        "weather_code": 51,
-        "wind_speed_10m": 17.6,
-        "wind_direction_10m": 228
+        "wind_speed_10m": 15.8,
+        "wind_direction_10m": 263
       },
       "history_24h": null
     },
@@ -84,16 +27,73 @@
       "city": "Manchester",
       "latitude": 53.4808,
       "longitude": -2.2426,
-      "timestamp": "2026-12-30T17:54:23.616456",
+      "timestamp": "2026-12-31T16:54:42.033236",
       "current": {
-        "time": "2026-12-30T17:45",
+        "time": "2026-12-31T16:45",
         "interval": 900,
-        "temperature_2m": 5.7,
-        "relative_humidity_2m": 79,
-        "apparent_temperature": 1.6,
+        "temperature_2m": 5.5,
+        "relative_humidity_2m": 83,
+        "apparent_temperature": 1.0,
+        "weather_code": 51,
+        "wind_speed_10m": 19.4,
+        "wind_direction_10m": 282
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Glasgow",
+      "latitude": 55.8642,
+      "longitude": -4.2518,
+      "timestamp": "2026-12-31T16:54:42.035705",
+      "current": {
+        "time": "2026-12-31T16:45",
+        "interval": 900,
+        "temperature_2m": 4.0,
+        "relative_humidity_2m": 78,
+        "apparent_temperature": 0.2,
+        "weather_code": 1,
+        "wind_speed_10m": 11.9,
+        "wind_direction_10m": 272
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Birmingham",
+      "latitude": 52.4862,
+      "longitude": -1.8904,
+      "timestamp": "2026-12-31T16:54:42.036265",
+      "current": {
+        "time": "2026-12-31T16:45",
+        "interval": 900,
+        "temperature_2m": 4.6,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": -0.5,
+        "weather_code": 51,
+        "wind_speed_10m": 22.7,
+        "wind_direction_10m": 285
+      },
+      "history_24h": null
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "timestamp": "2026-12-31T16:54:42.038260",
+      "current": {
+        "time": "2026-12-31T16:45",
+        "interval": 900,
+        "temperature_2m": 6.9,
+        "relative_humidity_2m": 67,
+        "apparent_temperature": 2.1,
         "weather_code": 3,
-        "wind_speed_10m": 16.6,
-        "wind_direction_10m": 213
+        "wind_speed_10m": 19.8,
+        "wind_direction_10m": 271
       },
       "history_24h": null
     }

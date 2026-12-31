@@ -1,42 +1,23 @@
 {
   "country": "Russia",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "cities": [
     {
       "country": "Russia",
       "country_code": "RU",
-      "city": "Vladivostok",
-      "latitude": 43.1332,
-      "longitude": 131.9113,
-      "timestamp": "2026-12-30T17:54:23.659362",
+      "city": "Moscow",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "timestamp": "2026-12-31T16:54:42.166477",
       "current": {
-        "time": "2026-12-31T03:45",
+        "time": "2026-12-31T19:45",
         "interval": 900,
-        "temperature_2m": -1.6,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": -7.6,
-        "weather_code": 71,
-        "wind_speed_10m": 23.6,
-        "wind_direction_10m": 149
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Russia",
-      "country_code": "RU",
-      "city": "Novosibirsk",
-      "latitude": 55.0084,
-      "longitude": 82.9357,
-      "timestamp": "2026-12-30T17:54:23.659551",
-      "current": {
-        "time": "2026-12-31T00:45",
-        "interval": 900,
-        "temperature_2m": -11.5,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -16.1,
+        "temperature_2m": 1.1,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": -2.6,
         "weather_code": 3,
-        "wind_speed_10m": 7.7,
-        "wind_direction_10m": 213
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 176
       },
       "history_24h": null
     },
@@ -46,35 +27,54 @@
       "city": "Saint Petersburg",
       "latitude": 59.9311,
       "longitude": 30.3609,
-      "timestamp": "2026-12-30T17:54:23.661889",
+      "timestamp": "2026-12-31T16:54:42.167434",
       "current": {
-        "time": "2026-12-30T20:45",
+        "time": "2026-12-31T19:45",
         "interval": 900,
-        "temperature_2m": 2.5,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": -2.1,
+        "temperature_2m": 3.6,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": -1.1,
         "weather_code": 51,
-        "wind_speed_10m": 18.0,
-        "wind_direction_10m": 185
+        "wind_speed_10m": 20.2,
+        "wind_direction_10m": 156
       },
       "history_24h": null
     },
     {
       "country": "Russia",
       "country_code": "RU",
-      "city": "Moscow",
-      "latitude": 55.7558,
-      "longitude": 37.6173,
-      "timestamp": "2026-12-30T17:54:23.663977",
+      "city": "Novosibirsk",
+      "latitude": 55.0084,
+      "longitude": 82.9357,
+      "timestamp": "2026-12-31T16:54:42.168931",
       "current": {
-        "time": "2026-12-30T20:45",
+        "time": "2026-12-31T23:45",
         "interval": 900,
-        "temperature_2m": 0.3,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": -3.0,
+        "temperature_2m": -8.6,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": -13.5,
         "weather_code": 3,
-        "wind_speed_10m": 7.8,
-        "wind_direction_10m": 167
+        "wind_speed_10m": 10.7,
+        "wind_direction_10m": 222
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Russia",
+      "country_code": "RU",
+      "city": "Vladivostok",
+      "latitude": 43.1332,
+      "longitude": 131.9113,
+      "timestamp": "2026-12-31T16:54:42.171316",
+      "current": {
+        "time": "2027-01-01T02:45",
+        "interval": 900,
+        "temperature_2m": -16.2,
+        "relative_humidity_2m": 59,
+        "apparent_temperature": -24.7,
+        "weather_code": 0,
+        "wind_speed_10m": 31.9,
+        "wind_direction_10m": 342
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Yekaterinburg",
       "latitude": 56.8389,
       "longitude": 60.6057,
-      "timestamp": "2026-12-30T17:54:23.669514",
+      "timestamp": "2026-12-31T16:54:42.174460",
       "current": {
-        "time": "2026-12-30T22:45",
+        "time": "2026-12-31T21:45",
         "interval": 900,
-        "temperature_2m": -10.3,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": -14.5,
+        "temperature_2m": -13.5,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": -17.8,
         "weather_code": 0,
-        "wind_speed_10m": 5.0,
-        "wind_direction_10m": 150
+        "wind_speed_10m": 4.4,
+        "wind_direction_10m": 145
       },
       "history_24h": null
     }
