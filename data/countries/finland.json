@@ -1,42 +1,42 @@
 {
   "country": "Finland",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "cities": [
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "latitude": 60.1699,
-      "longitude": 24.9384,
-      "timestamp": "2026-12-31T16:54:42.560155",
-      "current": {
-        "time": "2026-12-31T18:45",
-        "interval": 900,
-        "temperature_2m": 4.9,
-        "relative_humidity_2m": 95,
-        "apparent_temperature": 1.1,
-        "weather_code": 51,
-        "wind_speed_10m": 16.9,
-        "wind_direction_10m": 158
-      },
-      "history_24h": null
-    },
     {
       "country": "Finland",
       "country_code": "FI",
       "city": "Tampere",
       "latitude": 61.4978,
       "longitude": 23.7608,
-      "timestamp": "2026-12-31T16:54:42.561808",
+      "timestamp": "2027-01-01T17:00:41.357920",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 1.2,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": -3.1,
-        "weather_code": 51,
-        "wind_speed_10m": 16.2,
-        "wind_direction_10m": 89
+        "temperature_2m": 2.5,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": -0.8,
+        "weather_code": 3,
+        "wind_speed_10m": 9.4,
+        "wind_direction_10m": 187
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Helsinki",
+      "latitude": 60.1699,
+      "longitude": 24.9384,
+      "timestamp": "2027-01-01T17:00:41.359337",
+      "current": {
+        "time": "2027-01-01T19:00",
+        "interval": 900,
+        "temperature_2m": 4.6,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": -0.5,
+        "weather_code": 3,
+        "wind_speed_10m": 23.8,
+        "wind_direction_10m": 205
       },
       "history_24h": null
     },
@@ -46,35 +46,16 @@
       "city": "Turku",
       "latitude": 60.4518,
       "longitude": 22.2666,
-      "timestamp": "2026-12-31T16:54:42.568675",
+      "timestamp": "2027-01-01T17:00:41.377426",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 4.1,
-        "relative_humidity_2m": 99,
-        "apparent_temperature": 0.3,
-        "weather_code": 51,
-        "wind_speed_10m": 15.8,
-        "wind_direction_10m": 99
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Finland",
-      "country_code": "FI",
-      "city": "Rovaniemi",
-      "latitude": 66.5039,
-      "longitude": 25.7294,
-      "timestamp": "2026-12-31T16:54:42.568923",
-      "current": {
-        "time": "2026-12-31T18:45",
-        "interval": 900,
-        "temperature_2m": -1.7,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": -5.3,
+        "temperature_2m": 2.1,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": -2.1,
         "weather_code": 3,
-        "wind_speed_10m": 7.2,
-        "wind_direction_10m": 148
+        "wind_speed_10m": 15.8,
+        "wind_direction_10m": 145
       },
       "history_24h": null
     },
@@ -84,16 +65,35 @@
       "city": "Oulu",
       "latitude": 65.0121,
       "longitude": 25.4651,
-      "timestamp": "2026-12-31T16:54:42.759651",
+      "timestamp": "2027-01-01T17:00:41.382852",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": -0.9,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": -5.7,
+        "temperature_2m": 0.6,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": -3.1,
         "weather_code": 3,
-        "wind_speed_10m": 15.5,
-        "wind_direction_10m": 118
+        "wind_speed_10m": 10.8,
+        "wind_direction_10m": 119
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Rovaniemi",
+      "latitude": 66.5039,
+      "longitude": 25.7294,
+      "timestamp": "2027-01-01T17:00:41.394344",
+      "current": {
+        "time": "2027-01-01T19:00",
+        "interval": 900,
+        "temperature_2m": -3.5,
+        "relative_humidity_2m": 89,
+        "apparent_temperature": -7.9,
+        "weather_code": 71,
+        "wind_speed_10m": 11.2,
+        "wind_direction_10m": 65
       },
       "history_24h": null
     }

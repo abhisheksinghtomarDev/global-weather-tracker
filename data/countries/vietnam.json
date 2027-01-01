@@ -1,42 +1,23 @@
 {
   "country": "Vietnam",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "cities": [
-    {
-      "country": "Vietnam",
-      "country_code": "VN",
-      "city": "Ho Chi Minh City",
-      "latitude": 10.8231,
-      "longitude": 106.6297,
-      "timestamp": "2026-12-31T16:54:42.242577",
-      "current": {
-        "time": "2026-12-31T23:45",
-        "interval": 900,
-        "temperature_2m": 26.6,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 30.8,
-        "weather_code": 3,
-        "wind_speed_10m": 5.8,
-        "wind_direction_10m": 144
-      },
-      "history_24h": null
-    },
     {
       "country": "Vietnam",
       "country_code": "VN",
       "city": "Hanoi",
       "latitude": 21.0285,
       "longitude": 105.8542,
-      "timestamp": "2026-12-31T16:54:42.243350",
+      "timestamp": "2027-01-01T17:00:40.244104",
       "current": {
-        "time": "2026-12-31T23:45",
+        "time": "2027-01-02T00:00",
         "interval": 900,
-        "temperature_2m": 17.1,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 16.5,
-        "weather_code": 1,
-        "wind_speed_10m": 11.8,
-        "wind_direction_10m": 28
+        "temperature_2m": 15.8,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 14.7,
+        "weather_code": 3,
+        "wind_speed_10m": 8.0,
+        "wind_direction_10m": 54
       },
       "history_24h": null
     },
@@ -46,16 +27,35 @@
       "city": "Da Nang",
       "latitude": 16.0544,
       "longitude": 108.2022,
-      "timestamp": "2026-12-31T16:54:42.244034",
+      "timestamp": "2027-01-01T17:00:40.245143",
       "current": {
-        "time": "2026-12-31T23:45",
+        "time": "2027-01-02T00:00",
         "interval": 900,
-        "temperature_2m": 23.2,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 27.8,
+        "temperature_2m": 23.1,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 26.6,
         "weather_code": 51,
-        "wind_speed_10m": 3.1,
-        "wind_direction_10m": 294
+        "wind_speed_10m": 3.9,
+        "wind_direction_10m": 28
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Vietnam",
+      "country_code": "VN",
+      "city": "Ho Chi Minh City",
+      "latitude": 10.8231,
+      "longitude": 106.6297,
+      "timestamp": "2027-01-01T17:00:40.247002",
+      "current": {
+        "time": "2027-01-02T00:00",
+        "interval": 900,
+        "temperature_2m": 27.0,
+        "relative_humidity_2m": 74,
+        "apparent_temperature": 31.2,
+        "weather_code": 3,
+        "wind_speed_10m": 5.4,
+        "wind_direction_10m": 124
       },
       "history_24h": null
     },
@@ -65,16 +65,16 @@
       "city": "Hue",
       "latitude": 16.4637,
       "longitude": 107.5869,
-      "timestamp": "2026-12-31T16:54:42.250105",
+      "timestamp": "2027-01-01T17:00:40.253126",
       "current": {
-        "time": "2026-12-31T23:45",
+        "time": "2027-01-02T00:00",
         "interval": 900,
-        "temperature_2m": 22.9,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 27.1,
+        "temperature_2m": 21.2,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 24.9,
         "weather_code": 51,
-        "wind_speed_10m": 6.6,
-        "wind_direction_10m": 313
+        "wind_speed_10m": 4.1,
+        "wind_direction_10m": 221
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Nha Trang",
       "latitude": 12.2451,
       "longitude": 109.1945,
-      "timestamp": "2026-12-31T16:54:42.255854",
+      "timestamp": "2027-01-01T17:00:40.277284",
       "current": {
-        "time": "2026-12-31T23:45",
+        "time": "2027-01-02T00:00",
         "interval": 900,
-        "temperature_2m": 23.6,
-        "relative_humidity_2m": 91,
-        "apparent_temperature": 27.4,
-        "weather_code": 0,
-        "wind_speed_10m": 7.3,
-        "wind_direction_10m": 293
+        "temperature_2m": 24.4,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 27.8,
+        "weather_code": 3,
+        "wind_speed_10m": 8.9,
+        "wind_direction_10m": 354
       },
       "history_24h": null
     }

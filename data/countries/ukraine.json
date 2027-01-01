@@ -1,6 +1,6 @@
 {
   "country": "Ukraine",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "cities": [
     {
       "country": "Ukraine",
@@ -8,16 +8,16 @@
       "city": "Kyiv",
       "latitude": 50.4501,
       "longitude": 30.5234,
-      "timestamp": "2026-12-31T16:54:43.639043",
+      "timestamp": "2027-01-01T17:00:41.451686",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 4.4,
-        "relative_humidity_2m": 89,
-        "apparent_temperature": 0.8,
-        "weather_code": 3,
-        "wind_speed_10m": 13.5,
-        "wind_direction_10m": 164
+        "temperature_2m": 5.6,
+        "relative_humidity_2m": 90,
+        "apparent_temperature": 2.4,
+        "weather_code": 61,
+        "wind_speed_10m": 12.4,
+        "wind_direction_10m": 158
       },
       "history_24h": null
     },
@@ -27,35 +27,16 @@
       "city": "Lviv",
       "latitude": 49.8397,
       "longitude": 24.0297,
-      "timestamp": "2026-12-31T16:54:43.643927",
+      "timestamp": "2027-01-01T17:00:41.452624",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 77,
-        "apparent_temperature": 1.5,
-        "weather_code": 51,
-        "wind_speed_10m": 25.9,
-        "wind_direction_10m": 189
-      },
-      "history_24h": null
-    },
-    {
-      "country": "Ukraine",
-      "country_code": "UA",
-      "city": "Odessa",
-      "latitude": 46.4825,
-      "longitude": 30.7233,
-      "timestamp": "2026-12-31T16:54:43.646851",
-      "current": {
-        "time": "2026-12-31T18:45",
-        "interval": 900,
-        "temperature_2m": 6.7,
-        "relative_humidity_2m": 90,
-        "apparent_temperature": 3.4,
-        "weather_code": 3,
-        "wind_speed_10m": 14.1,
-        "wind_direction_10m": 167
+        "temperature_2m": 1.2,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": -2.2,
+        "weather_code": 45,
+        "wind_speed_10m": 10.1,
+        "wind_direction_10m": 186
       },
       "history_24h": null
     },
@@ -65,16 +46,35 @@
       "city": "Kharkiv",
       "latitude": 49.9935,
       "longitude": 36.2304,
-      "timestamp": "2026-12-31T16:54:43.651243",
+      "timestamp": "2027-01-01T17:00:41.462381",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 2.4,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": -0.5,
+        "temperature_2m": 0.5,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": -3.7,
         "weather_code": 3,
-        "wind_speed_10m": 6.8,
-        "wind_direction_10m": 155
+        "wind_speed_10m": 13.0,
+        "wind_direction_10m": 146
+      },
+      "history_24h": null
+    },
+    {
+      "country": "Ukraine",
+      "country_code": "UA",
+      "city": "Odessa",
+      "latitude": 46.4825,
+      "longitude": 30.7233,
+      "timestamp": "2027-01-01T17:00:41.464228",
+      "current": {
+        "time": "2027-01-01T19:00",
+        "interval": 900,
+        "temperature_2m": 7.8,
+        "relative_humidity_2m": 85,
+        "apparent_temperature": 4.7,
+        "weather_code": 3,
+        "wind_speed_10m": 13.3,
+        "wind_direction_10m": 177
       },
       "history_24h": null
     },
@@ -84,16 +84,16 @@
       "city": "Chernivtsi",
       "latitude": 48.2921,
       "longitude": 25.9398,
-      "timestamp": "2026-12-31T16:54:43.827439",
+      "timestamp": "2027-01-01T17:00:41.487105",
       "current": {
-        "time": "2026-12-31T18:45",
+        "time": "2027-01-01T19:00",
         "interval": 900,
-        "temperature_2m": 1.7,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": -1.8,
-        "weather_code": 3,
-        "wind_speed_10m": 10.5,
-        "wind_direction_10m": 96
+        "temperature_2m": 4.0,
+        "relative_humidity_2m": 91,
+        "apparent_temperature": 1.2,
+        "weather_code": 2,
+        "wind_speed_10m": 7.9,
+        "wind_direction_10m": 286
       },
       "history_24h": null
     }
